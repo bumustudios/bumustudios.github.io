@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası - Audara</title>
+<meta name="description" content="Android için Audara sesli top oyunu prototipinin gizlilik politikası. Çevrimdışı çalışır, hesap gerektirmez, reklam göstermez ve veri toplamaz.">
+<meta name="color-scheme" content="light dark">
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f4f6f8;
+    --surface-strong: #e9eef2;
+    --text: #14181c;
+    --muted: #55606a;
+    --rule: #d9e0e6;
+    --accent: #0b6b4f;
+    --accent-soft: #e6f4ee;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111417;
+      --surface: #191d21;
+      --surface-strong: #22282d;
+      --text: #e8ecef;
+      --muted: #a3adb6;
+      --rule: #2c3338;
+      --accent: #57d3a4;
+      --accent-soft: #172a23;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    padding: 1.75rem 1.15rem 4rem;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 44rem; margin: 0 auto; }
+  header { border-bottom: 1px solid var(--rule); padding-bottom: 1.25rem; margin-bottom: 1.5rem; }
+  h1 { font-size: 1.85rem; line-height: 1.25; margin: 0 0 .4rem; letter-spacing: -.02em; }
+  h2 {
+    font-size: 1.2rem; line-height: 1.3; margin: 2.4rem 0 .7rem;
+    letter-spacing: -.01em; padding-top: .2rem;
+  }
+  h3 { font-size: 1rem; margin: 1.6rem 0 .4rem; }
+  p, ul, ol { margin: 0 0 1rem; }
+  ul, ol { padding-left: 1.35rem; }
+  li { margin-bottom: .45rem; }
+  a { color: var(--accent); text-overflow: ellipsis; overflow-wrap: break-word; }
+  a:hover { text-decoration: none; }
+  .lede { font-size: 1.05rem; color: var(--muted); margin-bottom: 0; }
+  .dates { font-size: .9rem; color: var(--muted); margin: .9rem 0 0; }
+  .dates span { white-space: nowrap; }
+  .callout {
+    background: var(--accent-soft);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    padding: 1rem 1.15rem .35rem;
+    margin: 1.5rem 0 2rem;
+  }
+  .callout p:last-child { margin-bottom: .65rem; }
+  .callout strong { font-weight: 650; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    padding: 1rem 1.15rem .3rem;
+    margin: 1.1rem 0 1.4rem;
+  }
+  .card p:last-child, .card ul:last-child { margin-bottom: 1rem; }
+  code {
+    background: var(--surface-strong);
+    padding: .12em .38em;
+    border-radius: 4px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: .88em;
+  }
+  .table-wrap { overflow-x: auto; margin: 1rem 0 1.4rem; }
+  table { border-collapse: collapse; width: 100%; min-width: 30rem; font-size: .95rem; }
+  th, td { text-align: left; padding: .6rem .7rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-weight: 650; background: var(--surface); }
+  .lang { font-size: .93rem; margin: 0 0 1.5rem; }
+  .lang .sep { color: var(--muted); margin: 0 .45rem; }
+  footer {
+    margin-top: 3rem; padding-top: 1.25rem;
+    border-top: 1px solid var(--rule);
+    font-size: .88rem; color: var(--muted);
+  }
+  @media (min-width: 40rem) {
+    body { padding: 3rem 2rem 5rem; font-size: 18px; }
+    h1 { font-size: 2.25rem; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+<p class="lang"><a href="/">BumuStudios</a><span class="sep">·</span><a href="../">English version</a></p>
+
+<header>
+  <h1>Gizlilik Politikası - Audara</h1>
+  <p class="lede">Android uygulaması, paket <code>com.bumustudios.audara</code> (erken prototip, Google Play kapalı testi)</p>
+  <p class="dates"><span>Yürürlük tarihi: 29 Kasım 2026.</span> <span>Son güncelleme: 29 Kasım 2026.</span></p>
+  <p class="dates">Veri sorumlusu: Burak Gökgöz (BumuStudios), Türkiye - <a href="mailto:bumustudios@gmail.com">bumustudios@gmail.com</a></p>
+</header>
+
+<div class="callout">
+  <p><strong>Audara'nın bu sürümü kişisel veri toplamaz ve hiçbir şeyi kimseyle paylaşmaz.</strong>
+  Tamamen çevrimdışı çalışır. Hesap, giriş, reklam ve satın alma yoktur. Uygulama internet izni istemez; bu yüzden telefonunuzdan dışarıya hiçbir şey gönderemez.</p>
+</div>
+
+<h2>Uygulama ne yapar</h2>
+<p>Audara bir ses oyunudur: bilgisayar oyunculara karşı sesli bir top oyunu oynar, kısa derslere katılır ve yön alıştırması yaparsınız; çoğunlukla dinleyerek ve dokunarak. Bu erken prototipte çevrimiçi oyun ve üyelik henüz yoktur. Sonraki bir sürümde eklersek, devreye girmeden önce bu politikayı güncelleyip neyin değiştiğini bildiririz.</p>
+
+<h2>Topladığımız ya da paylaştığımız veriler</h2>
+<ul>
+<li><strong>Hesap ve kişisel veri yok.</strong> Adınızı, e-posta adresinizi, telefon numaranızı, konumunuzu, rehberinizi ya da fotoğraflarınızı istemeyiz.</li>
+<li><strong>Reklam ve izleme yok.</strong> Uygulamada reklam, analiz, çökme raporlama ya da ödeme kütüphanesi yoktur; reklam kimliği okunmaz.</li>
+<li><strong>Paylaşım yok.</strong> Bize ya da üçüncü bir tarafa hiçbir şey gönderilmez. Uygulamanın internet izni yoktur.</li>
+</ul>
+
+<h2>Telefonunuzda kalanlar</h2>
+<p>Uygulama ayarlarınızı (örneğin konuşma, ses ve titreşim tercihleri), ders ilerlemenizi ve kısa test kayıtlarını yalnızca telefonunuzda, uygulamanın kendi alanında tutur. Test kayıtları, oyunun nasıl oynandığını anlamamıza yardım eden zamanlama ve ayar değerlerini içerir. Uygulama bunları asla yüklemez. Bir kaydı geliştiriciye kendiniz göndermeyi seçerseniz (örneğin e-postayla), yalnızca oyunu iyileştirmek için kullanır ve sonra sileriz.</p>
+<p>Android ayarlarından uygulama depolamasını temizleyerek ya da uygulamayı kaldırarak hepsini istediğiniz zaman silebilirsiniz.</p>
+
+<h2>Google Play</h2>
+<p>Uygulamayı Google Play üzerinden kurarsınız. Google, kurulumlar ve çökmeler hakkında kendi gizlilik politikasına göre bilgi toplayabilir. Bu bilgiyi Google yönetir; geliştirici yalnızca Play Console'un gösterdiği toplu istatistikleri görür.</p>
+
+<h2>Çocuklar</h2>
+<p>Uygulama, çocuklar dahil kimseden kişisel veri toplamaz.</p>
+
+<h2>Haklarınız</h2>
+<p>Hakkınızda kişisel veri tutmadığımız için bizde erişilecek, düzeltilecek ya da silinecek bir şey yoktur. Bize bir kayıt ya da mesaj gönderdiyseniz ve silinmesini istiyorsanız yukarıdaki adrese yazın, sileriz.</p>
+
+<h2>Değişiklikler</h2>
+<p>Politika değişirse yeni metin bu sayfada yeni bir tarihle yayımlanır; uygulama, değişiklik burada yayımlanmadan veri toplamaya başlamaz.</p>
+
+<h2>İletişim</h2>
+<p><a href="mailto:bumustudios@gmail.com">bumustudios@gmail.com</a></p>
+
+<footer>BumuStudios, Türkiye.</footer>
+</main>
+</body>
+</html>

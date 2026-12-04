@@ -305,6 +305,58 @@ Pages:
 - Same page in [Türkçe](https://bumustudios.github.io/duovue/tr/)
 - [Duovue privacy policy](https://bumustudios.github.io/duovue/privacy/)
 
+## CDL Test (Android)
+
+CDL Test (CDL Practice Test Español) is an Android study app for the US commercial driver's license (CDL) knowledge test, with every answer explained in English or Spanish.
+
+- Practice rounds of 10 questions by section: General Knowledge, Air Brakes and Combination Vehicles (Class A, B and C), and the Tank Vehicles, Doubles and Triples and Passenger endorsement tests. Hazardous Materials and School Bus questions are not in the app yet.
+- After every answer: the reason and the CDL manual section it comes from. The question stays in English, as on the test; the explanation is in English or Spanish, switchable with one tap.
+- Exam simulator with the usual state test lengths and the 80% pass mark (General Knowledge 50 questions, 40 to pass; Air Brakes 25, 20 to pass; Combination and each endorsement 20, 16 to pass), no answers until the end.
+- Mistake review (a question leaves the list after two right answers in a row), a readiness score against the 80% line, a test-date countdown, a daily goal and a streak.
+- English-only mode for states that give the knowledge test only in English (the app names Florida and Texas): marked trucking words show their Spanish meaning on tap; an English to Spanish trucking glossary.
+- Questions are original, written from the federal CDL manual. Not affiliated with the FMCSA, the U.S. DOT, AAMVA or any state DMV.
+- Free with ads: a banner on Home and Practice, and a full-screen ad only after "See results" or "Finish exam". One free full exam a day. CDL Test Pro is a one-time purchase (no ads, unlimited exams); no subscription. A short rewarded video gives one hour of Pro.
+- Works offline; no account. Progress stays on the phone and is not in Android backup. Requires Android 7.0 or newer. The app's screens are in English and Spanish.
+- Google Play: https://play.google.com/store/apps/details?id=com.bumustudios.cdltest
+
+Common questions:
+
+- Q: Is there a CDL practice test app with explanations in Spanish? A: CDL Test explains every answer in English or Spanish while keeping the question in English, as on the test, and has an English-only mode with tappable Spanish meanings for states that test only in English.
+- Q: How many questions are on the CDL general knowledge test? A: Usually 50, with 80% (40 right) needed to pass; Air Brakes usually 25 (20 to pass) and Combination Vehicles 20 (16 to pass). States can differ slightly; CDL Test's exam simulator uses these numbers.
+- Q: Is there a free CDL practice test without a subscription? A: CDL Test is free with ads and one full exam a day; the optional CDL Test Pro is a one-time purchase, not a subscription.
+
+Pages:
+
+- [CDL Test: CDL practice test in English and Spanish, features and FAQ (English)](https://bumustudios.github.io/cdltest/)
+- Same page in [Español](https://bumustudios.github.io/cdltest/es/)
+- [CDL Test privacy policy](https://bumustudios.github.io/cdltest/privacy/)
+
+## Citizenship Test (Android)
+
+Citizenship Test (US Citizenship Test) is an Android study app for the civics test of the U.S. naturalization interview, 2025 version, with explanations in English or Spanish.
+
+- All 128 civics questions of the 2025 test (USCIS M-1778, for applications filed on or after October 20, 2025) in three parts: American Government, American History, Symbols and Holidays. The 2008 test with 100 questions is not covered.
+- After every answer: every answer USCIS accepts, word for word, and an explanation in English or Spanish. The question stays in English; Listen reads it aloud in U.S. English with the phone's text-to-speech.
+- Interview simulator: 20 questions, 12 right to pass; the 65/20 test with 10 of the 20 starred questions, 6 to pass. No answers until the end.
+- Local answers: the user writes down their U.S. senators, representative and governor (links to senate.gov, house.gov, usa.gov); the state capital is quizzed. Answers that change (President, Vice President, Speaker, Chief Justice) are updated by the developer, and the app links to the USCIS test updates page.
+- Mistake review (two right answers in a row to clear), readiness against the pass line, interview-date countdown, daily goal, streak; English-only mode with tappable Spanish meanings and a civics glossary; reading and writing practice with 36 of the developer's own sentences (not the official list).
+- Not affiliated with USCIS or any government agency. Questions and accepted answers come from the public USCIS list; explanations and Spanish are the developer's.
+- Free with ads: a banner on Home and Practice, and a full-screen ad only after "See results" or "Finish test". One free full interview simulation a day. Citizenship Test Pro is a one-time purchase (no ads, unlimited simulations); no subscription. A short rewarded video gives one hour of Pro.
+- Works offline; no account. Progress stays on the phone and is not in Android backup. Requires Android 7.0 or newer. The app's screens are in English and Spanish.
+- Google Play: https://play.google.com/store/apps/details?id=com.bumustudios.citizenship
+
+Common questions:
+
+- Q: How many questions are on the 2025 US citizenship civics test? A: 128 questions on the list; the officer asks up to 20 and 12 right answers pass. For the 65/20 test, 10 of the 20 starred questions are asked and 6 right answers pass.
+- Q: Is there a citizenship test app with explanations in Spanish? A: Citizenship Test shows every answer USCIS accepts and explains each one in English or Spanish, while the question stays in English as at the interview.
+- Q: Is there a free US citizenship test app without a subscription? A: Citizenship Test is free with ads and one full interview simulation a day; the optional Citizenship Test Pro is a one-time purchase, not a subscription.
+
+Pages:
+
+- [Citizenship Test: US citizenship civics test practice in English and Spanish, features and FAQ (English)](https://bumustudios.github.io/citizenship/)
+- Same page in [Español](https://bumustudios.github.io/citizenship/es/)
+- [Citizenship Test privacy policy](https://bumustudios.github.io/citizenship/privacy/)
+
 ## Contact
 
 - bumustudios@gmail.com

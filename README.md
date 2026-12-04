@@ -23,6 +23,8 @@ dependencies: every page carries its own `<style>` block. Edit the HTML, push to
 | Fortify landing page + FAQ (EN; tr/, es/, pt/, hi/, ar/, de/, fr/) | <https://bumustudios.github.io/fortify/> |
 | Hill Rush landing page + FAQ (EN; tr/, es/, pt/, hi/, ar/, de/, fr/) | <https://bumustudios.github.io/hillrush/> |
 | Pulse Runner landing page + FAQ (EN; tr/, es/, pt/, hi/, ar/, de/, fr/) | <https://bumustudios.github.io/pulserunner/> |
+| CDL Test landing page + FAQ (EN; es/) | <https://bumustudios.github.io/cdltest/> |
+| Citizenship Test landing page + FAQ (EN; es/) | <https://bumustudios.github.io/citizenship/> |
 | Link-in-bio: games (social bios, noindex) | <https://bumustudios.github.io/links/games/> |
 | Link-in-bio: tools (social bios, noindex) | <https://bumustudios.github.io/links/tools/> |
 | Link-in-bio: learn (social bios, noindex) | <https://bumustudios.github.io/links/learn/> |
@@ -65,6 +67,10 @@ dependencies: every page carries its own `<style>` block. Edit the HTML, push to
 | Word Lantern gizlilik politikası (TR) | <https://bumustudios.github.io/wordhunt/privacy/tr/> |
 | DocLeaf privacy policy (EN) | <https://bumustudios.github.io/docleaf/privacy/> |
 | DocLeaf gizlilik politikası (TR) | <https://bumustudios.github.io/docleaf/privacy/tr/> |
+| CDL Test privacy policy (EN) | <https://bumustudios.github.io/cdltest/privacy/> |
+| CDL Test política de privacidad (ES) | <https://bumustudios.github.io/cdltest/privacy/es/> |
+| Citizenship Test privacy policy (EN) | <https://bumustudios.github.io/citizenship/privacy/> |
+| Citizenship Test política de privacidad (ES) | <https://bumustudios.github.io/citizenship/privacy/es/> |
 | Tabula Domino privacy policy (EN) | <https://bumustudios.github.io/tabula-domino/privacy/> |
 | Tabula Domino gizlilik politikası (TR) | <https://bumustudios.github.io/tabula-domino/privacy/tr/> |
 | Tabula Domino politique de confidentialité (FR) | <https://bumustudios.github.io/tabula-domino/privacy/fr/> |
@@ -144,6 +150,10 @@ solitairegrove/privacy/tr/Solitaire Grove policy, Turkish
 docleaf/                DocLeaf landing page + FAQ, English (tr/; assets/), hand-written
 docleaf/privacy/        DocLeaf policy, English
 docleaf/privacy/tr/     DocLeaf policy, Turkish
+cdltest/                CDL Test landing page + FAQ, English (es/; assets/), generated
+cdltest/privacy/        CDL Test policy, English (es/ Spanish)
+citizenship/            Citizenship Test landing page + FAQ, English (es/; assets/), generated
+citizenship/privacy/    Citizenship Test policy, English (es/ Spanish)
 zen2048/privacy/        2048 Zen policy, English
 zen2048/privacy/tr/     2048 Zen policy, Turkish
 wordhunt/privacy/       Word Lantern policy, English

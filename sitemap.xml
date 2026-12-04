@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://bumustudios.github.io/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://bumustudios.github.io/arrowrush/</loc>
@@ -110,25 +110,87 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/arrowrush/privacy/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/arrowrush/privacy/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/arrowrush/privacy/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/arrowrush/privacy/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/arrowrush/privacy/tr/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/arrowrush/privacy/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/arrowrush/privacy/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/arrowrush/privacy/"/>
   </url>
   <url>
+    <loc>https://bumustudios.github.io/audara/privacy/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/audara/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/audara/privacy/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/audara/privacy/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/audara/privacy/tr/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/audara/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/audara/privacy/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/audara/privacy/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/cdltest/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/cdltest/es/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/"/>
+  </url>
+  <url>
     <loc>https://bumustudios.github.io/cdltest/privacy/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/privacy/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/privacy/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/cdltest/privacy/es/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/privacy/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/privacy/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/citizenship/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/citizenship/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/citizenship/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/citizenship/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/citizenship/es/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/citizenship/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/citizenship/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/citizenship/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/citizenship/privacy/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/citizenship/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/citizenship/privacy/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/citizenship/privacy/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/citizenship/privacy/es/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/citizenship/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/citizenship/privacy/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/citizenship/privacy/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/colorpour/</loc>
@@ -249,6 +311,98 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/colorpour/privacy/"/>
   </url>
   <url>
+    <loc>https://bumustudios.github.io/docleaf/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bumustudios.github.io/docleaf/ar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/docleaf/ar/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bumustudios.github.io/docleaf/ar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/docleaf/es/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bumustudios.github.io/docleaf/ar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/docleaf/pt/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bumustudios.github.io/docleaf/ar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/docleaf/tr/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bumustudios.github.io/docleaf/ar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/docleaf/privacy/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/privacy/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/privacy/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/docleaf/privacy/tr/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/privacy/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/privacy/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/duovue/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/duovue/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/duovue/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/duovue/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/duovue/tr/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/duovue/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/duovue/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/duovue/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/duovue/privacy/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/duovue/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/duovue/privacy/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/duovue/privacy/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/duovue/privacy/tr/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/duovue/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/duovue/privacy/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/duovue/privacy/"/>
+  </url>
+  <url>
     <loc>https://bumustudios.github.io/fortify/</loc>
     <lastmod>2026-11-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/fortify/"/>
@@ -354,14 +508,14 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/fortify/privacy/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/fortify/privacy/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/fortify/privacy/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/fortify/privacy/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/fortify/privacy/tr/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/fortify/privacy/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/fortify/privacy/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/fortify/privacy/"/>
@@ -472,14 +626,14 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/gridsmash/privacy/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/gridsmash/privacy/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/gridsmash/privacy/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/gridsmash/privacy/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/gridsmash/privacy/tr/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/gridsmash/privacy/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/gridsmash/privacy/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/gridsmash/privacy/"/>
@@ -722,28 +876,28 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/imagetopdf/privacy/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/imagetopdf/privacy/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/imagetopdf/privacy/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/imagetopdf/privacy/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/imagetopdf/privacy/tr/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/imagetopdf/privacy/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/imagetopdf/privacy/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/imagetopdf/privacy/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/knightfist/privacy/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/knightfist/privacy/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/knightfist/privacy/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/knightfist/privacy/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/knightfist/privacy/tr/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/knightfist/privacy/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/knightfist/privacy/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/knightfist/privacy/"/>
@@ -928,14 +1082,14 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/paperlite/privacy/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/paperlite/privacy/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/paperlite/privacy/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/paperlite/privacy/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/paperlite/privacy/tr/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/paperlite/privacy/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/paperlite/privacy/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/paperlite/privacy/"/>
@@ -1046,14 +1200,14 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/pdfpages/privacy/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/pdfpages/privacy/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/pdfpages/privacy/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/pdfpages/privacy/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/pdfpages/privacy/tr/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/pdfpages/privacy/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/pdfpages/privacy/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/pdfpages/privacy/"/>
@@ -1258,14 +1412,14 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/pdfshrink/privacy/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/pdfshrink/privacy/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/pdfshrink/privacy/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/pdfshrink/privacy/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/pdfshrink/privacy/tr/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/pdfshrink/privacy/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/pdfshrink/privacy/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/pdfshrink/privacy/"/>
@@ -1463,6 +1617,10 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/solitairegrove/privacy/"/>
   </url>
   <url>
+    <loc>https://bumustudios.github.io/streetbound/privacy/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
     <loc>https://bumustudios.github.io/tabula-domino/</loc>
     <lastmod>2026-10-19</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tabula-domino/"/>
@@ -1601,6 +1759,34 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tabula-domino/privacy/"/>
   </url>
   <url>
+    <loc>https://bumustudios.github.io/textleaf/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/textleaf/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/textleaf/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/textleaf/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/textleaf/tr/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/textleaf/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/textleaf/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/textleaf/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/textleaf/privacy/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/textleaf/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/textleaf/privacy/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/textleaf/privacy/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/textleaf/privacy/tr/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/textleaf/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/textleaf/privacy/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/textleaf/privacy/"/>
+  </url>
+  <url>
     <loc>https://bumustudios.github.io/tomatofocus/privacy/</loc>
     <lastmod>2026-10-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tomatofocus/privacy/"/>
@@ -1641,125 +1827,5 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/zen2048/privacy/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/zen2048/privacy/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/zen2048/privacy/"/>
-  </url>
-  <url>
-    <loc>https://bumustudios.github.io/docleaf/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/tr/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/es/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/pt/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://bumustudios.github.io/docleaf/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/"/>
-  </url>
-  <url>
-    <loc>https://bumustudios.github.io/docleaf/tr/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/tr/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/es/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/pt/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://bumustudios.github.io/docleaf/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/"/>
-  </url>
-  <url>
-    <loc>https://bumustudios.github.io/docleaf/es/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/tr/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/es/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/pt/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://bumustudios.github.io/docleaf/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/"/>
-  </url>
-  <url>
-    <loc>https://bumustudios.github.io/docleaf/pt/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/tr/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/es/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/pt/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://bumustudios.github.io/docleaf/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/"/>
-  </url>
-  <url>
-    <loc>https://bumustudios.github.io/docleaf/ar/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/tr/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/es/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/pt/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://bumustudios.github.io/docleaf/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/"/>
-  </url>
-  <url>
-    <loc>https://bumustudios.github.io/docleaf/privacy/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/privacy/tr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/privacy/"/>
-  </url>
-  <url>
-    <loc>https://bumustudios.github.io/docleaf/privacy/tr/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/privacy/tr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/privacy/"/>
-  </url>
-  <url>
-    <loc>https://bumustudios.github.io/textleaf/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/textleaf/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/textleaf/tr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/textleaf/"/>
-  </url>
-  <url>
-    <loc>https://bumustudios.github.io/textleaf/tr/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/textleaf/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/textleaf/tr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/textleaf/"/>
-  </url>
-  <url>
-    <loc>https://bumustudios.github.io/textleaf/privacy/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/textleaf/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/textleaf/privacy/tr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/textleaf/privacy/"/>
-  </url>
-  <url>
-    <loc>https://bumustudios.github.io/textleaf/privacy/tr/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/textleaf/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/textleaf/privacy/tr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/textleaf/privacy/"/>
-  </url>
-  <url>
-    <loc>https://bumustudios.github.io/duovue/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/duovue/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/duovue/tr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/duovue/"/>
-  </url>
-  <url>
-    <loc>https://bumustudios.github.io/duovue/tr/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/duovue/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/duovue/tr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/duovue/"/>
-  </url>
-  <url>
-    <loc>https://bumustudios.github.io/duovue/privacy/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/duovue/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/duovue/privacy/tr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/duovue/privacy/"/>
-  </url>
-  <url>
-    <loc>https://bumustudios.github.io/duovue/privacy/tr/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/duovue/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/duovue/privacy/tr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/duovue/privacy/"/>
   </url>
 </urlset>

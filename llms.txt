@@ -111,7 +111,7 @@ Tabula Domino is an online multiplayer dominoes game for Android (classic draw d
 - Online only: every match, bots included, runs on the game's servers in Germany. Guest account with a display name: no email, phone number or password.
 - Android 7.0 or newer, phones and tablets, landscape only. No iPhone version. For ages 13 and up; players aged 13 to 17 are in a protected mode.
 - The app's screens are in English, Turkish, Spanish and Brazilian Portuguese; French and Arabic are ready for a coming update.
-- Google Play: in closed testing, not publicly listed yet (package com.bumustudios.domino).
+- Google Play: https://play.google.com/store/apps/details?id=com.bumustudios.domino
 
 Pages:
 

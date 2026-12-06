@@ -28,6 +28,7 @@
 <meta property="og:image:height" content="500">
 <meta property="og:locale" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6842905061">
 <meta name="google-play-app" content="app-id=com.bumustudios.gridsmash">
 <script type="application/ld+json">
 {
@@ -41,7 +42,7 @@
    "description": "Grid Smash es un puzle de bloques en un tablero de 8×8: completa filas y columnas, encadena combos, desbloquea niveles y supera 100 fases. Sin internet y sin cuenta.",
    "applicationCategory": "GameApplication",
    "genre": "Puzzle",
-   "operatingSystem": "Android 7.0 or later",
+   "operatingSystem": "Android 7.0 or later; iOS 16.0 or later",
    "url": "https://bumustudios.github.io/gridsmash/es/",
    "installUrl": "https://play.google.com/store/apps/details?id=com.bumustudios.gridsmash",
    "downloadUrl": "https://play.google.com/store/apps/details?id=com.bumustudios.gridsmash",
@@ -168,7 +169,7 @@
      "name": "¿En qué dispositivos funciona? ¿Hay versión para iPhone?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Android 7.0 o posterior, en teléfonos y tablets, siempre en vertical. Grid Smash es solo para Android; no hay versión para iPhone ni web."
+      "text": "Android 7.0 o posterior, en teléfonos y tablets, desde Google Play, e iPhone con iOS 16 o posterior, desde el App Store; siempre en vertical. La versión para iPhone es el mismo juego, con los dos modos, en inglés y turco; los logros y clasificaciones de Google Play Games y la compra única que quita los anuncios son, por ahora, solo para Android. No hay versión web."
      }
     },
     {
@@ -226,6 +227,7 @@ footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-si
 footer p{margin:0 0 8px}
 footer .links{display:flex;flex-wrap:wrap;gap:4px 18px}
 @media (min-width:760px){.hero{grid-template-columns:1.25fr 1fr}.facts{grid-template-columns:1fr 1fr}.shots{max-width:560px}}
+.stores{display:flex;flex-wrap:wrap;align-items:center;column-gap:4px}.cta .stores{justify-content:center}.badge.as img{height:48px;width:auto;margin:4px 0}
 ul.plain{margin:0 0 20px;padding-inline-start:22px}ul.plain li{margin-bottom:8px}
 </style>
 </head>
@@ -248,8 +250,8 @@ ul.plain{margin:0 0 20px;padding-inline-start:22px}ul.plain li{margin-bottom:8px
 <div>
 <h1>Completa líneas y rompe bloques: un puzle de bloques para Android</h1>
 <p class="lede">Arrastra piezas a un tablero de 8×8, completa una fila o una columna para limpiarla y encadena limpiezas en combos. Juega al modo Classic, sin fin y con tres niveles por desbloquear, o a las 100 fases cortas de Adventure en diez capítulos temáticos. Cada pieza sale de una bolsa barajada antes de empezar la partida.</p>
-<a class="badge" href="https://play.google.com/store/apps/details?id=com.bumustudios.gridsmash&amp;hl=es&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=landing&amp;utm_content=es"><img src="/assets/play-badge/badge-es.png" width="646" height="250" alt="Disponible en Google Play"></a>
-<p class="note">Gratis en Google Play para Android 7.0 o posterior. El juego muestra anuncios; una compra única quita todos los que no pides.</p>
+<div class="stores"><a class="badge" href="https://play.google.com/store/apps/details?id=com.bumustudios.gridsmash&amp;hl=es&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=landing&amp;utm_content=es"><img src="/assets/play-badge/badge-es.png" width="646" height="250" alt="Disponible en Google Play"></a><a class="badge as" href="https://apps.apple.com/app/id6842905061"><img src="/assets/app-store-badge/es.svg" width="120" height="40" alt="Descárgalo en el App Store"></a></div>
+<p class="note">Gratis en Google Play (Android 7.0 o posterior) y en el App Store (iPhone, iOS 16 o posterior). El juego muestra anuncios; en Android, una compra única quita todos los que no pides.</p>
 </div>
 <img class="phone" src="/gridsmash/assets/en-01-fill-lines-smash-blocks.webp" width="540" height="960" alt="Tablero de 8×8 limpiando una fila y una columna, con combo y +468 puntos" fetchpriority="high" decoding="async">
 </section>
@@ -306,20 +308,21 @@ ul.plain{margin:0 0 20px;padding-inline-start:22px}ul.plain li{margin-bottom:8px
 <div><h3>¿Cómo desbloqueo los niveles 2 y 3?</h3><p>Llega a 10.000 puntos en una partida de Classic en el nivel 1 para desbloquear el nivel 2, y a 10.000 en el nivel 2 para el nivel 3. Tu partida actual continúa; empieza el nuevo nivel desde el menú de niveles de la pantalla de inicio. Cada nivel guarda su propio récord.</p></div>
 <div><h3>¿Cómo funcionan las estrellas y los capítulos de Adventure?</h3><p>Cada capítulo tiene 10 fases, con una puntuación objetivo que va de 1.000 en la fase 1 a 1.900 en la fase 10. Alcánzala para superar la fase; cuanto más rápido, más estrellas, hasta tres, y no hay límite de tiempo. Supera todas las fases de un capítulo y alcanza su objetivo de estrellas para abrir el siguiente.</p></div>
 <div><h3>¿Necesito una cuenta? ¿Qué datos recoge el juego?</h3><p>No hay cuenta ni permisos. El único inicio de sesión es el opcional de Google Play Games, para logros y clasificaciones; nada más en el juego lo necesita. Tus jugadas, puntuaciones y progreso se quedan en tu teléfono; solo si inicias sesión en Play Games se envían a Google tu mejor puntuación de Classic, tus estrellas de Adventure y tus logros. El servicio de anuncios de Google recoge datos para los anuncios, y el juego envía estadísticas de uso e informes de errores a través de Google Firebase; la política de privacidad detalla exactamente qué.</p></div>
-<div><h3>¿En qué dispositivos funciona? ¿Hay versión para iPhone?</h3><p>Android 7.0 o posterior, en teléfonos y tablets, siempre en vertical. Grid Smash es solo para Android; no hay versión para iPhone ni web.</p></div>
+<div><h3>¿En qué dispositivos funciona? ¿Hay versión para iPhone?</h3><p>Android 7.0 o posterior, en teléfonos y tablets, desde Google Play, e iPhone con iOS 16 o posterior, desde el App Store; siempre en vertical. La versión para iPhone es el mismo juego, con los dos modos, en inglés y turco; los logros y clasificaciones de Google Play Games y la compra única que quita los anuncios son, por ahora, solo para Android. No hay versión web.</p></div>
 <div><h3>¿En qué idiomas está el juego?</h3><p>Las pantallas del juego están en inglés y turco. Esta página y la ficha de Google Play están en español.</p></div>
 </div>
 </section>
 
 <div class="cta">
 <p>Grid Smash</p>
-<a class="badge" href="https://play.google.com/store/apps/details?id=com.bumustudios.gridsmash&amp;hl=es&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=landing&amp;utm_content=es"><img src="/assets/play-badge/badge-es.png" width="646" height="250" alt="Disponible en Google Play"></a>
+<div class="stores"><a class="badge" href="https://play.google.com/store/apps/details?id=com.bumustudios.gridsmash&amp;hl=es&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=landing&amp;utm_content=es"><img src="/assets/play-badge/badge-es.png" width="646" height="250" alt="Disponible en Google Play"></a><a class="badge as" href="https://apps.apple.com/app/id6842905061"><img src="/assets/app-store-badge/es.svg" width="120" height="40" alt="Descárgalo en el App Store"></a></div>
 </div>
 </main>
 <footer>
 <p class="links"><a href="/gridsmash/privacy/">Política de privacidad (inglés)</a><a href="/">Apps de BumuStudios</a><a href="mailto:bumustudios@gmail.com">Contacto: bumustudios@gmail.com</a></p>
-<p>© 2026 BumuStudios · <time datetime="2026-11-02">2026-11-02</time></p>
+<p>© 2026 BumuStudios · <time datetime="2026-12-06">2026-12-06</time></p>
 <p>Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.</p>
+<p>Apple, el logotipo de Apple y App Store son marcas comerciales de Apple Inc., registradas en EE. UU. y en otros países y regiones.</p>
 </footer>
 </body>
 </html>

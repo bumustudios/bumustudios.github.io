@@ -115,6 +115,7 @@ imagetopdf/             ImageToPdf landing page + FAQ, English (tr/ es/ pt/ hi/ 
                         language folders and assets/ (pdfpages paperlite tabula-domino gridsmash arrowrush
                         colorpour fortify hillrush pulserunner); GENERATED, see "Landing pages" below
 assets/play-badge/      the official Google Play badges, one per language, shared by the landing pages
+assets/app-store-badge/ Apple's official App Store badges, one per language (see "App Store badges")
 imagetopdf/privacy/     ImageToPdf policy, English
 imagetopdf/privacy/tr/  ImageToPdf policy, Turkish
 pdfpages/privacy/       PdfPages policy, English
@@ -188,6 +189,48 @@ The pages carry no scripts, cookies or third-party requests. Apps still in a clo
 instead of the Play badge; when one goes public, set its `APP['status']` to `'live'` and rebuild
 (`check.py --online` says when). The policy pages and the Tabula Domino join and delete-account pages are
 not generated; the landing pages only link to them.
+
+## App Store badges (iOS)
+
+Apps that are live on Apple's App Store get Apple's official black **Download on the App Store** badge
+next to the Google Play badge. It is data-driven: **one list** decides which apps have it,
+`IOS` in `Yayin Panosu/magaza-metinleri/web-engine/appstore.py` (workspace repo):
+
+```python
+IOS = {
+  # site slug: (App Store id, Android package, minimum iOS)
+  'imagetopdf': ('6842854213', 'com.bumustudios.imgtopdf', '16.0'),
+  'gridsmash':  ('6842905061', 'com.bumustudios.gridsmash', '16.0'),
+}
+```
+
+**When another app goes live on the App Store** (READY_FOR_SALE in App Store Connect):
+
+1. Add its line to `IOS` (the App Store id is the number in `https://apps.apple.com/app/id<id>`).
+2. If the app has a `content.py`, fix the copy that says "Android only / no iPhone version" (the iPhone
+   FAQ, `cta_note`, the `LLMS` facts) in every language, and say what the iPhone version lacks.
+3. Run `build.py` (all apps, or `build.py bumustudios.github.io <key>` for one). It redraws the engine
+   pages and then refreshes the hand-written ones. llms.txt: splice the app's entry by hand if you do
+   not run the full build (see the trap in the shared notes).
+4. Commit by explicit path, push, check the live pages.
+
+What the list drives, everywhere at once:
+
+- **Landing pages, every language**: the badge in the hero and in the closing box (`<div class="stores">`),
+  Safari's Smart App Banner (`<meta name="apple-itunes-app">`), `operatingSystem` in the JSON-LD,
+  Apple's trademark line in the footer, and an "App Store" line in llms.txt. Engine pages get it from
+  `engine.py`; hand-written landing pages (`docleaf/`, `duovue/`, `pdfshrink/`, `textleaf/`) get it
+  from `appstore.inject()`, which wraps their Play badge.
+- **Home page card** (`index.html`): a Play + App Store badge row under the card's links.
+- **`/links/<group>/` cards** (social bios): the green Play button becomes the two official badges.
+- **Privacy policies** (`<app>/privacy/`, `tr/`, `es/`): an "Also on iPhone" line under the title.
+
+`inject()` writes only between `<!--appstore:…-->` and `<!--/appstore:…-->` comments and rebuilds
+them from the list on every run (removing a line takes the badge off again); do not edit inside them.
+The badges are Apple's unmodified SVGs in `assets/app-store-badge/<lang>.svg` (from
+`toolbox.marketingtools.apple.com`); Apple has no localized badge for ar, hi, uk, sr, nb, gu, fa or
+az, so those pages use the English one. Never mention the App Store in Google Play listings: Play
+forbids promoting other stores. This site is ours, so it may.
 
 ## Related repositories
 

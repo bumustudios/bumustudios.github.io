@@ -1,8 +1,8 @@
 # BumuStudios
 
-> BumuStudios is a small independent studio that makes Android apps and games. This file points language models to the factual pages about our apps. Everything below describes the current versions on Google Play; apps still in a closed test say so.
+> BumuStudios is a small independent studio that makes Android apps and games, some of them also on iPhone. This file points language models to the factual pages about our apps. Everything below describes the current versions on Google Play and, where an entry says so, the App Store; apps still in a closed test say so.
 
-## ImageToPdf (Android)
+## ImageToPdf (Android and iPhone)
 
 ImageToPdf converts photos to PDF and saves PDF pages as images, entirely on the phone.
 
@@ -12,8 +12,9 @@ ImageToPdf converts photos to PDF and saves PDF pages as images, entirely on the
 - Conversion works offline. Nothing is uploaded: files are opened through Android's Photo Picker, with no storage permission.
 - Images to PDF: up to 100 JPG, PNG or WebP images in one PDF; page size A4, A5, Letter, Legal or fit to image; portrait, landscape or automatic; margin 0 to 25 mm; reorder pages; optional password (AES-128).
 - PDF to images: all pages or a range such as 1-3, 5; JPEG, PNG or WebP; 96, 150 or 300 dpi. Password-protected PDFs cannot be opened.
-- Requires Android 7.0 or newer. Android only: no iPhone or web version. The app's screens are in English and Turkish.
+- Requires Android 7.0 or newer (Google Play) or an iPhone with iOS 16 or newer (App Store). The iPhone version has the same features; its one-time remove-ads purchase is not offered yet. No web version. The app's screens are in English and Turkish.
 - Google Play: https://play.google.com/store/apps/details?id=com.bumustudios.imgtopdf
+- App Store (iPhone): https://apps.apple.com/app/id6842854213
 
 Common questions:
 
@@ -119,9 +120,9 @@ Pages:
 - [Tabula Domino privacy policy](https://bumustudios.github.io/tabula-domino/privacy/)
 - [Tabula Domino account deletion](https://bumustudios.github.io/tabula-domino/delete-account/)
 
-## Grid Smash (Android)
+## Grid Smash (Android and iPhone)
 
-Grid Smash is a block puzzle game for Android on an 8×8 board, with an endless Classic mode and a 100-stage Adventure.
+Grid Smash is a block puzzle game for Android and iPhone on an 8×8 board, with an endless Classic mode and a 100-stage Adventure.
 
 - Gameplay: drag pieces from a tray of three (no rotation) onto an 8×8 board; full rows and columns clear; clears at once or on consecutive moves build combos; bombs (5×5 blast), ×2/×3 and +100 blocks; a joker every 10 clearing moves (up to 3) swaps a tray piece for a chosen shape; the game ends when no piece fits.
 - Modes: Classic (endless; three levels, each unlocked by scoring 10,000 on the one before; ice and crystal blocks and poison blocks on Levels 2 and 3; hard blocks from 15,000 points) and Adventure (10 themed chapters of 10 stages, target scores 1,000 to 1,900, one to three stars by speed, no time limit).
@@ -129,8 +130,9 @@ Grid Smash is a block puzzle game for Android on an 8×8 board, with an endless 
 - Free with ads: a banner on the home and result screens (never under the board during play), a full-screen ad between games and, in Classic, at most one per 2,000 points (announced first), and an optional rewarded ad once per game for one joker. A one-time Remove Ads purchase removes all ads except that optional rewarded one. No subscription, no energy system, no loot boxes.
 - Every mode works offline; the internet is used only for ads, Google Play, and Firebase usage statistics and crash reports. No account and no permissions; an optional Google Play Games sign-in gives achievements and leaderboards.
 - Progress (saved game per mode, best scores, levels, stars) is stored only on the device and is excluded from Android backup, so it does not survive an uninstall or move to a new phone; the Remove Ads purchase is restored by Google Play.
-- Requires Android 7.0 or newer; portrait only, on phones and tablets. Android only: no iPhone or web version. The game's screens are in English and Turkish.
+- Requires Android 7.0 or newer (Google Play; phones and tablets) or an iPhone with iOS 16 or newer (App Store); portrait only. The iPhone version is the same game with both modes; Google Play Games and the Remove Ads purchase are Android only for now. No web version. The game's screens are in English and Turkish.
 - Google Play: https://play.google.com/store/apps/details?id=com.bumustudios.gridsmash
+- App Store (iPhone): https://apps.apple.com/app/id6842905061
 
 Pages:
 

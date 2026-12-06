@@ -28,6 +28,7 @@
 <meta property="og:image:height" content="500">
 <meta property="og:locale" content="ar_AR">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6842905061">
 <meta name="google-play-app" content="app-id=com.bumustudios.gridsmash">
 <script type="application/ld+json">
 {
@@ -41,7 +42,7 @@
    "description": "Grid Smash لعبة ألغاز مكعبات على لوحة 8×8: املأ الصفوف والأعمدة، واصنع سلاسل كومبو، وافتح المستويات واجتز 100 مرحلة. تعمل دون إنترنت وبلا حساب.",
    "applicationCategory": "GameApplication",
    "genre": "Puzzle",
-   "operatingSystem": "Android 7.0 or later",
+   "operatingSystem": "Android 7.0 or later; iOS 16.0 or later",
    "url": "https://bumustudios.github.io/gridsmash/ar/",
    "installUrl": "https://play.google.com/store/apps/details?id=com.bumustudios.gridsmash",
    "downloadUrl": "https://play.google.com/store/apps/details?id=com.bumustudios.gridsmash",
@@ -168,7 +169,7 @@
      "name": "على أي أجهزة تعمل؟ هل توجد نسخة للآيفون؟",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "أندرويد 7.0 أو أحدث، على الهواتف والأجهزة اللوحية، وبالوضع العمودي دائمًا. Grid Smash لعبة أندرويد فقط، ولا توجد نسخة للآيفون أو للويب."
+      "text": "أندرويد 7.0 أو أحدث على الهواتف والأجهزة اللوحية من Google Play، وآيفون بنظام iOS 16 أو أحدث من App Store، وبالوضع العمودي دائمًا. نسخة الآيفون هي اللعبة نفسها بنمطيها، بالإنجليزية والتركية؛ أما إنجازات Google Play Games ولوحات المتصدرين وعملية الشراء لمرة واحدة التي تزيل الإعلانات فهي على أندرويد فقط حاليًا. لا توجد نسخة للويب."
      }
     },
     {
@@ -226,6 +227,7 @@ footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-si
 footer p{margin:0 0 8px}
 footer .links{display:flex;flex-wrap:wrap;gap:4px 18px}
 @media (min-width:760px){.hero{grid-template-columns:1.25fr 1fr}.facts{grid-template-columns:1fr 1fr}.shots{max-width:560px}}
+.stores{display:flex;flex-wrap:wrap;align-items:center;column-gap:4px}.cta .stores{justify-content:center}.badge.as img{height:48px;width:auto;margin:4px 0}
 ul.plain{margin:0 0 20px;padding-inline-start:22px}ul.plain li{margin-bottom:8px}
 </style>
 </head>
@@ -248,8 +250,8 @@ ul.plain{margin:0 0 20px;padding-inline-start:22px}ul.plain li{margin-bottom:8px
 <div>
 <h1>املأ الخطوط وحطّم المكعبات: لعبة ألغاز مكعبات لأندرويد</h1>
 <p class="lede">اسحب القطع إلى لوحة 8×8، واملأ صفًا أو عمودًا لمسحه، وامسح الخطوط حركة بعد حركة لتصنع كومبو. العب طور Classic اللانهائي بمستوياته الثلاثة التي تفتحها تباعًا، أو مراحل Adventure القصيرة المئة في عشرة فصول بموضوعات مختلفة. كل قطعة تأتي من كيس يُخلط قبل بدء اللعبة.</p>
-<a class="badge" href="https://play.google.com/store/apps/details?id=com.bumustudios.gridsmash&amp;hl=ar&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=landing&amp;utm_content=ar"><img src="/assets/play-badge/badge-ar.png" width="646" height="250" alt="احصل عليه من Google Play"></a>
-<p class="note">مجانية على Google Play لأجهزة أندرويد 7.0 أو أحدث. تعرض اللعبة إعلانات، وتزيل عملية شراء لمرة واحدة كل إعلان لم تطلبه.</p>
+<div class="stores"><a class="badge" href="https://play.google.com/store/apps/details?id=com.bumustudios.gridsmash&amp;hl=ar&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=landing&amp;utm_content=ar"><img src="/assets/play-badge/badge-ar.png" width="646" height="250" alt="احصل عليه من Google Play"></a><a class="badge as" href="https://apps.apple.com/app/id6842905061"><img src="/assets/app-store-badge/en.svg" width="120" height="40" alt="تنزيل من App Store"></a></div>
+<p class="note">مجانية على Google Play (أندرويد 7.0 أو أحدث) وعلى App Store (آيفون، iOS 16 أو أحدث). تعرض اللعبة إعلانات، وتزيل على أندرويد عملية شراء لمرة واحدة كل إعلان لم تطلبه.</p>
 </div>
 <img class="phone" src="/gridsmash/assets/en-01-fill-lines-smash-blocks.webp" width="540" height="960" alt="لوحة 8×8 يُمسح فيها صف وعمود، مع كومبو و+468 نقطة" fetchpriority="high" decoding="async">
 </section>
@@ -306,20 +308,21 @@ ul.plain{margin:0 0 20px;padding-inline-start:22px}ul.plain li{margin-bottom:8px
 <div><h3>كيف أفتح المستوى 2 والمستوى 3؟</h3><p>اجمع 10,000 نقطة في لعبة Classic على المستوى 1 لتفتح المستوى 2، و10,000 على المستوى 2 لتفتح المستوى 3. تستمر لعبتك الحالية، وتبدأ المستوى الجديد من قائمة المستويات في الشاشة الرئيسية. لكل مستوى رقمه القياسي الخاص.</p></div>
 <div><h3>كيف تعمل النجوم والفصول في Adventure؟</h3><p>في كل فصل 10 مراحل، تبدأ نتيجتها المطلوبة من 1,000 في المرحلة 1 وتصل إلى 1,900 في المرحلة 10. حقّقها لتجتاز المرحلة؛ كلما كنت أسرع نلت نجومًا أكثر، حتى ثلاث، ولا يوجد حد زمني. اجتز كل مراحل الفصل وحقّق هدف النجوم فيه ليُفتح الفصل التالي.</p></div>
 <div><h3>هل أحتاج إلى حساب؟ ما البيانات التي تجمعها اللعبة؟</h3><p>لا حساب ولا أذونات. تسجيل الدخول الوحيد هو تسجيل الدخول الاختياري إلى Google Play Games للإنجازات ولوحات الصدارة، ولا يحتاجه أي شيء آخر في اللعبة. تبقى حركاتك ونتائجك وتقدّمك على هاتفك؛ ولا تُرسل أفضل نتيجة لك في Classic ونجومك في Adventure وإنجازاتك إلى Google إلا إذا سجّلت الدخول إلى Play Games. تجمع خدمة إعلانات Google بيانات من أجل الإعلانات، وترسل اللعبة إحصاءات الاستخدام وتقارير الأعطال عبر Google Firebase، وتوضّح سياسة الخصوصية ذلك بالتفصيل.</p></div>
-<div><h3>على أي أجهزة تعمل؟ هل توجد نسخة للآيفون؟</h3><p>أندرويد 7.0 أو أحدث، على الهواتف والأجهزة اللوحية، وبالوضع العمودي دائمًا. Grid Smash لعبة أندرويد فقط، ولا توجد نسخة للآيفون أو للويب.</p></div>
+<div><h3>على أي أجهزة تعمل؟ هل توجد نسخة للآيفون؟</h3><p>أندرويد 7.0 أو أحدث على الهواتف والأجهزة اللوحية من Google Play، وآيفون بنظام iOS 16 أو أحدث من App Store، وبالوضع العمودي دائمًا. نسخة الآيفون هي اللعبة نفسها بنمطيها، بالإنجليزية والتركية؛ أما إنجازات Google Play Games ولوحات المتصدرين وعملية الشراء لمرة واحدة التي تزيل الإعلانات فهي على أندرويد فقط حاليًا. لا توجد نسخة للويب.</p></div>
 <div><h3>ما لغات اللعبة؟</h3><p>شاشات اللعبة باللغتين الإنجليزية والتركية. أما هذه الصفحة وصفحة Google Play فبالعربية.</p></div>
 </div>
 </section>
 
 <div class="cta">
 <p>Grid Smash</p>
-<a class="badge" href="https://play.google.com/store/apps/details?id=com.bumustudios.gridsmash&amp;hl=ar&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=landing&amp;utm_content=ar"><img src="/assets/play-badge/badge-ar.png" width="646" height="250" alt="احصل عليه من Google Play"></a>
+<div class="stores"><a class="badge" href="https://play.google.com/store/apps/details?id=com.bumustudios.gridsmash&amp;hl=ar&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=landing&amp;utm_content=ar"><img src="/assets/play-badge/badge-ar.png" width="646" height="250" alt="احصل عليه من Google Play"></a><a class="badge as" href="https://apps.apple.com/app/id6842905061"><img src="/assets/app-store-badge/en.svg" width="120" height="40" alt="تنزيل من App Store"></a></div>
 </div>
 </main>
 <footer>
 <p class="links"><a href="/gridsmash/privacy/">سياسة الخصوصية (بالإنجليزية)</a><a href="/">تطبيقات BumuStudios</a><a href="mailto:bumustudios@gmail.com">تواصل معنا: bumustudios@gmail.com</a></p>
-<p>© 2026 BumuStudios · <time datetime="2026-11-02">2026-11-02</time></p>
+<p>© 2026 BumuStudios · <time datetime="2026-12-06">2026-12-06</time></p>
 <p>Google Play وشعار Google Play علامتان تجاريتان لشركة Google LLC.</p>
+<p>Apple وشعار Apple وApp Store علامات تجارية لشركة Apple Inc.، مسجلة في الولايات المتحدة ودول ومناطق أخرى.</p>
 </footer>
 </body>
 </html>

@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guías paso a paso para apps de PDF, escaneo y estudio en Android: BumuStudios</title>
+<meta name="description" content="Guías para tareas reales: comprimir un PDF a 100 KB, pasar fotos a PDF, unir o editar PDF, escanear con OCR y estudiar para el examen CDL y el de ciudadanía.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://bumustudios.github.io/guides/es/">
+<link rel="alternate" hreflang="en" href="https://bumustudios.github.io/guides/">
+<link rel="alternate" hreflang="es" href="https://bumustudios.github.io/guides/es/">
+<link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/guides/pt/">
+<link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/guides/tr/">
+<link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/guides/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="BumuStudios">
+<meta property="og:title" content="Guías paso a paso para apps de PDF, escaneo y estudio en Android: BumuStudios">
+<meta property="og:description" content="Guías para tareas reales: comprimir un PDF a 100 KB, pasar fotos a PDF, unir o editar PDF, escanear con OCR y estudiar para el examen CDL y el de ciudadanía.">
+<meta property="og:url" content="https://bumustudios.github.io/guides/es/">
+<meta property="og:image" content="https://bumustudios.github.io/imagetopdf/assets/feature-graphic-en.jpg">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "CollectionPage",
+ "name": "Guías paso a paso",
+ "url": "https://bumustudios.github.io/guides/es/",
+ "inLanguage": "es",
+ "description": "Guías para tareas reales: comprimir un PDF a 100 KB, pasar fotos a PDF, unir o editar PDF, escanear con OCR y estudiar para el examen CDL y el de ciudadanía.",
+ "publisher": {
+  "@type": "Organization",
+  "name": "BumuStudios",
+  "url": "https://bumustudios.github.io/"
+ }
+}
+</script>
+<style>
+:root{--bg:#f6f6fb;--surface:#fff;--ink:#17172b;--ink-2:#53566c;--line:#e2e2ee;--accent:#4f46e5;--accent-soft:#eeedfd;--ok:#0f7a55}
+@media (prefers-color-scheme:dark){:root{--bg:#0f0f1a;--surface:#191928;--ink:#ececf6;--ink-2:#a7a9c1;--line:#2b2b42;--accent:#a8a1ff;--accent-soft:#23223b;--ok:#5fd3a5}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;padding:0 16px 64px;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Noto Sans Arabic",sans-serif;-webkit-font-smoothing:antialiased}
+main,.top,footer{max-width:760px;margin:0 auto}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;padding:16px 0 8px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:var(--ink);text-decoration:none}
+.brand img{width:36px;height:36px;border-radius:9px}
+.langs{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:2px 12px;font-size:14px}
+.langs a{text-decoration:none;color:var(--ink-2)}.langs a:hover{text-decoration:underline}
+.langs [aria-current]{color:var(--ink);font-weight:700}
+.hero{display:grid;gap:24px;padding:24px 0 8px;align-items:center}
+h1{font-size:clamp(28px,6.4vw,42px);line-height:1.15;letter-spacing:-.02em;margin:0 0 14px}
+.lede{font-size:18px;color:var(--ink-2);margin:0 0 20px}
+.badge{display:inline-block;line-height:0}.badge img{height:72px;width:auto;margin-inline-start:-10px}
+.note{font-size:14px;color:var(--ink-2);margin:6px 0 0}
+.phone{justify-self:center;width:min(280px,72vw);height:auto;border-radius:22px;box-shadow:0 12px 40px rgba(40,30,120,.18)}
+h2{font-size:clamp(22px,4.6vw,28px);line-height:1.25;letter-spacing:-.01em;margin:48px 0 16px}
+.facts{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.facts li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.facts b{display:block;font-size:17px;margin-bottom:2px}
+.facts b::before{content:"\2713";color:var(--ok);margin-inline-end:8px}
+.facts span{color:var(--ink-2);font-size:15.5px}
+ol.steps{counter-reset:s;list-style:none;margin:0 0 20px;padding:0}
+ol.steps li{counter-increment:s;position:relative;padding-inline-start:44px;margin-bottom:14px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:700;display:grid;place-items:center;font-size:15px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0 0}
+.shots img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:var(--surface)}
+.faq{border-top:1px solid var(--line)}
+.faq div{border-bottom:1px solid var(--line);padding:4px 0 6px}
+.faq h3{font-size:17.5px;line-height:1.35;margin:14px 0 6px}
+.faq p{margin:0 0 10px;color:var(--ink-2)}
+.cta{margin-top:40px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 20px 16px;text-align:center}
+.cta p{margin:0 0 8px;font-weight:600}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-2)}
+footer p{margin:0 0 8px}
+footer .links{display:flex;flex-wrap:wrap;gap:4px 18px}
+@media (min-width:760px){.hero{grid-template-columns:1.25fr 1fr}.facts{grid-template-columns:1fr 1fr}.shots{max-width:560px}}
+
+.crumbs{font-size:14px;color:var(--ink-2);margin:8px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:2px 6px}
+.crumbs li:not(:last-child)::after{content:"\203A";margin-inline-start:6px}
+.crumbs a{color:var(--ink-2)}
+.answer{background:var(--surface);border:1px solid var(--line);border-inline-start:4px solid var(--accent);border-radius:12px;padding:14px 18px;margin:0 0 8px}
+.answer h2{font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-2);margin:0 0 6px}
+.answer p{margin:0}
+ul.plain{margin:0 0 12px;padding-inline-start:22px}ul.plain li{margin-bottom:8px}
+.glance{background:var(--accent-soft);border-radius:14px;padding:16px 18px;margin-top:40px}
+.glance h2{margin:0 0 8px;font-size:20px}
+.glance ul{margin:0 0 6px;padding-inline-start:20px}
+.glance p{margin:4px 0 0;font-size:15px}
+.related ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.related li a{display:block;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 14px;text-decoration:none}
+.related li a:hover{text-decoration:underline}
+.shotnote{font-size:14px;color:var(--ink-2);margin:6px 0 0}
+.lede{margin-bottom:12px}
+.applist h2{font-size:22px;margin:36px 0 10px}
+.applist p{margin:0 0 8px;color:var(--ink-2)}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Idioma">
+<a class="brand" href="/">BumuStudios</a>
+<ul class="langs">
+<li><a href="/guides/" hreflang="en" lang="en">English</a></li>
+<li><a href="/guides/es/" hreflang="es" lang="es" aria-current="page">Español</a></li>
+<li><a href="/guides/pt/" hreflang="pt" lang="pt">Português</a></li>
+<li><a href="/guides/tr/" hreflang="tr" lang="tr">Türkçe</a></li>
+</ul>
+</nav>
+<main id="main">
+<h1 style="margin-top:14px">Guías paso a paso</h1>
+<p class="lede">Una tarea por página, con los pasos reales, capturas y los límites de cada app.</p>
+<section class="applist related" aria-labelledby="g-imagetopdf">
+<h2 id="g-imagetopdf"><a href="/imagetopdf/es/">ImageToPdf</a></h2>
+<p>fotos a PDF y páginas de PDF a imágenes, en el teléfono y sin marca de agua.</p>
+<ul>
+<li><a href="/imagetopdf/guides/jpg-to-pdf-no-watermark/es/">Cómo convertir JPG a PDF en Android sin marca de agua</a></li>
+<li><a href="/imagetopdf/guides/combine-photos-into-one-pdf/es/">Cómo unir varias fotos en un solo PDF desde el teléfono</a></li>
+<li><a href="/imagetopdf/guides/pdf-to-jpg/es/">Cómo convertir páginas de un PDF en imágenes JPG o PNG en Android</a></li>
+</ul>
+</section>
+<section class="applist related" aria-labelledby="g-pdfshrink">
+<h2 id="g-pdfshrink"><a href="/pdfshrink/es/">PdfShrink</a></h2>
+<p>comprimir un PDF al tamaño que pide un formulario o un correo, como 100 KB o 1 MB, en el teléfono.</p>
+<ul>
+<li><a href="/pdfshrink/guides/compress-pdf-to-100kb/es/">Cómo comprimir un PDF a menos de 100 KB en Android</a></li>
+<li><a href="/pdfshrink/guides/compress-pdf-to-200kb/es/">Cómo reducir un PDF a 200 KB para un formulario en línea</a></li>
+<li><a href="/pdfshrink/guides/compress-pdf-for-email/es/">Cómo hacer un PDF lo bastante pequeño para enviarlo por correo desde el teléfono</a></li>
+<li><a href="/pdfshrink/guides/compress-scanned-pdf/es/">Cómo reducir un PDF escaneado que pesa demasiado</a></li>
+<li><a href="/pdfshrink/guides/compress-pdf-keep-text-sharp/es/">Cómo reducir el tamaño de un PDF y mantener el texto nítido</a></li>
+<li><a href="/pdfshrink/guides/pdf-not-getting-smaller/es/">Por qué tu PDF no se hace más pequeño y qué hacer</a></li>
+</ul>
+</section>
+<section class="applist related" aria-labelledby="g-pdfpages">
+<h2 id="g-pdfpages"><a href="/pdfpages/es/">PdfPages</a></h2>
+<p>ordenar, borrar, girar, añadir y extraer páginas de PDF y unir PDF, en el teléfono.</p>
+<ul>
+<li><a href="/pdfpages/guides/delete-pages-from-pdf/es/">Cómo eliminar páginas de un PDF en Android</a></li>
+<li><a href="/pdfpages/guides/merge-pdf-files/es/">Cómo unir archivos PDF en un teléfono Android</a></li>
+<li><a href="/pdfpages/guides/extract-pages-from-pdf/es/">Cómo extraer páginas de un PDF a un archivo nuevo en Android</a></li>
+</ul>
+</section>
+<section class="applist related" aria-labelledby="g-paperlite">
+<h2 id="g-paperlite"><a href="/paperlite/es/">PaperLite</a></h2>
+<p>escanear documentos, leer su texto en el teléfono (OCR) y exportar PDF con búsqueda.</p>
+<ul>
+<li><a href="/paperlite/guides/scan-document-to-pdf/es/">Cómo escanear un documento a PDF en Android sin marca de agua</a></li>
+<li><a href="/paperlite/guides/scan-to-searchable-pdf/es/">Cómo crear un PDF con búsqueda a partir de un escaneo en Android</a></li>
+<li><a href="/paperlite/guides/copy-text-from-paper-document/es/">Cómo copiar el texto de un documento impreso con el teléfono</a></li>
+<li><a href="/paperlite/guides/copy-text-from-photo/es/">Cómo extraer el texto de una foto en Android</a></li>
+</ul>
+</section>
+<section class="applist related" aria-labelledby="g-textleaf">
+<h2 id="g-textleaf"><a href="/textleaf/">TextLeaf</a></h2>
+<p>editar el texto real de un PDF, mover y cambiar imágenes, firmar, resaltar y añadir notas, en el teléfono.</p>
+<ul>
+<li><a href="/textleaf/guides/edit-text-in-pdf/es/">Cómo editar el texto de un PDF en Android</a></li>
+<li><a href="/textleaf/guides/sign-pdf/es/">Cómo firmar un PDF con el dedo en Android</a></li>
+<li><a href="/textleaf/guides/highlight-and-annotate-pdf/es/">Cómo resaltar y añadir notas a un PDF en Android</a></li>
+<li><a href="/textleaf/guides/type-on-pdf-form/es/">Cómo rellenar un formulario PDF que no tiene campos rellenables</a></li>
+</ul>
+</section>
+<section class="applist related" aria-labelledby="g-cdltest">
+<h2 id="g-cdltest"><a href="/cdltest/es/">CDL Test</a></h2>
+<p>practicar para los exámenes teóricos de la CDL de EE. UU., con cada respuesta explicada en inglés o en español.</p>
+<ul>
+<li><a href="/cdltest/guides/cdl-test-in-spanish/es/">Cómo estudiar para el examen CDL con explicaciones en español</a></li>
+<li><a href="/cdltest/guides/cdl-general-knowledge-test/es/">Examen CDL de conocimientos generales: cuántas preguntas y cómo practicar</a></li>
+<li><a href="/cdltest/guides/cdl-air-brakes-test/es/">Cómo practicar para el examen CDL de frenos de aire</a></li>
+<li><a href="/cdltest/guides/cdl-test-english-only/es/">Cómo prepararte para un examen CDL que solo se da en inglés</a></li>
+</ul>
+</section>
+<section class="applist related" aria-labelledby="g-citizenship">
+<h2 id="g-citizenship"><a href="/citizenship/es/">Citizenship Test</a></h2>
+<p>practicar el examen de educación cívica de ciudadanía de EE. UU. (versión 2025), con explicaciones en inglés o en español.</p>
+<ul>
+<li><a href="/citizenship/guides/civics-test-2025-128-questions/es/">El examen cívico de ciudadanía 2025: 128 preguntas y cómo practicar</a></li>
+<li><a href="/citizenship/guides/citizenship-test-in-spanish/es/">Cómo estudiar el examen de ciudadanía de EE. UU. con explicaciones en español</a></li>
+<li><a href="/citizenship/guides/citizenship-65-20-test/es/">El examen de ciudadanía 65/20: cómo practicar las 20 preguntas con estrella</a></li>
+<li><a href="/citizenship/guides/citizenship-local-answers/es/">Cómo responder las preguntas sobre tus senadores, tu representante y tu gobernador</a></li>
+</ul>
+</section>
+</main>
+<footer>
+<p class="links"><a href="/guides/es/">Todas las guías</a><a href="/">Apps de BumuStudios</a><a href="mailto:bumustudios@gmail.com">Contacto: bumustudios@gmail.com</a></p>
+<p>© 2026 BumuStudios · Actualizado <time datetime="2026-12-10">2026-12-10</time></p>
+<p>Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.</p>
+</footer>
+</body>
+</html>

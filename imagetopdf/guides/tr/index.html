@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ImageToPdf rehberleri: adım adım</title>
+<meta name="description" content="ImageToPdf için adım adım rehberler: fotoğraflardan PDF ve PDF sayfalarından görsel, telefonda ve filigransız.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://bumustudios.github.io/imagetopdf/guides/tr/">
+<link rel="alternate" hreflang="en" href="https://bumustudios.github.io/imagetopdf/guides/">
+<link rel="alternate" hreflang="es" href="https://bumustudios.github.io/imagetopdf/guides/es/">
+<link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/imagetopdf/guides/pt/">
+<link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/imagetopdf/guides/tr/">
+<link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/imagetopdf/guides/">
+<link rel="icon" type="image/png" href="/imagetopdf/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/imagetopdf/assets/icon-192.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="BumuStudios">
+<meta property="og:title" content="ImageToPdf rehberleri: adım adım">
+<meta property="og:description" content="ImageToPdf için adım adım rehberler: fotoğraflardan PDF ve PDF sayfalarından görsel, telefonda ve filigransız.">
+<meta property="og:url" content="https://bumustudios.github.io/imagetopdf/guides/tr/">
+<meta property="og:image" content="https://bumustudios.github.io/imagetopdf/assets/icon-512.png">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "CollectionPage",
+ "name": "ImageToPdf rehberleri: adım adım",
+ "url": "https://bumustudios.github.io/imagetopdf/guides/tr/",
+ "inLanguage": "tr",
+ "hasPart": [
+  {
+   "@type": "HowTo",
+   "name": "Android'de JPG filigransız PDF'e nasıl çevrilir?",
+   "url": "https://bumustudios.github.io/imagetopdf/guides/jpg-to-pdf-no-watermark/tr/"
+  },
+  {
+   "@type": "HowTo",
+   "name": "Birden fazla fotoğraf telefonda tek PDF'te nasıl birleştirilir?",
+   "url": "https://bumustudios.github.io/imagetopdf/guides/combine-photos-into-one-pdf/tr/"
+  },
+  {
+   "@type": "HowTo",
+   "name": "Android'de PDF sayfaları JPG ya da PNG görsele nasıl çevrilir?",
+   "url": "https://bumustudios.github.io/imagetopdf/guides/pdf-to-jpg/tr/"
+  },
+  {
+   "@type": "HowTo",
+   "name": "Fotoğraflardan telefonda parolalı PDF nasıl oluşturulur?",
+   "url": "https://bumustudios.github.io/imagetopdf/guides/password-protect-pdf-from-photos/tr/"
+  },
+  {
+   "@type": "HowTo",
+   "name": "Fotoğraf yazdırmak için A4 ya da Letter PDF'e nasıl çevrilir?",
+   "url": "https://bumustudios.github.io/imagetopdf/guides/photo-to-a4-pdf-for-printing/tr/"
+  },
+  {
+   "@type": "HowTo",
+   "name": "Elle yazılmış ödev fotoğrafları tek PDF olarak nasıl teslim edilir?",
+   "url": "https://bumustudios.github.io/imagetopdf/guides/homework-photos-to-pdf/tr/"
+  },
+  {
+   "@type": "HowTo",
+   "name": "Kimlik kartının önü ve arkası tek PDF'te nasıl birleştirilir?",
+   "url": "https://bumustudios.github.io/imagetopdf/guides/id-card-front-and-back-pdf/tr/"
+  },
+  {
+   "@type": "HowTo",
+   "name": "iPhone'da fotoğraflar filigransız PDF'e nasıl çevrilir?",
+   "url": "https://bumustudios.github.io/imagetopdf/guides/photos-to-pdf-on-iphone/tr/"
+  },
+  {
+   "@type": "HowTo",
+   "name": "Ekran görüntüleri Android'de tek PDF'te nasıl birleştirilir?",
+   "url": "https://bumustudios.github.io/imagetopdf/guides/screenshots-to-pdf/tr/"
+  }
+ ]
+}
+</script>
+<style>
+:root{--bg:#f6f6fb;--surface:#fff;--ink:#17172b;--ink-2:#53566c;--line:#e2e2ee;--accent:#4f46e5;--accent-soft:#eeedfd;--ok:#0f7a55}
+@media (prefers-color-scheme:dark){:root{--bg:#0f0f1a;--surface:#191928;--ink:#ececf6;--ink-2:#a7a9c1;--line:#2b2b42;--accent:#a8a1ff;--accent-soft:#23223b;--ok:#5fd3a5}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;padding:0 16px 64px;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Noto Sans Arabic",sans-serif;-webkit-font-smoothing:antialiased}
+main,.top,footer{max-width:760px;margin:0 auto}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;padding:16px 0 8px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:var(--ink);text-decoration:none}
+.brand img{width:36px;height:36px;border-radius:9px}
+.langs{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:2px 12px;font-size:14px}
+.langs a{text-decoration:none;color:var(--ink-2)}.langs a:hover{text-decoration:underline}
+.langs [aria-current]{color:var(--ink);font-weight:700}
+.hero{display:grid;gap:24px;padding:24px 0 8px;align-items:center}
+h1{font-size:clamp(28px,6.4vw,42px);line-height:1.15;letter-spacing:-.02em;margin:0 0 14px}
+.lede{font-size:18px;color:var(--ink-2);margin:0 0 20px}
+.badge{display:inline-block;line-height:0}.badge img{height:72px;width:auto;margin-inline-start:-10px}
+.note{font-size:14px;color:var(--ink-2);margin:6px 0 0}
+.phone{justify-self:center;width:min(280px,72vw);height:auto;border-radius:22px;box-shadow:0 12px 40px rgba(40,30,120,.18)}
+h2{font-size:clamp(22px,4.6vw,28px);line-height:1.25;letter-spacing:-.01em;margin:48px 0 16px}
+.facts{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.facts li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.facts b{display:block;font-size:17px;margin-bottom:2px}
+.facts b::before{content:"\2713";color:var(--ok);margin-inline-end:8px}
+.facts span{color:var(--ink-2);font-size:15.5px}
+ol.steps{counter-reset:s;list-style:none;margin:0 0 20px;padding:0}
+ol.steps li{counter-increment:s;position:relative;padding-inline-start:44px;margin-bottom:14px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:700;display:grid;place-items:center;font-size:15px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0 0}
+.shots img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:var(--surface)}
+.faq{border-top:1px solid var(--line)}
+.faq div{border-bottom:1px solid var(--line);padding:4px 0 6px}
+.faq h3{font-size:17.5px;line-height:1.35;margin:14px 0 6px}
+.faq p{margin:0 0 10px;color:var(--ink-2)}
+.cta{margin-top:40px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 20px 16px;text-align:center}
+.cta p{margin:0 0 8px;font-weight:600}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-2)}
+footer p{margin:0 0 8px}
+footer .links{display:flex;flex-wrap:wrap;gap:4px 18px}
+@media (min-width:760px){.hero{grid-template-columns:1.25fr 1fr}.facts{grid-template-columns:1fr 1fr}.shots{max-width:560px}}
+
+.crumbs{font-size:14px;color:var(--ink-2);margin:8px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:2px 6px}
+.crumbs li:not(:last-child)::after{content:"\203A";margin-inline-start:6px}
+.crumbs a{color:var(--ink-2)}
+.answer{background:var(--surface);border:1px solid var(--line);border-inline-start:4px solid var(--accent);border-radius:12px;padding:14px 18px;margin:0 0 8px}
+.answer h2{font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-2);margin:0 0 6px}
+.answer p{margin:0}
+ul.plain{margin:0 0 12px;padding-inline-start:22px}ul.plain li{margin-bottom:8px}
+.glance{background:var(--accent-soft);border-radius:14px;padding:16px 18px;margin-top:40px}
+.glance h2{margin:0 0 8px;font-size:20px}
+.glance ul{margin:0 0 6px;padding-inline-start:20px}
+.glance p{margin:4px 0 0;font-size:15px}
+.related ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.related li a{display:block;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 14px;text-decoration:none}
+.related li a:hover{text-decoration:underline}
+.shotnote{font-size:14px;color:var(--ink-2);margin:6px 0 0}
+.lede{margin-bottom:12px}
+.applist h2{font-size:22px;margin:36px 0 10px}
+.applist p{margin:0 0 8px;color:var(--ink-2)}
+.stores{display:flex;flex-wrap:wrap;align-items:center;column-gap:4px}.cta .stores{justify-content:center}.badge.as img{height:48px;width:auto;margin:4px 0}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Dil">
+<a class="brand" href="/imagetopdf/tr/"><img src="/imagetopdf/assets/icon-192.png" width="36" height="36" alt="">ImageToPdf</a>
+<ul class="langs">
+<li><a href="/imagetopdf/guides/" hreflang="en" lang="en">English</a></li>
+<li><a href="/imagetopdf/guides/es/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/imagetopdf/guides/pt/" hreflang="pt" lang="pt">Português</a></li>
+<li><a href="/imagetopdf/guides/tr/" hreflang="tr" lang="tr" aria-current="page">Türkçe</a></li>
+</ul>
+</nav>
+<main id="main">
+<ol class="crumbs"><li><a href="/">BumuStudios</a></li><li><a href="/imagetopdf/tr/">ImageToPdf</a></li></ol>
+<h1 style="margin-top:14px">ImageToPdf rehberleri: adım adım</h1>
+<p class="lede">Her rehber bir işi baştan sona anlatır: gerçek düğmeler ve uygulamanın yapamadıkları.</p>
+<section class="related" aria-label="Rehberler">
+<ul>
+<li><a href="/imagetopdf/guides/jpg-to-pdf-no-watermark/tr/">Android&#x27;de JPG filigransız PDF&#x27;e nasıl çevrilir?</a></li>
+<li><a href="/imagetopdf/guides/combine-photos-into-one-pdf/tr/">Birden fazla fotoğraf telefonda tek PDF&#x27;te nasıl birleştirilir?</a></li>
+<li><a href="/imagetopdf/guides/pdf-to-jpg/tr/">Android&#x27;de PDF sayfaları JPG ya da PNG görsele nasıl çevrilir?</a></li>
+<li><a href="/imagetopdf/guides/password-protect-pdf-from-photos/tr/">Fotoğraflardan telefonda parolalı PDF nasıl oluşturulur?</a></li>
+<li><a href="/imagetopdf/guides/photo-to-a4-pdf-for-printing/tr/">Fotoğraf yazdırmak için A4 ya da Letter PDF&#x27;e nasıl çevrilir?</a></li>
+<li><a href="/imagetopdf/guides/homework-photos-to-pdf/tr/">Elle yazılmış ödev fotoğrafları tek PDF olarak nasıl teslim edilir?</a></li>
+<li><a href="/imagetopdf/guides/id-card-front-and-back-pdf/tr/">Kimlik kartının önü ve arkası tek PDF&#x27;te nasıl birleştirilir?</a></li>
+<li><a href="/imagetopdf/guides/photos-to-pdf-on-iphone/tr/">iPhone&#x27;da fotoğraflar filigransız PDF&#x27;e nasıl çevrilir?</a></li>
+<li><a href="/imagetopdf/guides/screenshots-to-pdf/tr/">Ekran görüntüleri Android&#x27;de tek PDF&#x27;te nasıl birleştirilir?</a></li>
+</ul>
+</section>
+</main>
+<footer>
+<p class="links"><a href="/imagetopdf/tr/">ImageToPdf: özellikler ve SSS</a><a href="/imagetopdf/privacy/tr/">Gizlilik politikası</a><a href="/guides/tr/">Tüm rehberler</a><a href="/">BumuStudios uygulamaları</a><a href="mailto:bumustudios@gmail.com">İletişim: bumustudios@gmail.com</a></p>
+<p>© 2026 BumuStudios · Güncellendi <time datetime="2026-12-10">2026-12-10</time></p>
+<p>Google Play ve Google Play logosu, Google LLC&#x27;nin ticari markalarıdır.</p>
+<p>Apple, Apple logosu ve App Store, Apple Inc.&#x27;in ABD&#x27;de ve diğer ülkelerde ve bölgelerde tescilli ticari markalarıdır.</p>
+</footer>
+</body>
+</html>

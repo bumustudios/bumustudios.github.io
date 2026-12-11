@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fill &amp; Sign PDF Form: FormLeaf, fill PDF forms on your phone</title>
+<meta name="description" content="FormLeaf fills PDF forms on Android and iPhone: real form fields one by one, or text, ticks, dates and signatures anywhere on a scanned form. On the device, no upload, no account.">
+<link rel="canonical" href="https://bumustudios.github.io/formleaf/">
+<link rel="alternate" hreflang="en" href="https://bumustudios.github.io/formleaf/">
+<link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/formleaf/tr/">
+<link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/formleaf/">
+<link rel="icon" href="/formleaf/assets/icon-192.png">
+<meta property="og:title" content="Fill &amp; Sign PDF Form: FormLeaf, fill PDF forms on your phone">
+<meta property="og:description" content="FormLeaf fills PDF forms on Android and iPhone: real form fields one by one, or text, ticks, dates and signatures anywhere on a scanned form. On the device, no upload, no account.">
+<meta property="og:image" content="https://bumustudios.github.io/formleaf/assets/icon-512.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "FormLeaf", "operatingSystem": "Android, iOS", "applicationCategory": "BusinessApplication", "description": "FormLeaf fills PDF forms on Android and iPhone: real form fields one by one, or text, ticks, dates and signatures anywhere on a scanned form. On the device, no upload, no account.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://bumustudios.github.io/formleaf/", "image": "https://bumustudios.github.io/formleaf/assets/icon-512.png", "publisher": {"@type": "Organization", "name": "BumuStudios", "url": "https://bumustudios.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is my PDF uploaded?", "acceptedAnswer": {"@type": "Answer", "text": "No. FormLeaf fills the form on your device and never uploads it, nor your details or signatures."}}, {"@type": "Question", "name": "Is the signature a legal digital signature?", "acceptedAnswer": {"@type": "Answer", "text": "It is a picture of your signature, like signing on paper and scanning. It is not a certified digital signature."}}, {"@type": "Question", "name": "Can it fill a scanned form?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A scan has no fields, so you tap where each answer goes and place text, ticks, dates and your signature."}}, {"@type": "Question", "name": "What is an XFA form?", "acceptedAnswer": {"@type": "Answer", "text": "A form made with Adobe LiveCycle that only Adobe Acrobat and Adobe Reader can fill. FormLeaf tells you when a file is one and still lets you write on top of the page."}}, {"@type": "Question", "name": "Will the filled PDF open in other apps?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Field answers get real appearances and placements are written into the page, so the copy opens in browsers, Preview, Google Drive and other readers."}}, {"@type": "Question", "name": "Is FormLeaf free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with ads: a banner on Home and Settings and one short ad after a finished save, announced first. On Android a one-time purchase removes the ads."}}]}</script>
+<style>
+:root{--bg:#f6f6fb;--surface:#fff;--ink:#17172b;--ink-2:#53566c;--line:#e2e2ee;--accent:#a3175f;--accent-soft:#fbdbe9;--ok:#0f7a55}
+@media (prefers-color-scheme:dark){:root{--bg:#0f0f1a;--surface:#191928;--ink:#ececf6;--ink-2:#a7a9c1;--line:#2b2b42;--accent:#ff93c0;--accent-soft:#3b1529;--ok:#5fd3a5}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;padding:0 16px 64px;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Noto Sans Arabic",sans-serif;-webkit-font-smoothing:antialiased}
+main,.top,footer{max-width:760px;margin:0 auto}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;padding:16px 0 8px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:var(--ink);text-decoration:none}
+.brand img{width:36px;height:36px;border-radius:9px}
+.langs{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:2px 12px;font-size:14px}
+.langs a{text-decoration:none;color:var(--ink-2)}.langs a:hover{text-decoration:underline}
+.langs [aria-current]{color:var(--ink);font-weight:700}
+.hero{display:grid;gap:24px;padding:24px 0 8px;align-items:center}
+h1{font-size:clamp(28px,6.4vw,42px);line-height:1.15;letter-spacing:-.02em;margin:0 0 14px}
+.lede{font-size:18px;color:var(--ink-2);margin:0 0 20px}
+.badge{display:inline-block;line-height:0}.badge img{height:72px;width:auto;margin-inline-start:-10px}
+.note{font-size:14px;color:var(--ink-2);margin:6px 0 0}
+.phone{justify-self:center;width:min(280px,72vw);height:auto;border-radius:22px;box-shadow:0 12px 40px rgba(14,107,103,.20)}
+h2{font-size:clamp(22px,4.6vw,28px);line-height:1.25;letter-spacing:-.01em;margin:48px 0 16px}
+.facts{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.facts li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.facts b{display:block;font-size:17px;margin-bottom:2px}
+.facts b::before{content:"\2713";color:var(--ok);margin-inline-end:8px}
+.facts span{color:var(--ink-2);font-size:15.5px}
+ol.steps{counter-reset:s;list-style:none;margin:0 0 20px;padding:0}
+ol.steps li{counter-increment:s;position:relative;padding-inline-start:44px;margin-bottom:14px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:700;display:grid;place-items:center;font-size:15px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0 0}
+.shots img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:var(--surface)}
+.faq{border-top:1px solid var(--line)}
+.faq div{border-bottom:1px solid var(--line);padding:4px 0 6px}
+.faq h3{font-size:17.5px;line-height:1.35;margin:14px 0 6px}
+.faq p{margin:0 0 10px;color:var(--ink-2)}
+.cta{margin-top:40px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 20px 16px;text-align:center}
+.cta p{margin:0 0 8px;font-weight:600}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-2)}
+footer p{margin:0 0 8px}
+footer .links{display:flex;flex-wrap:wrap;gap:4px 18px}
+@media (min-width:760px){.hero{grid-template-columns:1.25fr 1fr}.facts{grid-template-columns:1fr 1fr}.shots{max-width:560px}}
+.shots img:only-child{grid-column:1/-1;justify-self:center;max-width:280px}
+
+.shots{display:flex;gap:12px;overflow-x:auto;padding:4px 0 12px;margin:0;list-style:none}.shots li{flex:0 0 auto}.shots img{display:block;height:420px;width:auto;border-radius:14px;border:1px solid var(--line)}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Language">
+<a class="brand" href="/formleaf/"><img src="/formleaf/assets/icon-192.png" width="36" height="36" alt="">FormLeaf</a>
+<ul class="langs">
+<li><a href="/formleaf/" hreflang="en" lang="en" aria-current="page">English</a></li><li><a href="/formleaf/tr/" hreflang="tr" lang="tr">Türkçe</a></li>
+</ul>
+</nav>
+<main id="main">
+<section class="hero">
+<div>
+<h1>Fill &amp; Sign PDF Forms on your phone</h1>
+<p class="lede">FormLeaf finds the fillable fields of a PDF form and takes you through them one at a time, with the right keyboard and a date picker. On a scanned or flat form, tap anywhere to add text, a tick, a cross, a date or your signature. Everything happens on the device; the PDF is never uploaded and no account is needed.</p>
+<a class="badge" href="https://play.google.com/store/apps/details?id=com.bumustudios.formleaf&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=landing&amp;utm_content=en"><img src="/assets/play-badge/badge-en.png" width="646" height="250" alt="Get it on Google Play"></a>
+<p class="note">Free on Google Play for Android 7.0 or newer. The app shows ads; on Android a one-time purchase removes them. No subscription.</p>
+</div>
+</section>
+<section aria-labelledby="facts"><h2 id="facts">What you get</h2><ul class="facts"><li><b>Real PDF form fields</b><span>Text, multi-line, date, checkbox, radio button, dropdown and list fields, filled with a Next button. Required fields are marked.</span></li><li><b>Scanned and flat forms</b><span>Tap the page to place text, a tick, a cross, a dot, a date or your initials. Drag to move, resize or delete.</span></li><li><b>Signatures and initials</b><span>Draw with a finger, type in a handwriting style or photograph your signature on paper; FormLeaf removes the paper.</span></li><li><b>My details</b><span>Type your name, address, email and phone once. Matching fields fill in one tap.</span></li><li><b>Editable or flattened</b><span>Keep the fields editable, or flatten the form so the answers become part of the page.</span></li><li><b>Nothing is uploaded</b><span>Files, details and signatures stay on your device. No account, no watermark.</span></li><li><b>30 languages</b><span>English, Turkish, Spanish, Portuguese, French, German and 24 more.</span></li></ul></section>
+<section aria-labelledby="shots"><h2 id="shots">Screenshots</h2><ul class="shots"><li><img src="/formleaf/assets/shots/en-01.jpg" width="228" height="405" loading="lazy" alt="Guided fill of a PDF form"></li><li><img src="/formleaf/assets/shots/en-02.jpg" width="228" height="405" loading="lazy" alt="My details suggesting an answer"></li><li><img src="/formleaf/assets/shots/en-03.jpg" width="228" height="405" loading="lazy" alt="Ticks, text and a signature on a scanned form"></li><li><img src="/formleaf/assets/shots/en-04.jpg" width="228" height="405" loading="lazy" alt="Choosing a saved signature"></li><li><img src="/formleaf/assets/shots/en-05.jpg" width="228" height="405" loading="lazy" alt="Saving an editable or flattened copy"></li></ul></section>
+<section aria-labelledby="how"><h2 id="how">How to fill a PDF form on your phone</h2><ol class="steps"><li>Open FormLeaf and choose the PDF form, or share it to FormLeaf from another app.</li><li>Tap <b>Start filling</b> and answer one field at a time; <b>Next</b> takes you on. On a scan, switch to <b>Add to page</b> and tap where the answer goes.</li><li>Tap <b>Sign</b> in a signature box, or place your signature anywhere.</li><li>Tap <b>Save</b>, choose editable or flattened, then save a copy or share it.</li></ol></section>
+<section aria-labelledby="faq"><h2 id="faq">Questions people ask</h2><div class="faq"><div><h3>Is my PDF uploaded?</h3><p>No. FormLeaf fills the form on your device and never uploads it, nor your details or signatures.</p></div><div><h3>Is the signature a legal digital signature?</h3><p>It is a picture of your signature, like signing on paper and scanning. It is not a certified digital signature.</p></div><div><h3>Can it fill a scanned form?</h3><p>Yes. A scan has no fields, so you tap where each answer goes and place text, ticks, dates and your signature.</p></div><div><h3>What is an XFA form?</h3><p>A form made with Adobe LiveCycle that only Adobe Acrobat and Adobe Reader can fill. FormLeaf tells you when a file is one and still lets you write on top of the page.</p></div><div><h3>Will the filled PDF open in other apps?</h3><p>Yes. Field answers get real appearances and placements are written into the page, so the copy opens in browsers, Preview, Google Drive and other readers.</p></div><div><h3>Is FormLeaf free?</h3><p>Yes, with ads: a banner on Home and Settings and one short ad after a finished save, announced first. On Android a one-time purchase removes the ads.</p></div></div></section>
+<div class="cta"><p>FormLeaf</p><a class="badge" href="https://play.google.com/store/apps/details?id=com.bumustudios.formleaf&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=landing&amp;utm_content=en"><img src="/assets/play-badge/badge-en.png" width="646" height="250" alt="Get it on Google Play"></a></div>
+</main>
+<footer>
+<p class="links"><a href="/formleaf/privacy/">Privacy policy</a><a href="/">BumuStudios apps</a><a href="mailto:bumustudios@gmail.com">Contact: bumustudios@gmail.com</a></p>
+<p>© 2026 BumuStudios · <time datetime="2026-12-11">2026-12-11</time></p>
+<p>Google Play and the Google Play logo are trademarks of Google LLC. Adobe, Acrobat and LiveCycle are trademarks of their owners; FormLeaf is not affiliated with Adobe.</p>
+</footer>
+</body>
+</html>

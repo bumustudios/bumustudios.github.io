@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDF Sesli Okuma: SpeakLeaf, her PDF için metin okuma</title>
+<meta name="description" content="SpeakLeaf PDF dosyalarını Android, iPhone ve iPad'de cihazınızın çevrimdışı sesleriyle okur. Sayfa numaralarını ve üst bilgileri atlar, sütunları takip eder, cümleyi vurgular, ekran kapalıyken okumayı sürdürür.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://bumustudios.github.io/speakleaf/tr/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "SpeakLeaf", "alternateName": "PDF Sesli Okuma: SpeakLeaf", "operatingSystem": "Android, iOS", "applicationCategory": "UtilitiesApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "BumuStudios"}, "description": "SpeakLeaf PDF dosyalarını Android, iPhone ve iPad'de cihazınızın çevrimdışı sesleriyle okur. Sayfa numaralarını ve üst bilgileri atlar, sütunları takip eder, cümleyi vurgular, ekran kapalıyken okumayı sürdürür."}</script>
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f4f6f8;
+    --surface-strong: #e9eef2;
+    --text: #14181c;
+    --muted: #55606a;
+    --rule: #d9e0e6;
+    --accent: #0f766e;
+    --accent-soft: #ddf3f0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111417;
+      --surface: #191d21;
+      --surface-strong: #22282d;
+      --text: #e8ecef;
+      --muted: #a3adb6;
+      --rule: #2c3338;
+      --accent: #6fd3c7;
+      --accent-soft: #0f2e2b;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    padding: 1.75rem 1.15rem 4rem;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 44rem; margin: 0 auto; }
+  header { border-bottom: 1px solid var(--rule); padding-bottom: 1.25rem; margin-bottom: 1.5rem; }
+  h1 { font-size: 1.85rem; line-height: 1.25; margin: 0 0 .4rem; letter-spacing: -.02em; }
+  h2 {
+    font-size: 1.2rem; line-height: 1.3; margin: 2.4rem 0 .7rem;
+    letter-spacing: -.01em; padding-top: .2rem;
+  }
+  h3 { font-size: 1rem; margin: 1.6rem 0 .4rem; }
+  p, ul, ol { margin: 0 0 1rem; }
+  ul, ol { padding-left: 1.35rem; }
+  li { margin-bottom: .45rem; }
+  a { color: var(--accent); text-overflow: ellipsis; overflow-wrap: break-word; }
+  a:hover { text-decoration: none; }
+  .lede { font-size: 1.05rem; color: var(--muted); margin-bottom: 0; }
+  .dates { font-size: .9rem; color: var(--muted); margin: .9rem 0 0; }
+  .dates span { white-space: nowrap; }
+  .callout {
+    background: var(--accent-soft);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    padding: 1rem 1.15rem .35rem;
+    margin: 1.5rem 0 2rem;
+  }
+  .callout p:last-child { margin-bottom: .65rem; }
+  .callout strong { font-weight: 650; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    padding: 1rem 1.15rem .3rem;
+    margin: 1.1rem 0 1.4rem;
+  }
+  .card p:last-child, .card ul:last-child { margin-bottom: 1rem; }
+  code {
+    background: var(--surface-strong);
+    padding: .12em .38em;
+    border-radius: 4px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: .88em;
+  }
+  .table-wrap { overflow-x: auto; margin: 1rem 0 1.4rem; }
+  table { border-collapse: collapse; width: 100%; min-width: 30rem; font-size: .95rem; }
+  th, td { text-align: left; padding: .6rem .7rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-weight: 650; background: var(--surface); }
+  .lang { font-size: .93rem; margin: 0 0 1.5rem; }
+  .lang .sep { color: var(--muted); margin: 0 .45rem; }
+  footer {
+    margin-top: 3rem; padding-top: 1.25rem;
+    border-top: 1px solid var(--rule);
+    font-size: .88rem; color: var(--muted);
+  }
+  @media (min-width: 40rem) {
+    body { padding: 3rem 2rem 5rem; font-size: 18px; }
+    h1 { font-size: 2.25rem; }
+  }
+</style>
+</head>
+<body>
+<main>
+<p class="lang"><a href="/">BumuStudios</a><span class="sep">·</span><a href="../">English</a><span class="sep">·</span><a href="../privacy/tr/">Gizlilik</a></p>
+<header>
+  <h1>PDF Sesli Okuma: SpeakLeaf</h1>
+  <p class="lede">Her PDF'i telefonunuzun sesiyle dinleyin. Çevrimdışı, hiçbir şey yüklenmez, hesap yok.</p>
+</header>
+<div class="callout"><p><a href="https://play.google.com/store/apps/details?id=com.bumustudios.speakleaf">Google Play</a> · <a href="https://apps.apple.com/app/id6846132378">App Store</a></p></div>
+<h2>Temiz okuma</h2>
+<ul>
+<li>Sayfa numaraları, üst ve alt bilgiler atlanır</li>
+<li>Satır sonunda tireyle bölünmüş kelimeler birleştirilir</li>
+<li>İki sütunlu makaleler sütun sütun okunur</li>
+<li>Taranmış sayfalar cihazdaki metin tanımayla okunur</li>
+</ul>
+<h2>İstediğiniz gibi dinleyin</h2>
+<ul>
+<li>Okunan cümle ve ses ilerledikçe kelime vurgulanır</li>
+<li>0,5x ile 3x arası hız ve ton</li>
+<li>Cihazınızda yüklü her ses ve dil</li>
+<li>Cümle ya da sayfa atlama; uyku zamanlayıcı</li>
+</ul>
+<h2>Okuma sürer</h2>
+<ul>
+<li>Ekran kapalıyken ya da başka uygulamadayken okuma devam eder</li>
+<li>Kilit ekranı ve kulaklık kontrolleri</li>
+<li>Her PDF kaldığınız yeri hatırlar</li>
+</ul>
+<h2>Erişilebilir</h2>
+<ul>
+<li>TalkBack ve VoiceOver için tasarlandı: etiketli kontroller, Buradan oku eylemi, başlık olarak sayfalar</li>
+<li>Büyük düğmeler, ayarlanabilir yazı boyutu</li>
+</ul>
+<h2>Gizli</h2>
+<p>PDF'leriniz cihazınızda okunur ve asla yüklenmez. Hesap yoktur. <a href="../privacy/tr/">Gizlilik politikası</a>.</p>
+
+<h2>Sık sorulanlar</h2>
+<h3>SpeakLeaf ücretsiz mi?</h3>
+<p>Evet. Reklam gösterir; kısa bir reklam size bir saat reklamsız kullanım verir.</p>
+<h3>Çevrimdışı çalışır mı?</h3>
+<p>Evet. Metin çıkarma, metin tanıma ve konuşma cihazda çalışır. Reklamlar için bağlantı gerekir.</p>
+<h3>Hangi sesleri kullanabilirim?</h3>
+<p>Cihazınızın metin okuma motorundaki sesleri. Android'de motorun ayarlarından, iPhone'da Ayarlar, Erişilebilirlik, Seslendirilen İçerik, Sesler'den yeni ses ekleyebilirsiniz.</p>
+<h3>Taranmış PDF'leri okur mu?</h3>
+<p>Evet, cihazdaki metin tanımayla. Kötü taramalarda bazı kelimeler hatalı olabilir.</p>
+
+</main>
+</body>
+</html>

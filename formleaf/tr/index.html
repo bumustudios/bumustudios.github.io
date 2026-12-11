@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDF Doldur ve İmzala: FormLeaf, PDF formlarını telefonda doldurun</title>
+<meta name="description" content="FormLeaf PDF formlarını Android ve iPhone&#x27;da doldurur: gerçek form alanlarını tek tek ya da taranmış bir formun her yerine yazı, işaret, tarih ve imza. Cihazda, yükleme yok, hesap yok.">
+<link rel="canonical" href="https://bumustudios.github.io/formleaf/tr/">
+<link rel="alternate" hreflang="en" href="https://bumustudios.github.io/formleaf/">
+<link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/formleaf/tr/">
+<link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/formleaf/">
+<link rel="icon" href="/formleaf/assets/icon-192.png">
+<meta property="og:title" content="PDF Doldur ve İmzala: FormLeaf, PDF formlarını telefonda doldurun">
+<meta property="og:description" content="FormLeaf PDF formlarını Android ve iPhone&#x27;da doldurur: gerçek form alanlarını tek tek ya da taranmış bir formun her yerine yazı, işaret, tarih ve imza. Cihazda, yükleme yok, hesap yok.">
+<meta property="og:image" content="https://bumustudios.github.io/formleaf/assets/icon-512.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "FormLeaf", "operatingSystem": "Android, iOS", "applicationCategory": "BusinessApplication", "description": "FormLeaf PDF formlarını Android ve iPhone'da doldurur: gerçek form alanlarını tek tek ya da taranmış bir formun her yerine yazı, işaret, tarih ve imza. Cihazda, yükleme yok, hesap yok.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://bumustudios.github.io/formleaf/tr/", "image": "https://bumustudios.github.io/formleaf/assets/icon-512.png", "publisher": {"@type": "Organization", "name": "BumuStudios", "url": "https://bumustudios.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "PDF'im yükleniyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. FormLeaf formu cihazınızda doldurur; ne dosyayı ne bilgilerinizi ne de imzalarınızı yükler."}}, {"@type": "Question", "name": "İmza yasal bir dijital imza mı?", "acceptedAnswer": {"@type": "Answer", "text": "İmzanızın bir resmidir; kâğıda imza atıp taramak gibidir. Onaylı bir dijital imza değildir."}}, {"@type": "Question", "name": "Taranmış formu doldurabilir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Taramada alan olmadığı için her cevabın yerine dokunup yazı, işaret, tarih ve imza koyarsınız."}}, {"@type": "Question", "name": "XFA formu nedir?", "acceptedAnswer": {"@type": "Answer", "text": "Adobe LiveCycle ile hazırlanan ve yalnızca Adobe Acrobat ile Adobe Reader'ın doldurabildiği bir form. FormLeaf bunu söyler ve yine de sayfanın üzerine yazmanıza izin verir."}}, {"@type": "Question", "name": "Doldurulan PDF başka uygulamalarda açılır mı?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Alan cevapları gerçek görünümleriyle yazılır, eklenenler sayfaya işlenir; kopya tarayıcılarda, Önizleme'de, Google Drive'da ve diğer okuyucularda açılır."}}, {"@type": "Question", "name": "FormLeaf ücretsiz mi?", "acceptedAnswer": {"@type": "Answer", "text": "Evet, reklamlı: Ana sayfa ve Ayarlar'da bir afiş ve biten bir kaydetmeden sonra önce haber verilen kısa bir reklam. Android'de tek seferlik satın alma reklamları kaldırır."}}]}</script>
+<style>
+:root{--bg:#f6f6fb;--surface:#fff;--ink:#17172b;--ink-2:#53566c;--line:#e2e2ee;--accent:#a3175f;--accent-soft:#fbdbe9;--ok:#0f7a55}
+@media (prefers-color-scheme:dark){:root{--bg:#0f0f1a;--surface:#191928;--ink:#ececf6;--ink-2:#a7a9c1;--line:#2b2b42;--accent:#ff93c0;--accent-soft:#3b1529;--ok:#5fd3a5}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;padding:0 16px 64px;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Noto Sans Arabic",sans-serif;-webkit-font-smoothing:antialiased}
+main,.top,footer{max-width:760px;margin:0 auto}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;padding:16px 0 8px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:var(--ink);text-decoration:none}
+.brand img{width:36px;height:36px;border-radius:9px}
+.langs{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:2px 12px;font-size:14px}
+.langs a{text-decoration:none;color:var(--ink-2)}.langs a:hover{text-decoration:underline}
+.langs [aria-current]{color:var(--ink);font-weight:700}
+.hero{display:grid;gap:24px;padding:24px 0 8px;align-items:center}
+h1{font-size:clamp(28px,6.4vw,42px);line-height:1.15;letter-spacing:-.02em;margin:0 0 14px}
+.lede{font-size:18px;color:var(--ink-2);margin:0 0 20px}
+.badge{display:inline-block;line-height:0}.badge img{height:72px;width:auto;margin-inline-start:-10px}
+.note{font-size:14px;color:var(--ink-2);margin:6px 0 0}
+.phone{justify-self:center;width:min(280px,72vw);height:auto;border-radius:22px;box-shadow:0 12px 40px rgba(14,107,103,.20)}
+h2{font-size:clamp(22px,4.6vw,28px);line-height:1.25;letter-spacing:-.01em;margin:48px 0 16px}
+.facts{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.facts li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.facts b{display:block;font-size:17px;margin-bottom:2px}
+.facts b::before{content:"\2713";color:var(--ok);margin-inline-end:8px}
+.facts span{color:var(--ink-2);font-size:15.5px}
+ol.steps{counter-reset:s;list-style:none;margin:0 0 20px;padding:0}
+ol.steps li{counter-increment:s;position:relative;padding-inline-start:44px;margin-bottom:14px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:700;display:grid;place-items:center;font-size:15px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0 0}
+.shots img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:var(--surface)}
+.faq{border-top:1px solid var(--line)}
+.faq div{border-bottom:1px solid var(--line);padding:4px 0 6px}
+.faq h3{font-size:17.5px;line-height:1.35;margin:14px 0 6px}
+.faq p{margin:0 0 10px;color:var(--ink-2)}
+.cta{margin-top:40px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 20px 16px;text-align:center}
+.cta p{margin:0 0 8px;font-weight:600}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-2)}
+footer p{margin:0 0 8px}
+footer .links{display:flex;flex-wrap:wrap;gap:4px 18px}
+@media (min-width:760px){.hero{grid-template-columns:1.25fr 1fr}.facts{grid-template-columns:1fr 1fr}.shots{max-width:560px}}
+.shots img:only-child{grid-column:1/-1;justify-self:center;max-width:280px}
+
+.shots{display:flex;gap:12px;overflow-x:auto;padding:4px 0 12px;margin:0;list-style:none}.shots li{flex:0 0 auto}.shots img{display:block;height:420px;width:auto;border-radius:14px;border:1px solid var(--line)}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Language">
+<a class="brand" href="/formleaf/"><img src="/formleaf/assets/icon-192.png" width="36" height="36" alt="">FormLeaf</a>
+<ul class="langs">
+<li><a href="/formleaf/" hreflang="en" lang="en">English</a></li><li><a href="/formleaf/tr/" hreflang="tr" lang="tr" aria-current="page">Türkçe</a></li>
+</ul>
+</nav>
+<main id="main">
+<section class="hero">
+<div>
+<h1>PDF formlarını telefonda doldurun ve imzalayın</h1>
+<p class="lede">FormLeaf PDF formunun doldurulabilir alanlarını bulur ve sizi doğru klavye ve tarih seçiciyle tek tek gezdirir. Taranmış ya da düz bir formda istediğiniz yere dokunup yazı, onay işareti, çarpı, tarih ya da imza ekleyin. Her şey cihazda olur; PDF hiç yüklenmez, hesap gerekmez.</p>
+<a class="badge" href="https://play.google.com/store/apps/details?id=com.bumustudios.formleaf&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=landing&amp;utm_content=tr"><img src="/assets/play-badge/badge-tr.png" width="646" height="250" alt="Google Play'den edinin"></a>
+<p class="note">Google Play&#x27;de Android 7.0 ve üstü için ücretsiz. Uygulama reklam gösterir; Android&#x27;de tek seferlik bir satın alma reklamları kaldırır. Abonelik yok.</p>
+</div>
+</section>
+<section aria-labelledby="facts"><h2 id="facts">Neler var</h2><ul class="facts"><li><b>Gerçek PDF form alanları</b><span>Yazı, çok satırlı, tarih, onay kutusu, seçenek düğmesi, açılır liste ve liste alanları, Sonraki düğmesiyle. Zorunlu alanlar işaretli.</span></li><li><b>Taranmış ve düz formlar</b><span>Sayfaya dokunup yazı, onay işareti, çarpı, nokta, tarih ya da paraf ekleyin. Sürükleyip taşıyın, boyutlandırın, silin.</span></li><li><b>İmzalar ve paraflar</b><span>Parmağınızla çizin, el yazısı stilinde yazın ya da kâğıttaki imzanızın fotoğrafını çekin; FormLeaf kâğıdı temizler.</span></li><li><b>Bilgilerim</b><span>Ad, adres, e-posta ve telefonu bir kez yazın. Uyan alanlar tek dokunuşla dolar.</span></li><li><b>Düzenlenebilir ya da düz</b><span>Alanları düzenlenebilir bırakın ya da cevaplar sayfanın parçası olsun diye formu düzleştirin.</span></li><li><b>Hiçbir şey yüklenmez</b><span>Dosyalar, bilgiler ve imzalar cihazınızda kalır. Hesap yok, filigran yok.</span></li><li><b>30 dil</b><span>Türkçe, İngilizce, İspanyolca, Portekizce, Fransızca, Almanca ve 24 dil daha.</span></li></ul></section>
+<section aria-labelledby="shots"><h2 id="shots">Ekran görüntüleri</h2><ul class="shots"><li><img src="/formleaf/assets/shots/tr-01.jpg" width="228" height="405" loading="lazy" alt="PDF formunun alan alan doldurulması"></li><li><img src="/formleaf/assets/shots/tr-02.jpg" width="228" height="405" loading="lazy" alt="Bilgilerim bir cevap öneriyor"></li><li><img src="/formleaf/assets/shots/tr-03.jpg" width="228" height="405" loading="lazy" alt="Taranmış formda işaret, yazı ve imza"></li><li><img src="/formleaf/assets/shots/tr-04.jpg" width="228" height="405" loading="lazy" alt="Kayıtlı imza seçimi"></li><li><img src="/formleaf/assets/shots/tr-05.jpg" width="228" height="405" loading="lazy" alt="Düzenlenebilir ya da düz kopya kaydetme"></li></ul></section>
+<section aria-labelledby="how"><h2 id="how">PDF formu telefonda nasıl doldurulur</h2><ol class="steps"><li>FormLeaf'i açıp PDF formunu seçin ya da başka bir uygulamadan FormLeaf'e paylaşın.</li><li><b>Doldurmaya başla</b>'ya dokunun ve alanları tek tek cevaplayın; <b>Sonraki</b> sizi ilerletir. Taranmış formda <b>Sayfaya ekle</b>'ye geçip cevabın yerine dokunun.</li><li>İmza kutusunda <b>İmzala</b>'ya dokunun ya da imzanızı istediğiniz yere koyun.</li><li><b>Kaydet</b>'e dokunun, düzenlenebilir ya da düz seçin, sonra kopya kaydedin ya da paylaşın.</li></ol></section>
+<section aria-labelledby="faq"><h2 id="faq">Sık sorulanlar</h2><div class="faq"><div><h3>PDF&#x27;im yükleniyor mu?</h3><p>Hayır. FormLeaf formu cihazınızda doldurur; ne dosyayı ne bilgilerinizi ne de imzalarınızı yükler.</p></div><div><h3>İmza yasal bir dijital imza mı?</h3><p>İmzanızın bir resmidir; kâğıda imza atıp taramak gibidir. Onaylı bir dijital imza değildir.</p></div><div><h3>Taranmış formu doldurabilir mi?</h3><p>Evet. Taramada alan olmadığı için her cevabın yerine dokunup yazı, işaret, tarih ve imza koyarsınız.</p></div><div><h3>XFA formu nedir?</h3><p>Adobe LiveCycle ile hazırlanan ve yalnızca Adobe Acrobat ile Adobe Reader&#x27;ın doldurabildiği bir form. FormLeaf bunu söyler ve yine de sayfanın üzerine yazmanıza izin verir.</p></div><div><h3>Doldurulan PDF başka uygulamalarda açılır mı?</h3><p>Evet. Alan cevapları gerçek görünümleriyle yazılır, eklenenler sayfaya işlenir; kopya tarayıcılarda, Önizleme&#x27;de, Google Drive&#x27;da ve diğer okuyucularda açılır.</p></div><div><h3>FormLeaf ücretsiz mi?</h3><p>Evet, reklamlı: Ana sayfa ve Ayarlar&#x27;da bir afiş ve biten bir kaydetmeden sonra önce haber verilen kısa bir reklam. Android&#x27;de tek seferlik satın alma reklamları kaldırır.</p></div></div></section>
+<div class="cta"><p>FormLeaf</p><a class="badge" href="https://play.google.com/store/apps/details?id=com.bumustudios.formleaf&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=landing&amp;utm_content=tr"><img src="/assets/play-badge/badge-tr.png" width="646" height="250" alt="Google Play'den edinin"></a></div>
+</main>
+<footer>
+<p class="links"><a href="/formleaf/privacy/tr/">Gizlilik politikası</a><a href="/">BumuStudios uygulamaları</a><a href="mailto:bumustudios@gmail.com">İletişim: bumustudios@gmail.com</a></p>
+<p>© 2026 BumuStudios · <time datetime="2026-12-11">2026-12-11</time></p>
+<p>Google Play ve Google Play logosu Google LLC&#x27;nin ticari markalarıdır. Adobe, Acrobat ve LiveCycle sahiplerinin markalarıdır; FormLeaf&#x27;in Adobe ile bir bağı yoktur.</p>
+</footer>
+</body>
+</html>

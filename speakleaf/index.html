@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDF Reader Aloud: SpeakLeaf, text to speech for any PDF</title>
+<meta name="description" content="SpeakLeaf reads PDF files aloud on Android, iPhone and iPad with your device's own offline voices. Skips page numbers and headers, follows columns, highlights the sentence, keeps reading with the screen off.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://bumustudios.github.io/speakleaf/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "SpeakLeaf", "alternateName": "PDF Reader Aloud: SpeakLeaf", "operatingSystem": "Android, iOS", "applicationCategory": "UtilitiesApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "BumuStudios"}, "description": "SpeakLeaf reads PDF files aloud on Android, iPhone and iPad with your device's own offline voices. Skips page numbers and headers, follows columns, highlights the sentence, keeps reading with the screen off."}</script>
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f4f6f8;
+    --surface-strong: #e9eef2;
+    --text: #14181c;
+    --muted: #55606a;
+    --rule: #d9e0e6;
+    --accent: #0f766e;
+    --accent-soft: #ddf3f0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111417;
+      --surface: #191d21;
+      --surface-strong: #22282d;
+      --text: #e8ecef;
+      --muted: #a3adb6;
+      --rule: #2c3338;
+      --accent: #6fd3c7;
+      --accent-soft: #0f2e2b;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    padding: 1.75rem 1.15rem 4rem;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 44rem; margin: 0 auto; }
+  header { border-bottom: 1px solid var(--rule); padding-bottom: 1.25rem; margin-bottom: 1.5rem; }
+  h1 { font-size: 1.85rem; line-height: 1.25; margin: 0 0 .4rem; letter-spacing: -.02em; }
+  h2 {
+    font-size: 1.2rem; line-height: 1.3; margin: 2.4rem 0 .7rem;
+    letter-spacing: -.01em; padding-top: .2rem;
+  }
+  h3 { font-size: 1rem; margin: 1.6rem 0 .4rem; }
+  p, ul, ol { margin: 0 0 1rem; }
+  ul, ol { padding-left: 1.35rem; }
+  li { margin-bottom: .45rem; }
+  a { color: var(--accent); text-overflow: ellipsis; overflow-wrap: break-word; }
+  a:hover { text-decoration: none; }
+  .lede { font-size: 1.05rem; color: var(--muted); margin-bottom: 0; }
+  .dates { font-size: .9rem; color: var(--muted); margin: .9rem 0 0; }
+  .dates span { white-space: nowrap; }
+  .callout {
+    background: var(--accent-soft);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    padding: 1rem 1.15rem .35rem;
+    margin: 1.5rem 0 2rem;
+  }
+  .callout p:last-child { margin-bottom: .65rem; }
+  .callout strong { font-weight: 650; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    padding: 1rem 1.15rem .3rem;
+    margin: 1.1rem 0 1.4rem;
+  }
+  .card p:last-child, .card ul:last-child { margin-bottom: 1rem; }
+  code {
+    background: var(--surface-strong);
+    padding: .12em .38em;
+    border-radius: 4px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: .88em;
+  }
+  .table-wrap { overflow-x: auto; margin: 1rem 0 1.4rem; }
+  table { border-collapse: collapse; width: 100%; min-width: 30rem; font-size: .95rem; }
+  th, td { text-align: left; padding: .6rem .7rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-weight: 650; background: var(--surface); }
+  .lang { font-size: .93rem; margin: 0 0 1.5rem; }
+  .lang .sep { color: var(--muted); margin: 0 .45rem; }
+  footer {
+    margin-top: 3rem; padding-top: 1.25rem;
+    border-top: 1px solid var(--rule);
+    font-size: .88rem; color: var(--muted);
+  }
+  @media (min-width: 40rem) {
+    body { padding: 3rem 2rem 5rem; font-size: 18px; }
+    h1 { font-size: 2.25rem; }
+  }
+</style>
+</head>
+<body>
+<main>
+<p class="lang"><a href="/">BumuStudios</a><span class="sep">·</span><a href="tr/">Türkçe</a><span class="sep">·</span><a href="privacy/">Privacy</a></p>
+<header>
+  <h1>PDF Reader Aloud: SpeakLeaf</h1>
+  <p class="lede">Listen to any PDF, read aloud by your phone. Offline, nothing uploaded, no account.</p>
+</header>
+<div class="callout"><p><a href="https://play.google.com/store/apps/details?id=com.bumustudios.speakleaf">Google Play</a> · <a href="https://apps.apple.com/app/id6846132378">App Store</a></p></div>
+<h2>Clean reading</h2>
+<ul>
+<li>Page numbers, running headers and footers are skipped</li>
+<li>Words split with a hyphen at the end of a line are joined again</li>
+<li>Two-column articles are read column by column</li>
+<li>Scanned pages are read with on-device text recognition</li>
+</ul>
+<h2>Listen your way</h2>
+<ul>
+<li>The sentence being read is highlighted, and the word as the voice reaches it</li>
+<li>Speed from 0.5x to 3x, and pitch</li>
+<li>Any voice and language installed on your device</li>
+<li>Skip by sentence or by page; sleep timer</li>
+</ul>
+<h2>Keeps going</h2>
+<ul>
+<li>Reading continues with the screen off or in another app</li>
+<li>Lock screen and headphone controls</li>
+<li>Every PDF remembers where you stopped</li>
+</ul>
+<h2>Accessible</h2>
+<ul>
+<li>Built for TalkBack and VoiceOver: labelled controls, a Read from here action, pages as headings</li>
+<li>Large buttons, adjustable text size</li>
+</ul>
+<h2>Private</h2>
+<p>Your PDFs are read on your device and never uploaded. There is no account. <a href="privacy/">Privacy policy</a>.</p>
+
+<h2>FAQ</h2>
+<h3>Is SpeakLeaf free?</h3>
+<p>Yes. It shows ads; one short ad gives you an hour without ads.</p>
+<h3>Does it work offline?</h3>
+<p>Yes. Text extraction, text recognition and speech all run on the device. Ads need a connection.</p>
+<h3>Which voices can I use?</h3>
+<p>The voices of your device's text-to-speech engine. On Android you can add voices in the engine's settings; on iPhone in Settings, Accessibility, Spoken Content, Voices.</p>
+<h3>Can it read scanned PDFs?</h3>
+<p>Yes, with on-device text recognition. Some words can be wrong on poor scans.</p>
+
+</main>
+</body>
+</html>

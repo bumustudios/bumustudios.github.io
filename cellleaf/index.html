@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDF to Excel and CSV on your phone, no upload: CellLeaf</title>
+<meta name="description" content="CellLeaf converts the tables in a PDF, such as bank statements and invoices, into Excel (.xlsx) or CSV files on your Android phone, iPhone or iPad. Numbers and dates become real values. The PDF is never uploaded.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://bumustudios.github.io/cellleaf/">
+<link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cellleaf/">
+<link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/cellleaf/tr/">
+<link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cellleaf/">
+<link rel="icon" type="image/png" href="/cellleaf/assets/icon-192.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "CellLeaf", "alternateName": "PDF to Excel & CSV: CellLeaf", "applicationCategory": "BusinessApplication", "operatingSystem": "Android, iOS, iPadOS", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "CellLeaf converts the tables in a PDF, such as bank statements and invoices, into Excel (.xlsx) or CSV files on your Android phone, iPhone or iPad. Numbers and dates become real values. The PDF is never uploaded.", "publisher": {"@type": "Organization", "name": "BumuStudios"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does CellLeaf upload my PDF?", "acceptedAnswer": {"@type": "Answer", "text": "No. The PDF is read on your phone or iPad, and the tables are written into the spreadsheet on the device. Nothing is sent to a server, and no account is needed."}}, {"@type": "Question", "name": "Can it convert a bank statement to Excel?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. CellLeaf reads the date, description, paid out, paid in and balance columns of bank and card statements, joins a statement that goes on over several pages into one table, and folds a description that wraps onto a second line back into its row. Amounts become numbers and dates become dates, so you can add them up and sort them."}}, {"@type": "Question", "name": "Does it work with scanned PDFs?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Pages that are pictures are read with text recognition on the device: Google ML Kit on Android, Apple Vision on iPhone and iPad. Check the numbers of a scanned page against the PDF before you rely on them."}}, {"@type": "Question", "name": "Can I save as CSV instead of Excel?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Save as Excel writes an .xlsx file; Save as CSV writes a UTF-8 CSV file. CSV uses a semicolon when the PDF writes numbers like 1.234,56, the way Excel reads CSV in those countries; you can change the separator in Settings."}}, {"@type": "Question", "name": "What does it not do?", "acceptedAnswer": {"@type": "Answer", "text": "It does not open password-protected PDFs, it does not read scans in Arabic, Hebrew, Cyrillic, Greek or Thai script, and charts do not become tables."}}, {"@type": "Question", "name": "Is CellLeaf free?", "acceptedAnswer": {"@type": "Answer", "text": "CellLeaf is free to use and shows ads. On Android a one-time purchase removes the ads; on iPhone and iPad an optional rewarded ad removes them for an hour."}}]}]}</script>
+<style>
+:root{--bg:#f6f6fb;--surface:#fff;--ink:#17172b;--ink-2:#53566c;--line:#e2e2ee;--accent:#0e6b67;--accent-soft:#d3eeea;--ok:#0f7a55}
+@media (prefers-color-scheme:dark){:root{--bg:#0f0f1a;--surface:#191928;--ink:#ececf6;--ink-2:#a7a9c1;--line:#2b2b42;--accent:#7fd6cf;--accent-soft:#163533;--ok:#5fd3a5}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;padding:0 16px 64px;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Noto Sans Arabic",sans-serif;-webkit-font-smoothing:antialiased}
+main,.top,footer{max-width:760px;margin:0 auto}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;padding:16px 0 8px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:var(--ink);text-decoration:none}
+.brand img{width:36px;height:36px;border-radius:9px}
+.langs{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:2px 12px;font-size:14px}
+.langs a{text-decoration:none;color:var(--ink-2)}.langs a:hover{text-decoration:underline}
+.langs [aria-current]{color:var(--ink);font-weight:700}
+.hero{display:grid;gap:24px;padding:24px 0 8px;align-items:center}
+h1{font-size:clamp(28px,6.4vw,42px);line-height:1.15;letter-spacing:-.02em;margin:0 0 14px}
+.lede{font-size:18px;color:var(--ink-2);margin:0 0 20px}
+.badge{display:inline-block;line-height:0}.badge img{height:72px;width:auto;margin-inline-start:-10px}
+.note{font-size:14px;color:var(--ink-2);margin:6px 0 0}
+.phone{justify-self:center;width:min(280px,72vw);height:auto;border-radius:22px;box-shadow:0 12px 40px rgba(14,107,103,.20)}
+h2{font-size:clamp(22px,4.6vw,28px);line-height:1.25;letter-spacing:-.01em;margin:48px 0 16px}
+.facts{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.facts li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.facts b{display:block;font-size:17px;margin-bottom:2px}
+.facts b::before{content:"\2713";color:var(--ok);margin-inline-end:8px}
+.facts span{color:var(--ink-2);font-size:15.5px}
+ol.steps{counter-reset:s;list-style:none;margin:0 0 20px;padding:0}
+ol.steps li{counter-increment:s;position:relative;padding-inline-start:44px;margin-bottom:14px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:700;display:grid;place-items:center;font-size:15px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0 0}
+.shots img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:var(--surface)}
+.faq{border-top:1px solid var(--line)}
+.faq div{border-bottom:1px solid var(--line);padding:4px 0 6px}
+.faq h3{font-size:17.5px;line-height:1.35;margin:14px 0 6px}
+.faq p{margin:0 0 10px;color:var(--ink-2)}
+.cta{margin-top:40px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 20px 16px;text-align:center}
+.cta p{margin:0 0 8px;font-weight:600}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-2)}
+footer p{margin:0 0 8px}
+footer .links{display:flex;flex-wrap:wrap;gap:4px 18px}
+@media (min-width:760px){.hero{grid-template-columns:1.25fr 1fr}.facts{grid-template-columns:1fr 1fr}.shots{max-width:560px}}
+.shots img:only-child{grid-column:1/-1;justify-self:center;max-width:280px}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Language"><a class="brand" href="/cellleaf/"><img src="/cellleaf/assets/icon-192.png" width="36" height="36" alt="">CellLeaf</a>
+<ul class="langs"><li><a href="/cellleaf/" hreflang="en" lang="en" aria-current="page">English</a></li><li><a href="/cellleaf/tr/" hreflang="tr" lang="tr">Türkçe</a></li></ul></nav>
+<main id="main">
+<section class="hero"><div><h1>Convert PDF tables and bank statements to Excel or CSV, on your phone</h1><p class="lede">CellLeaf finds the tables in a PDF and saves them as an Excel spreadsheet (.xlsx) or a CSV file. Amounts become real numbers and dates become real dates, tables that go on over several pages are joined, and scanned pages are read with on-device text recognition. The PDF is read on your device and is never uploaded. No account is needed.</p>
+<a class="badge" href="https://play.google.com/store/apps/details?id=com.bumustudios.cellleaf&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=landing&amp;utm_content=en"><img src="/assets/play-badge/badge-en.png" width="646" height="250" alt="Google Play"></a>
+<p class="note">For Android 7.0 or newer, iPhone and iPad. Free to use with ads. In testing: the store pages open when the app is public.</p></div></section>
+<section aria-labelledby="facts"><h2 id="facts">What it does</h2><ul class="facts"><li><b>Real numbers and dates</b><span>Amounts like 1,234.56, 1.234,56, (45.20) or 45.20 DR become numbers; dates become dates. Codes with leading zeros stay text.</span></li><li><b>Bank statements</b><span>Date, description, paid out, paid in and balance; wrapped descriptions folded back into their row.</span></li><li><b>Tables over many pages</b><span>A table that continues on the next page becomes one table; the repeated header row is dropped.</span></li><li><b>Ruled or not</b><span>Tables drawn with lines and tables that only line up in columns are both found.</span></li><li><b>Scanned PDFs</b><span>Pictures of pages are read with on-device text recognition.</span></li><li><b>Excel or CSV</b><span>Preview every table, choose which ones to keep, one sheet per table or all on one sheet.</span></li><li><b>Nothing is uploaded</b><span>The PDF and the spreadsheet stay on your device. No account.</span></li></ul></section>
+<section aria-labelledby="faq"><h2 id="faq">Questions</h2><details><summary>Does CellLeaf upload my PDF?</summary><p>No. The PDF is read on your phone or iPad, and the tables are written into the spreadsheet on the device. Nothing is sent to a server, and no account is needed.</p></details><details><summary>Can it convert a bank statement to Excel?</summary><p>Yes. CellLeaf reads the date, description, paid out, paid in and balance columns of bank and card statements, joins a statement that goes on over several pages into one table, and folds a description that wraps onto a second line back into its row. Amounts become numbers and dates become dates, so you can add them up and sort them.</p></details><details><summary>Does it work with scanned PDFs?</summary><p>Yes. Pages that are pictures are read with text recognition on the device: Google ML Kit on Android, Apple Vision on iPhone and iPad. Check the numbers of a scanned page against the PDF before you rely on them.</p></details><details><summary>Can I save as CSV instead of Excel?</summary><p>Yes. Save as Excel writes an .xlsx file; Save as CSV writes a UTF-8 CSV file. CSV uses a semicolon when the PDF writes numbers like 1.234,56, the way Excel reads CSV in those countries; you can change the separator in Settings.</p></details><details><summary>What does it not do?</summary><p>It does not open password-protected PDFs, it does not read scans in Arabic, Hebrew, Cyrillic, Greek or Thai script, and charts do not become tables.</p></details><details><summary>Is CellLeaf free?</summary><p>CellLeaf is free to use and shows ads. On Android a one-time purchase removes the ads; on iPhone and iPad an optional rewarded ad removes them for an hour.</p></details></section>
+<footer><p><a href="/cellleaf/privacy/">Privacy policy</a> · BumuStudios · bumustudios@gmail.com</p>
+<p>Excel is a trademark of Microsoft Corporation. CellLeaf is not affiliated with Microsoft.</p></footer>
+</main>
+</body>
+</html>

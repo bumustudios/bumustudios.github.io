@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDF'den Excel ve CSV'ye, telefonda, yüklemeden: CellLeaf</title>
+<meta name="description" content="CellLeaf, banka ekstresi ve fatura gibi PDF'lerdeki tabloları Android telefonunuzda, iPhone veya iPad'inizde Excel (.xlsx) veya CSV dosyasına çevirir. Sayılar ve tarihler gerçek değer olur. PDF asla yüklenmez.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://bumustudios.github.io/cellleaf/tr/">
+<link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cellleaf/">
+<link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/cellleaf/tr/">
+<link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cellleaf/">
+<link rel="icon" type="image/png" href="/cellleaf/assets/icon-192.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "CellLeaf", "alternateName": "PDF to Excel & CSV: CellLeaf", "applicationCategory": "BusinessApplication", "operatingSystem": "Android, iOS, iPadOS", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "CellLeaf, banka ekstresi ve fatura gibi PDF'lerdeki tabloları Android telefonunuzda, iPhone veya iPad'inizde Excel (.xlsx) veya CSV dosyasına çevirir. Sayılar ve tarihler gerçek değer olur. PDF asla yüklenmez.", "publisher": {"@type": "Organization", "name": "BumuStudios"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "CellLeaf PDF'imi yükler mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. PDF telefonunuzda veya iPad'inizde okunur, tablolar elektronik tabloya cihazda yazılır. Hiçbir sunucuya bir şey gönderilmez, hesap gerekmez."}}, {"@type": "Question", "name": "Banka ekstresini Excel'e çevirebilir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. CellLeaf banka ve kart ekstrelerindeki tarih, açıklama, borç, alacak ve bakiye sütunlarını okur, birden çok sayfaya yayılan ekstreyi tek tabloda birleştirir ve ikinci satıra taşan açıklamayı kendi satırına geri katar. Tutarlar sayı, tarihler tarih olur; toplayıp sıralayabilirsiniz."}}, {"@type": "Question", "name": "Taranmış PDF'lerde çalışır mı?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Resim olan sayfalar cihazdaki metin tanıma ile okunur: Android'de Google ML Kit, iPhone ve iPad'de Apple Vision. Taranmış bir sayfanın rakamlarına güvenmeden önce PDF ile karşılaştırın."}}, {"@type": "Question", "name": "Excel yerine CSV kaydedebilir miyim?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Excel olarak kaydet .xlsx dosyası, CSV olarak kaydet UTF-8 CSV dosyası yazar. PDF sayıları 1.234,56 gibi yazıyorsa CSV noktalı virgül kullanır; ayırıcıyı Ayarlar'dan değiştirebilirsiniz."}}, {"@type": "Question", "name": "Neleri yapmaz?", "acceptedAnswer": {"@type": "Answer", "text": "Parolalı PDF'leri açmaz, Arapça, İbranice, Kiril, Yunan veya Tay alfabesindeki taramaları okumaz, grafikleri tabloya çevirmez."}}, {"@type": "Question", "name": "CellLeaf ücretsiz mi?", "acceptedAnswer": {"@type": "Answer", "text": "CellLeaf'i kullanmak ücretsizdir ve reklam gösterir. Android'de tek seferlik bir satın alma reklamları kaldırır; iPhone ve iPad'de isteğe bağlı ödüllü reklam bir saat reklamsız kullanım verir."}}]}]}</script>
+<style>
+:root{--bg:#f6f6fb;--surface:#fff;--ink:#17172b;--ink-2:#53566c;--line:#e2e2ee;--accent:#0e6b67;--accent-soft:#d3eeea;--ok:#0f7a55}
+@media (prefers-color-scheme:dark){:root{--bg:#0f0f1a;--surface:#191928;--ink:#ececf6;--ink-2:#a7a9c1;--line:#2b2b42;--accent:#7fd6cf;--accent-soft:#163533;--ok:#5fd3a5}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;padding:0 16px 64px;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Noto Sans Arabic",sans-serif;-webkit-font-smoothing:antialiased}
+main,.top,footer{max-width:760px;margin:0 auto}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;padding:16px 0 8px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:var(--ink);text-decoration:none}
+.brand img{width:36px;height:36px;border-radius:9px}
+.langs{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:2px 12px;font-size:14px}
+.langs a{text-decoration:none;color:var(--ink-2)}.langs a:hover{text-decoration:underline}
+.langs [aria-current]{color:var(--ink);font-weight:700}
+.hero{display:grid;gap:24px;padding:24px 0 8px;align-items:center}
+h1{font-size:clamp(28px,6.4vw,42px);line-height:1.15;letter-spacing:-.02em;margin:0 0 14px}
+.lede{font-size:18px;color:var(--ink-2);margin:0 0 20px}
+.badge{display:inline-block;line-height:0}.badge img{height:72px;width:auto;margin-inline-start:-10px}
+.note{font-size:14px;color:var(--ink-2);margin:6px 0 0}
+.phone{justify-self:center;width:min(280px,72vw);height:auto;border-radius:22px;box-shadow:0 12px 40px rgba(14,107,103,.20)}
+h2{font-size:clamp(22px,4.6vw,28px);line-height:1.25;letter-spacing:-.01em;margin:48px 0 16px}
+.facts{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.facts li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.facts b{display:block;font-size:17px;margin-bottom:2px}
+.facts b::before{content:"\2713";color:var(--ok);margin-inline-end:8px}
+.facts span{color:var(--ink-2);font-size:15.5px}
+ol.steps{counter-reset:s;list-style:none;margin:0 0 20px;padding:0}
+ol.steps li{counter-increment:s;position:relative;padding-inline-start:44px;margin-bottom:14px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:700;display:grid;place-items:center;font-size:15px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0 0}
+.shots img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:var(--surface)}
+.faq{border-top:1px solid var(--line)}
+.faq div{border-bottom:1px solid var(--line);padding:4px 0 6px}
+.faq h3{font-size:17.5px;line-height:1.35;margin:14px 0 6px}
+.faq p{margin:0 0 10px;color:var(--ink-2)}
+.cta{margin-top:40px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 20px 16px;text-align:center}
+.cta p{margin:0 0 8px;font-weight:600}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-2)}
+footer p{margin:0 0 8px}
+footer .links{display:flex;flex-wrap:wrap;gap:4px 18px}
+@media (min-width:760px){.hero{grid-template-columns:1.25fr 1fr}.facts{grid-template-columns:1fr 1fr}.shots{max-width:560px}}
+.shots img:only-child{grid-column:1/-1;justify-self:center;max-width:280px}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Language"><a class="brand" href="/cellleaf/"><img src="/cellleaf/assets/icon-192.png" width="36" height="36" alt="">CellLeaf</a>
+<ul class="langs"><li><a href="/cellleaf/" hreflang="en" lang="en">English</a></li><li><a href="/cellleaf/tr/" hreflang="tr" lang="tr" aria-current="page">Türkçe</a></li></ul></nav>
+<main id="main">
+<section class="hero"><div><h1>PDF tablolarını ve banka ekstrelerini telefonda Excel veya CSV'ye çevirin</h1><p class="lede">CellLeaf bir PDF'deki tabloları bulur ve Excel tablosu (.xlsx) veya CSV dosyası olarak kaydeder. Tutarlar gerçek sayı, tarihler gerçek tarih olur, birden çok sayfaya yayılan tablolar birleştirilir, taranmış sayfalar cihazda metin tanıma ile okunur. PDF cihazınızda okunur ve asla yüklenmez. Hesap gerekmez.</p>
+<a class="badge" href="https://play.google.com/store/apps/details?id=com.bumustudios.cellleaf&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=landing&amp;utm_content=tr"><img src="/assets/play-badge/badge-tr.png" width="646" height="250" alt="Google Play"></a>
+<p class="note">Android 7.0 ve üstü, iPhone ve iPad için. Reklamlı, ücretsiz kullanım. Test aşamasında: mağaza sayfaları uygulama herkese açılınca açılır.</p></div></section>
+<section aria-labelledby="facts"><h2 id="facts">Neler yapar</h2><ul class="facts"><li><b>Gerçek sayı ve tarih</b><span>1.234,56, 1,234.56, (45,20) gibi tutarlar sayı, tarihler tarih olur. Başında sıfır olan kodlar metin kalır.</span></li><li><b>Banka ekstreleri</b><span>Tarih, açıklama, borç, alacak ve bakiye; ikinci satıra taşan açıklamalar kendi satırına katılır.</span></li><li><b>Sayfalara yayılan tablolar</b><span>Sonraki sayfada devam eden tablo tek tablo olur; tekrarlanan başlık satırı atılır.</span></li><li><b>Çizgili ya da çizgisiz</b><span>Çizgilerle çizilmiş tablolar da, yalnızca sütun halinde hizalanan tablolar da bulunur.</span></li><li><b>Taranmış PDF'ler</b><span>Sayfa resimleri cihazda metin tanıma ile okunur.</span></li><li><b>Excel veya CSV</b><span>Her tabloyu önizleyin, istediklerinizi seçin; her tabloya bir sayfa ya da hepsi tek sayfada.</span></li><li><b>Hiçbir şey yüklenmez</b><span>PDF ve tablo cihazınızda kalır. Hesap yok.</span></li></ul></section>
+<section aria-labelledby="faq"><h2 id="faq">Sorular</h2><details><summary>CellLeaf PDF'imi yükler mi?</summary><p>Hayır. PDF telefonunuzda veya iPad'inizde okunur, tablolar elektronik tabloya cihazda yazılır. Hiçbir sunucuya bir şey gönderilmez, hesap gerekmez.</p></details><details><summary>Banka ekstresini Excel'e çevirebilir mi?</summary><p>Evet. CellLeaf banka ve kart ekstrelerindeki tarih, açıklama, borç, alacak ve bakiye sütunlarını okur, birden çok sayfaya yayılan ekstreyi tek tabloda birleştirir ve ikinci satıra taşan açıklamayı kendi satırına geri katar. Tutarlar sayı, tarihler tarih olur; toplayıp sıralayabilirsiniz.</p></details><details><summary>Taranmış PDF'lerde çalışır mı?</summary><p>Evet. Resim olan sayfalar cihazdaki metin tanıma ile okunur: Android'de Google ML Kit, iPhone ve iPad'de Apple Vision. Taranmış bir sayfanın rakamlarına güvenmeden önce PDF ile karşılaştırın.</p></details><details><summary>Excel yerine CSV kaydedebilir miyim?</summary><p>Evet. Excel olarak kaydet .xlsx dosyası, CSV olarak kaydet UTF-8 CSV dosyası yazar. PDF sayıları 1.234,56 gibi yazıyorsa CSV noktalı virgül kullanır; ayırıcıyı Ayarlar'dan değiştirebilirsiniz.</p></details><details><summary>Neleri yapmaz?</summary><p>Parolalı PDF'leri açmaz, Arapça, İbranice, Kiril, Yunan veya Tay alfabesindeki taramaları okumaz, grafikleri tabloya çevirmez.</p></details><details><summary>CellLeaf ücretsiz mi?</summary><p>CellLeaf'i kullanmak ücretsizdir ve reklam gösterir. Android'de tek seferlik bir satın alma reklamları kaldırır; iPhone ve iPad'de isteğe bağlı ödüllü reklam bir saat reklamsız kullanım verir.</p></details></section>
+<footer><p><a href="/cellleaf/privacy/tr/">Gizlilik politikası</a> · BumuStudios · bumustudios@gmail.com</p>
+<p>Excel, Microsoft Corporation'ın ticari markasıdır. CellLeaf'in Microsoft ile bir bağı yoktur.</p></footer>
+</main>
+</body>
+</html>

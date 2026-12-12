@@ -311,9 +311,9 @@ Pages:
 
 CDL Test (CDL Practice Test Español) is an Android study app for the US commercial driver's license (CDL) knowledge test, with every answer explained in English or Spanish.
 
-- Practice rounds of 10 questions by section: General Knowledge, Air Brakes and Combination Vehicles (Class A, B and C), and the Tank Vehicles, Doubles and Triples and Passenger endorsement tests. Hazardous Materials and School Bus questions are not in the app yet.
+- Practice rounds of 10 questions by section: General Knowledge, Air Brakes and Combination Vehicles (Class A, B and C), and the Tank Vehicles, Doubles and Triples, Passenger, Hazardous Materials and School Bus endorsement tests.
 - After every answer: the reason and the CDL manual section it comes from. The question stays in English, as on the test; the explanation is in English or Spanish, switchable with one tap.
-- Exam simulator with the usual state test lengths and the 80% pass mark (General Knowledge 50 questions, 40 to pass; Air Brakes 25, 20 to pass; Combination and each endorsement 20, 16 to pass), no answers until the end.
+- Exam simulator with the usual state test lengths and the 80% pass mark (General Knowledge 50 questions, 40 to pass; Air Brakes 25, 20 to pass; Hazardous Materials 30, 24 to pass; Combination and the other endorsements 20, 16 to pass), no answers until the end.
 - Mistake review (a question leaves the list after two right answers in a row), a readiness score against the 80% line, a test-date countdown, a daily goal and a streak.
 - English-only mode for states that give the knowledge test only in English (the app names Florida and Texas): marked trucking words show their Spanish meaning on tap; an English to Spanish trucking glossary.
 - Questions are original, written from the federal CDL manual. Not affiliated with the FMCSA, the U.S. DOT, AAMVA or any state DMV.

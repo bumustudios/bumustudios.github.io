@@ -24,3 +24,4 @@ User-agent: CCBot
 Allow: /
 
 Sitemap: https://bumustudios.github.io/sitemap.xml
+Sitemap: https://bumustudios.github.io/sitemap.txt

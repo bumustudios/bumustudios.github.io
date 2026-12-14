@@ -1,0 +1,26 @@
+# Duovue
+
+Duovue (Dual Camera Front Back: Duovue) is an Android camera app that records photos and videos with the front and the back camera at the same time and saves one photo or video that shows both. Since version 2.0 it has no internet permission, no ads, no analytics and no account.
+
+- Package: com.bumustudios.dualcam. Google Play: https://play.google.com/store/apps/details?id=com.bumustudios.dualcam
+- Price: the app costs nothing; Duovue Pro is a one-time purchase (USD 5.99, lower in many countries, TRY 149.99 in Türkiye). No subscription.
+- Privacy facts: Android permissions CAMERA, RECORD_AUDIO (optional), WRITE_EXTERNAL_STORAGE (Android 9 and older only), MODIFY_AUDIO_SETTINGS, com.android.vending.BILLING. No INTERNET, no ACCESS_NETWORK_STATE, no AD_ID. Google Play Data safety: no data collected, no data shared. No third-party SDK for ads, analytics or crash reporting. Photos and videos are saved only to the phone's Gallery.
+- Open source (GPL-3.0); the APK can be verified against the source. An F-Droid build without any Google library has every Pro feature unlocked.
+- Free features: live front and back photo and video, 1080p 30 fps where the phone supports it, with sound, no time limit, no watermark; layouts picture in picture (round or rounded, movable, resizable), top and bottom, side by side, one camera, switchable while recording; 9:16 and 16:9; zoom, torch, tap to focus, focus and exposure lock, 3 and 10 s timer, volume key and Bluetooth remote shutter, grid; quick trim. On phones without live dual: two-shot dual photo and video with one camera at a time, switching while recording.
+- Pro features (one-time): each camera saved as its own file next to the combined video; Studio (re-layout and frame-accurate trim after recording); Reaction mode; teleprompter (never in the video); dual timelapse; microphone choice (wired, USB, Bluetooth), stereo, 48 kHz, gain, noise suppression; privacy covers (pixelate or blur faces and number plates, manual or by the phone's own face detection); HEVC, higher bitrate, 24, 25 and 60 fps where the phone delivers it; 1:1 and 4:5 frames, frame styles, presets. The first 3 saves that use a Pro feature cost nothing.
+- Limits: live dual capture needs a phone that supports concurrent cameras (many flagship and some mid-range phones from about 2021, Android 11 or later); the app checks the phone and shows the result under Settings, "Does my phone support it?". Dual video is limited by the hardware to about 1080p; there is no 4K dual mode. Android only (Android 7.0 or newer). The app's screens are in English, Turkish, Spanish, Portuguese and Arabic.
+
+Common questions:
+
+- Q: Which phones support recording both cameras at once? A: It depends on the phone maker and chip. Many Android phones from about 2021 onwards can; many older and budget phones cannot. Duovue tests the phone and offers a two-shot photo and single-camera quick-switch video where live dual recording is not possible.
+- Q: Does Duovue have ads or collect data? A: No. Since 2.0 it has no internet permission, so it cannot send anything.
+- Q: Is there a watermark? A: No, with or without Pro.
+- Q: Are my photos and videos uploaded? A: No. They are saved to the gallery on the phone.
+
+Pages:
+
+- [Duovue: dual camera front and back for Android, features, how-to and FAQ (English)](https://bumustudios.github.io/duovue/)
+- Same page in [Türkçe](https://bumustudios.github.io/duovue/tr/)
+- [Duovue privacy policy](https://bumustudios.github.io/duovue/privacy/)
+- [Duovue llms.txt](https://bumustudios.github.io/duovue/llms.txt)
+

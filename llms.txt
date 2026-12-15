@@ -234,6 +234,25 @@ Pages:
 - Same page in [Türkçe](https://bumustudios.github.io/pulserunner/tr/), [Español](https://bumustudios.github.io/pulserunner/es/), [Português](https://bumustudios.github.io/pulserunner/pt/), [हिन्दी](https://bumustudios.github.io/pulserunner/hi/), [العربية](https://bumustudios.github.io/pulserunner/ar/), [Deutsch](https://bumustudios.github.io/pulserunner/de/), [Français](https://bumustudios.github.io/pulserunner/fr/)
 - [Pulse Runner privacy policy](https://bumustudios.github.io/pulserunner/privacy/)
 
+## Streetbound (Android)
+
+Streetbound (Streetbound: Beat Em Up RPG) is a single-player 2D pixel-art beat 'em up with role-playing growth for Android: fight street gangs and bosses district by district through a harbour city.
+
+- Combat: punch, kick, jump, grab and throw, combos, a running shoulder charge, and crates, bottles and pipes to swing or throw. Touch controls (resizable buttons), gamepad and keyboard. Easy, Normal and Hard.
+- Three districts so far (Tidegate Market, Copperhill Steps, Meridian Green) with 10 main quests, 7 side quests, three bosses (Anchor Tasso, Ziva Quill, Lucan Ashby) and three enforcers; more districts are coming in updates. Districts only go forward: moving on closes the one behind. One market street per district (bookseller, potion seller, tailor), a minimap and lantern posts that heal and save.
+- RPG growth: level cap 60, 3 stat points per level (strength, endurance, speed, defense, skill); one skill pick at levels 10, 20, 30, 40, 50 and 60 from six (Guard Shield, Power Strike, Shockwave, Freeze, Haste, Second Wind); clothes that change the hero's look and stats and upgrade to +3; books that give a permanent stat bonus or a fighting technique; health and mana potions in three sizes.
+- Free with ads: a main-menu banner and full-screen ads only at natural breaks (district change, after a boss win, back to the main menu), never during a fight or a boss, not in the first five minutes, at least four minutes apart. Optional rewarded ads only when the player chooses (get up after a defeat without the money penalty, reset skill picks once a day). An optional one-time Remove Ads purchase; no subscription.
+- Plays fully offline; the internet is used only for ads (Google AdMob and its mediation partners), Google Play (purchase, updates, the optional Google Play Games with 20 achievements and 3 leaderboards) and Firebase usage statistics and crash reports, which can be switched off in the game. No account needed.
+- Saves automatically, with three save slots and manual saves from the pause menu; saves stay on the phone (no cloud save) and are deleted on uninstall. The game installs updates by itself on the main menu.
+- Requires Android 7.1 or newer; phones and tablets, landscape only; about 38 MB download on most phones. Not on iPhone at the moment. The game's screens are in English, Turkish, Spanish and Brazilian Portuguese. For players 13 and older (stylized violence, no blood).
+- Google Play: https://play.google.com/store/apps/details?id=com.bumustudios.streetbound
+
+Pages:
+
+- [Streetbound: how to play and FAQ (English)](https://bumustudios.github.io/streetbound/)
+- Same page in [Türkçe](https://bumustudios.github.io/streetbound/tr/), [Español](https://bumustudios.github.io/streetbound/es/), [Português](https://bumustudios.github.io/streetbound/pt/)
+- [Streetbound privacy policy](https://bumustudios.github.io/streetbound/privacy/)
+
 ## DocLeaf (Android)
 
 DocLeaf is an Android app that converts PDF files to editable Word (.docx) documents on the phone. Live on Google Play.

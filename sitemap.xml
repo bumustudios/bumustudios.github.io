@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://bumustudios.github.io/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://bumustudios.github.io/arrowrush/</loc>
@@ -2835,6 +2835,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/qrpocket/privacy/"/>
   </url>
   <url>
+    <loc>https://bumustudios.github.io/recipes/privacy/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/recipes/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/recipes/privacy/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/recipes/privacy/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/recipes/privacy/tr/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/recipes/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/recipes/privacy/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/recipes/privacy/"/>
+  </url>
+  <url>
     <loc>https://bumustudios.github.io/sealleaf/</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
@@ -2893,6 +2907,42 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/speakleaf/privacy/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/speakleaf/privacy/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/speakleaf/privacy/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/streetbound/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/streetbound/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/streetbound/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/streetbound/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/streetbound/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/streetbound/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/streetbound/es/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/streetbound/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/streetbound/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/streetbound/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/streetbound/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/streetbound/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/streetbound/pt/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/streetbound/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/streetbound/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/streetbound/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/streetbound/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/streetbound/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/streetbound/tr/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/streetbound/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/streetbound/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/streetbound/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/streetbound/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/streetbound/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/streetbound/privacy/</loc>

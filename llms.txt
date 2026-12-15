@@ -236,7 +236,7 @@ Pages:
 
 ## DocLeaf (Android)
 
-DocLeaf is an Android app that converts PDF files to editable Word (.docx) documents on the phone. In closed testing until the Google Play listing is public.
+DocLeaf is an Android app that converts PDF files to editable Word (.docx) documents on the phone. Live on Google Play.
 
 - Real Word tables (merged cells, borders, shading), headings, bullet and numbered lists, web links, columns, headers and footers, right-to-left text, and pictures that keep their position, size, cropping and transparency. Two layouts: Keep layout, or Flowing text. All pages or a range such as 1-5, 9.
 - Scanned PDFs: on-device OCR (Google ML Kit, through Google Play services) for Latin, Chinese, Japanese, Korean and Devanagari scripts; a small model is downloaded once per script. Arabic, Hebrew, Cyrillic, Greek and Thai scans are not supported yet.

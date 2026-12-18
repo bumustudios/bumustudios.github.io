@@ -127,6 +127,44 @@ footer .links{display:flex;flex-wrap:wrap;gap:4px 18px}
 </ul>
 </section>
 
+<section aria-labelledby="open-source">
+<h2 id="open-source">Açık kaynak</h2>
+<p>Duovue'nun kodu GPL-3.0 lisansıyla herkese açıktır. Herkes okuyabilir, derleyebilir ve uygulamanın ne yaptığını kontrol edebilir.</p>
+<ul>
+<li>Kaynak kod: <a href="https://github.com/bumustudios-dev/Duovue">github.com/bumustudios-dev/Duovue</a></li>
+<li>Bu kaynaktan derlenen ve bizim imzaladığımız APK, SHA-256 özetleriyle: <a href="https://github.com/bumustudios-dev/Duovue/releases">GitHub Releases</a>. GitHub APK imza sertifikası SHA-256: <code>39:9A:B5:5C:EF:D3:0A:16:EB:96:CB:FD:C8:B8:DB:FD:5C:FF:4C:BE:37:6F:05:90:D9:23:9B:5E:83:C9:D2:11</code></li>
+<li>F-Droid: henüz yok. Derleme tarifi hazır; F-Droid yeni uygulamaları listelemeden önce inceler. O zamana kadar GitHub APK'sını kullanın.</li>
+<li>Google Play sürümünün Exodus Privacy raporu (izleyiciler ve izinler): <a href="https://reports.exodus-privacy.eu.org/en/reports/com.bumustudios.dualcam/latest/">reports.exodus-privacy.eu.org</a> (2.0.0 için istendi; henüz rapor görünmüyorsa analiz sırada bekliyor)</li>
+<li>Google Play sürümü isteğe bağlı, tek seferlik Duovue Pro satar. GitHub ve F-Droid sürümlerinde tüm Pro özellikleri açıktır ve Google kütüphanesi yoktur.</li>
+</ul>
+<h3>İzinler</h3>
+<table>
+<thead><tr><th>İzin</th><th>Neden</th></tr></thead>
+<tbody>
+<tr><td>Kamera</td><td>Önizleme, fotoğraf ve video</td></tr>
+<tr><td>Mikrofon (isteğe bağlı)</td><td>Videoda ses. Vermezseniz video sessiz kaydedilir</td></tr>
+<tr><td>Ses ayarlarını değiştirme</td><td>Bluetooth kulaklık mikrofonunu kullanmak. İnternet erişimi sağlamaz</td></tr>
+<tr><td>Depolama, yalnız Android 9 ve öncesi</td><td>Pictures ve Movies klasörlerine kaydetmek</td></tr>
+<tr><td>Google Play faturalandırma (yalnız Google Play sürümü)</td><td>Telefondaki Google Play uygulamasına Pro'nun alınıp alınmadığını sormak</td></tr>
+<tr><td>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</td><td>Bir Android destek kütüphanesi ekler; başka uygulamalar uygulamanın iç alıcılarını çağıramasın diye. Ağ izni değildir</td></tr>
+</tbody>
+</table>
+<p>İstenmeyenler: internet, ağ durumu, Wi-Fi durumu, reklam kimliği, konum, kişiler.</p>
+</section>
+
+<section aria-labelledby="verify">
+<h2 id="verify">Nasıl doğrulanır</h2>
+<p>Her madde herkes tarafından kontrol edilebilir. Her sürüm için komutlar ve çıktıları (İngilizce): <a href="https://github.com/bumustudios-dev/Duovue/blob/main/docs/VERIFY.md">VERIFY.md</a>.</p>
+<ol>
+<li><b>Analiz yok, Firebase Analytics yok, Crashlytics veya Sentry yok, reklam SDK'sı yok.</b> Kütüphanelerin tam listesi VERIFY.md'de ve kaynakta; bunlardan biri eklenirse sürüm derlemesi hata verir.</li>
+<li><b>Telemetri yok, hiçbir sunucuya bağlantı yok.</b> Uygulamanın internet izni yok; Android ağ bağlantısı açmasına izin vermez. VERIFY.md, tam bir kullanım boyunca uygulamanın sıfır soket ve sıfır bayt kullandığını, tekrar etme komutlarıyla gösterir.</li>
+<li><b>İnternet izni yok.</b> Telefonda: Ayarlar, Uygulamalar, Duovue, İzinler. Bilgisayarda: APK üzerinde <code>aapt2 dump permissions</code>. Exodus raporu da aynısını gösterir.</li>
+<li><b>Fotoğraf ve videolar telefonda kalır.</b> Pictures/Duovue ve Movies/Duovue klasörlerine kaydedilir; siz paylaşmadıkça telefondan çıkmaz.</li>
+<li><b>APK kaynakla aynıdır.</b> <code>tools/verify-apk.sh v2.0.0 Duovue-2.0.0-fdroid.apk fdroid</code> etiketli kaynağı derler ve imza dışındaki her şeyi karşılaştırır. Google Play sürümü Google tarafından yeniden imzalanır ve bölünür; nasıl karşılaştırılacağı VERIFY.md'de.</li>
+<li><b>Telefonunuzda çift kamera.</b> Canlı çift çekim telefon üreticisine bağlıdır. Ayarlar, "Telefonum destekliyor mu?" telefonunuzun ne bildirdiğini gösterir. 2.0.0 itibarıyla hiçbir telefon modelini gerçek cihazda kendimiz doğrulamadık; çekim hattı emülatörde test edildi. Doğrulanan modeller VERIFY.md'de listelenecek.</li>
+</ol>
+</section>
+
 <section aria-labelledby="faq">
 <h2 id="faq">Sık sorulan sorular</h2>
 <div class="faq">

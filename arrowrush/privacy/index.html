@@ -287,8 +287,8 @@ no custom keys or log messages to crash reports:</p>
     <tr>
       <td>The game's own events, since version 1.2.0 — a level started or ended: its number, mode and board,
       solved or not, the stars, the number of turns and wasted moves, a rounded time and whether extra
-      moves were used; the first lesson begun and completed; a new piece seen; a hint used; a level
-      solved without a wasted move; the daily board won; and a sky, a toy, the flock or the almanac
+      moves were used; the first lesson begun and completed; a new piece seen; a hint used, and whether it came from an ad; a level
+      solved without a wasted move; the daily board won, and how many days are lit in the almanac; and a sky, a toy, the flock or the almanac
       being opened</td>
       <td>Seeing which levels are too hard or too easy and where players stop, and improving them</td>
     </tr>
@@ -313,8 +313,9 @@ no custom keys or log messages to crash reports:</p>
 </table>
 </div>
 
-<p>Analytics records the events in this table; it does not record your touches, your screen or
-anything you type. A crash report shows where in the code the crash happened, not your content. Neither service receives your
+<p>Analytics records the events in this table; it does not record your touches, your screen or anything
+you type. An event of the game's own that had to wait also says how many seconds ago it happened.
+A crash report shows where in the code the crash happened, not your content. Neither service receives your
 name, your email address or any account details.</p>
 <p><strong>When they run.</strong> Crashlytics runs from the first launch of the game, in every
 region. Analytics waits at the first launch until the game has learned from Google's consent tool

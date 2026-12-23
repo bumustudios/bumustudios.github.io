@@ -289,7 +289,8 @@ user property and adds no custom keys or log messages to crash reports:</p>
       <td>The game's own events, since version 1.3.0 — a flight started or ended: the level, the mode,
       finished or not, the stars, the crashes, a rounded share of the notes collected, a rounded time
       and how far it got; the first lesson begun and completed; the bar of a level where a player keeps
-      failing; the daily flight; an encore opened or finished; and a track played in the music room. Two
+      failing; the daily flight; an encore opened or finished; and a track played in the list of tracks, with the number of its
+      instruments. Two
       settings go with them: whether the sound is on, and a rough class of the phone's sound delay</td>
       <td>Seeing which levels are too hard or too easy and where players stop, and keeping the music in time
       with the game</td>
@@ -315,8 +316,9 @@ user property and adds no custom keys or log messages to crash reports:</p>
 </table>
 </div>
 
-<p>Analytics records the events in this table; it does not record your touches, your screen or
-anything you type. A crash report shows where in the code the crash happened, not your content. Neither service receives your
+<p>Analytics records the events in this table; it does not record your touches, your screen or anything
+you type. An event of the game's own that had to wait also says how many seconds ago it happened.
+A crash report shows where in the code the crash happened, not your content. Neither service receives your
 name, your email address or any account details.</p>
 <p><strong>When they run.</strong> Crashlytics runs from the first launch of the game, in every
 region. Analytics waits at the first launch until the game has learned from Google's consent tool

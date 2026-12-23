@@ -149,8 +149,10 @@ yok, abonelik yok, enerji sistemi yok.</p>
   mikrofon, kişiler veya konum izni istemez.</li>
   <li><strong>Sürüşler oynayışınıza göre şekillenmez.</strong> Fizik tamamen belirlenimcidir —
   lastik bant dengeleme yok, sizi izleyen zorluk yok. Bu bir gizlilikten çok adillik özelliğidir
-  ama aynı sözün parçasıdır: oyun kendini oynayışınıza göre değiştirmez. Aşağıda anlatılan kullanım
-  istatistikleri yalnızca sonuçları sayar.</li>
+  ama aynı sözün parçasıdır: oyun, oynayışınıza bakıp kendini zorlaştırmaz ya da kolaylaştırmaz. Sizin
+  için telefonunuzda iki şey yapılır: yeni bir oyuncunun ilk sürüşlerinde yardım satırı görünürken zaman
+  yavaşlar ve devrilen araç yola geri konur; oyuna yetişemeyen bir telefonda da görüntü daha sade çizilir.
+  Aşağıda anlatılan kullanım istatistikleri yalnızca sürüşlerin nasıl geçtiğini sayar.</li>
 </ul>
 
 <h3>Oyunun cihazda sakladıkları</h3>
@@ -159,11 +161,20 @@ bilgi değildir ve bu kaydın kendisi bir yere gönderilmez (kullanım istatisti
 aşağıda kendi bölümünde yazılıdır):</p>
 <ul>
   <li>tema, yazı boyutu, dil, ses, titreşim ve renk körlüğü tercihleriniz;</li>
-  <li>altınlarınız, araçlarınız, yükseltmeleriniz ve bölge başına en iyi mesafeleriniz;</li>
+  <li>altınlarınız, araçlarınız, yükseltmeleriniz, bölge başına en iyi mesafeleriniz, kaç sürüş
+  yaptığınız ve en son seçtiğiniz bölge ile araç;</li>
+  <li>2.0.0 sürümünden itibaren bulduğunuz yerler ve gökyüzleri, yıldızlarınız ve rütbeniz, görevleriniz,
+  denemelerdeki sonuçlarınız ve madalyalarınız, günün yolunu sürdüğünüz günler ve oradaki en iyi sonucunuz,
+  bir de en son günün yolundaki en iyi sürüşünüzün yanınızda hayalet olarak giden kaydı;</li>
+  <li>2.0.0 sürümünden itibaren albümünüzdeki kartpostallar: oyunun kendi sahnelerinden çizdiği küçük
+  resimler; sizin fotoğraflarınız değil;</li>
   <li>oyunun sizden Google Play puanı isteyip istemediği;</li>
   <li>tek seferlik "reklamları kaldır" satın almasının etkin olup olmadığı;</li>
   <li>reklam sıklığını düşük tutmak için kaç geçiş reklamı gösterildiğini tutan bir sayaç.</li>
 </ul>
+<p>Bir kartpostal, yalnızca üzerindeki Paylaş düğmesine dokunursanız telefonunuzdan çıkar: oyun o tek
+resmi Android'in paylaşma menüsünde seçtiğiniz uygulamaya verir; resme orada ne olacağı o uygulamaya
+bağlıdır.</p>
 <p>Bu yerel durum bilgisi, Android bulut yedeklemesinin ve cihazdan cihaza aktarımın dışında
 bırakılmıştır; yani Google Drive'ınıza kopyalanmaz. Google'ın reklam ve rıza bileşenleri de kendi
 ayarlarını cihazda, Google'ın denetiminde tutar; aşağıda anlatılan Google Firebase bileşenleri ise
@@ -284,11 +295,14 @@ tabloda yazılıdır. Önceki sürümler hiçbir şey eklemez. Oyun kullanıcı 
       açtığı</td>
     </tr>
     <tr>
-      <td>Oyunun kendi olayları, 2.0.0 sürümünden itibaren — başlayan veya biten sürüş: bölge, araç, mod,
-      kaçıncı sürüş olduğu, mesafe, süre, nasıl bittiği, altınlar ve numaralar; başlayan veya biten deneme, puanı ve madalyası; ilk sürüşlerde gösterilen yardım satırı; altınla alınan yükseltme
-      veya araç; açılan bölge, bulunan yer, tamamlanan görev veya ulaşılan rütbe; günün yolu; hafif
-      görüntü modunun açılması; sonuç kartının paylaşılması; sürüşe devam teklifinin gösterilmesi veya
-      kullanılması</td>
+      <td>Oyunun kendi olayları, 2.0.0 sürümünden itibaren — başlayan sürüş: bölge, araç, mod, kaçıncı sürüş olduğu ve yükseltme seviyelerinizin toplamı;
+      biten sürüş: bunlardan başka mesafe, süre, nasıl bittiği, altınlar, numaralar, yeni bir rekor olup
+      olmadığı ve sürüşe devam edilip edilmediği; başlayan veya biten deneme: hangi deneme olduğu,
+      bölgesi ve türü, mesafe, nasıl bittiği, puanı ve madalyası; ilk sürüşlerde gösterilen yardım satırı;
+      altınla alınan yükseltme (hangi parça ve seviye) veya araç; açılan bölge; bulunan yer (hangisi);
+      tamamlanan görev (hangisi ve basamağı); ulaşılan rütbe; günün yolunda gidilen mesafe ve o gün ilk kez
+      sürülüp sürülmediği; hafif görüntü modunun açılması; paylaşılan kartpostal (resmi değil, yalnızca
+      bölgesi); mesafesiyle birlikte, sürüşe devam teklifinin gösterilmesi veya kullanılması</td>
       <td>Sürüşlerin nerede bittiğini, hangi bölge, araç ve yükseltmelerin kullanıldığını görmek ve oyunu
       dengelemek</td>
     </tr>

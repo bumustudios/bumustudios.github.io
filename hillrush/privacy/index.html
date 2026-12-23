@@ -147,8 +147,10 @@ collecting coins and fuel, upgrading a five-part vehicle. There are fifteen stag
   contacts or location permission — not on any Android version.</li>
   <li><strong>Runs are not shaped by your play.</strong> The physics is fully deterministic — no
   rubber-banding, no difficulty that watches you. This is a fairness property rather than a
-  privacy one, but it is part of the same promise: the game does not adapt itself to the way you play. The usage
-  statistics described below only count how runs end.</li>
+  privacy one, but it is part of the same promise: the game does not make itself harder or easier by the way you play. Two
+  things are done for you, on your phone: in a new player's first drives time slows down while a hint is
+  shown and the car is put back on the road after it goes over, and on a phone that cannot keep up the
+  picture is drawn more simply. The usage statistics described below only count how runs go.</li>
 </ul>
 
 <h3>What the game stores locally</h3>
@@ -157,11 +159,19 @@ personal information, and this record itself is not sent anywhere (what the usag
 is listed in their own section below):</p>
 <ul>
   <li>your theme, text size, language, sound, vibration and colour-blind choices;</li>
-  <li>your coins, cars, upgrades and best distances per stage;</li>
+  <li>your coins, cars, upgrades and best distances per stage, how many runs you have driven, and the
+  stage and car you chose last;</li>
+  <li>since version 2.0.0, the places and skies you have found, your stars and rank, your tasks, the
+  results and medals of your trials, the days on which you drove the daily road and your best on it, and a
+  replay of your best drive on the latest daily road, which drives beside you as a ghost;</li>
+  <li>since version 2.0.0, the postcards in your album: small pictures the game draws of its own scenes,
+  not photos of yours;</li>
   <li>whether the game has already asked for a Google Play rating;</li>
   <li>whether the one-time "remove ads" purchase is active;</li>
   <li>a counter of how many interstitial ads have been shown, used to keep ad frequency low.</li>
 </ul>
+<p>A postcard leaves your phone only if you tap Share on it: the game then hands that one picture to the
+app you choose in Android's share menu, and what happens to it there is up to that app.</p>
 <p>This local state is deliberately excluded from Android cloud backup and from device-to-device
 transfer, so it is not copied to your Google Drive. Google's advertising and consent components
 also keep their own settings on the device, under Google's control, and the Google Firebase
@@ -280,12 +290,15 @@ no custom keys or log messages to crash reports:</p>
       open</td>
     </tr>
     <tr>
-      <td>The game's own events, since version 2.0.0 — a run started or ended: the stage, the vehicle, the
-      mode, the number of the run, the distance, the time, how it ended, the coins and the stunts; a
-      trial started or ended, with its score and medal; a hint line shown on the first drives; an
-      upgrade or a vehicle bought with coins; a stage opened, a place found, a task or a rank reached;
-      the daily road; the light graphics mode switching on; sharing a result card; and an offer to
-      continue a run shown or used</td>
+      <td>The game's own events, since version 2.0.0 — a run started: the stage, the vehicle, the mode, the number of the run and the sum of your upgrade
+      levels; a run ended: also the distance, the time, how it ended, the coins, the stunts, whether it
+      was a new best and whether it had been continued; a trial started or ended: which trial, its stage
+      and kind, the distance, how it ended, its score and medal; a hint line shown on the first drives;
+      an upgrade bought with coins (which part and level) or a vehicle bought with coins; a stage opened;
+      a place found (which one); a task done (which one and its step); a rank reached; the daily road
+      driven, with the distance and whether it was the first time that day; the light graphics mode
+      switching on; a postcard shared (its stage only, not the picture); and an offer to continue a run
+      shown or used, with the distance</td>
       <td>Seeing where runs end and which stages, vehicles and upgrades are used, and balancing the game</td>
     </tr>
     <tr>

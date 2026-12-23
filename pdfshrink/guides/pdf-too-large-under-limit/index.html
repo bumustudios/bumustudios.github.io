@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDF rejected as too large although it is under the limit</title>
+<meta name="description" content="A form refuses a 2 MB PDF that your phone shows as 2 MB: some systems count 1000 bytes to a KB, others 1024. The sizes that pass both, in one table.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://bumustudios.github.io/pdfshrink/guides/pdf-too-large-under-limit/">
+<link rel="alternate" hreflang="en" href="https://bumustudios.github.io/pdfshrink/guides/pdf-too-large-under-limit/">
+<link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/pdfshrink/guides/pdf-too-large-under-limit/">
+<link rel="icon" type="image/png" href="/pdfshrink/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/pdfshrink/assets/icon-192.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="BumuStudios">
+<meta property="og:title" content="PDF rejected as too large although it is under the limit">
+<meta property="og:description" content="A form refuses a 2 MB PDF that your phone shows as 2 MB: some systems count 1000 bytes to a KB, others 1024. The sizes that pass both, in one table.">
+<meta property="og:url" content="https://bumustudios.github.io/pdfshrink/guides/pdf-too-large-under-limit/">
+<meta property="og:image" content="https://bumustudios.github.io/pdfshrink/assets/feature-graphic-en.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="google-play-app" content="app-id=com.bumustudios.pdfshrink">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "HowTo",
+   "@id": "https://bumustudios.github.io/pdfshrink/guides/pdf-too-large-under-limit/#howto",
+   "name": "Why does a form say my PDF is too large when it is under the limit?",
+   "description": "Because a KB is not the same everywhere. Some systems count 1,000 bytes to a KB, others 1,024, so a file that is 2 MB for one is 2.1 MB for the other. Aim a little lower and both agree: in PdfShrink tap Other size and type 195 KB for a 200 KB limit, 976 KB for 1 MB or 1953 KB for 2 MB.",
+   "inLanguage": "en",
+   "dateModified": "2026-12-23",
+   "tool": {
+    "@type": "HowToTool",
+    "name": "PdfShrink"
+   },
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "text": "Read the limit on the form again: is it for one file, or for all files together?"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "text": "Find the limit in the table below and open your PDF in PdfShrink."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "text": "Tap Other size, type the number from the last column and tap Compress."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "text": "On the Done screen check that it says the file is under your limit, then upload the new file, not the old one."
+    }
+   ],
+   "image": [
+    "https://bumustudios.github.io/pdfshrink/assets/en-02-size.webp",
+    "https://bumustudios.github.io/pdfshrink/assets/en-01-result.webp"
+   ],
+   "totalTime": "PT2M"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://bumustudios.github.io/pdfshrink/guides/pdf-too-large-under-limit/#faq",
+   "inLanguage": "en",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is 1 MB 1000 KB or 1024 KB?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Both are in use. The international standard says 1 MB is 1,000,000 bytes; many programs mean 1,048,576 bytes. A file of 976 KB (counted with 1,024) fits both."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How big is 200 KB in bytes?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "200,000 bytes when counted in thousands, 204,800 when counted with 1,024."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does my phone show another size than my computer?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The file is the same, only the unit differs. Android has counted 1,000 bytes to a kB since version 8."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "BumuStudios",
+     "item": "https://bumustudios.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "PdfShrink",
+     "item": "https://bumustudios.github.io/pdfshrink/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Guides",
+     "item": "https://bumustudios.github.io/pdfshrink/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Why does a form say my PDF is too large when it is under the limit?",
+     "item": "https://bumustudios.github.io/pdfshrink/guides/pdf-too-large-under-limit/"
+    }
+   ]
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://bumustudios.github.io/pdfshrink/#app",
+   "name": "PdfShrink",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Android 7.0 or later",
+   "url": "https://bumustudios.github.io/pdfshrink/",
+   "installUrl": "https://play.google.com/store/apps/details?id=com.bumustudios.pdfshrink",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "BumuStudios",
+    "url": "https://bumustudios.github.io/"
+   }
+  }
+ ]
+}
+</script>
+<style>
+:root{--bg:#f6f6fb;--surface:#fff;--ink:#17172b;--ink-2:#53566c;--line:#e2e2ee;--accent:#4a52e0;--accent-soft:#eef0ff;--ok:#0f7a55}
+@media (prefers-color-scheme:dark){:root{--bg:#0f0f1a;--surface:#191928;--ink:#ececf6;--ink-2:#a7a9c1;--line:#2b2b42;--accent:#b9c0ff;--accent-soft:#24264a;--ok:#5fd3a5}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;padding:0 16px 64px;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Noto Sans Arabic",sans-serif;-webkit-font-smoothing:antialiased}
+main,.top,footer{max-width:760px;margin:0 auto}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;padding:16px 0 8px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:var(--ink);text-decoration:none}
+.brand img{width:36px;height:36px;border-radius:9px}
+.langs{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:2px 12px;font-size:14px}
+.langs a{text-decoration:none;color:var(--ink-2)}.langs a:hover{text-decoration:underline}
+.langs [aria-current]{color:var(--ink);font-weight:700}
+.hero{display:grid;gap:24px;padding:24px 0 8px;align-items:center}
+h1{font-size:clamp(28px,6.4vw,42px);line-height:1.15;letter-spacing:-.02em;margin:0 0 14px}
+.lede{font-size:18px;color:var(--ink-2);margin:0 0 20px}
+.badge{display:inline-block;line-height:0}.badge img{height:72px;width:auto;margin-inline-start:-10px}
+.note{font-size:14px;color:var(--ink-2);margin:6px 0 0}
+.phone{justify-self:center;width:min(280px,72vw);height:auto;border-radius:22px;box-shadow:0 12px 40px rgba(40,30,120,.18)}
+h2{font-size:clamp(22px,4.6vw,28px);line-height:1.25;letter-spacing:-.01em;margin:48px 0 16px}
+.facts{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.facts li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.facts b{display:block;font-size:17px;margin-bottom:2px}
+.facts b::before{content:"\2713";color:var(--ok);margin-inline-end:8px}
+.facts span{color:var(--ink-2);font-size:15.5px}
+ol.steps{counter-reset:s;list-style:none;margin:0 0 20px;padding:0}
+ol.steps li{counter-increment:s;position:relative;padding-inline-start:44px;margin-bottom:14px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:700;display:grid;place-items:center;font-size:15px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0 0}
+.shots img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:var(--surface)}
+.faq{border-top:1px solid var(--line)}
+.faq div{border-bottom:1px solid var(--line);padding:4px 0 6px}
+.faq h3{font-size:17.5px;line-height:1.35;margin:14px 0 6px}
+.faq p{margin:0 0 10px;color:var(--ink-2)}
+.cta{margin-top:40px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 20px 16px;text-align:center}
+.cta p{margin:0 0 8px;font-weight:600}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-2)}
+footer p{margin:0 0 8px}
+footer .links{display:flex;flex-wrap:wrap;gap:4px 18px}
+@media (min-width:760px){.hero{grid-template-columns:1.25fr 1fr}.facts{grid-template-columns:1fr 1fr}.shots{max-width:560px}}
+
+.crumbs{font-size:14px;color:var(--ink-2);margin:8px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:2px 6px}
+.crumbs li:not(:last-child)::after{content:"\203A";margin-inline-start:6px}
+.crumbs a{color:var(--ink-2)}
+.answer{background:var(--surface);border:1px solid var(--line);border-inline-start:4px solid var(--accent);border-radius:12px;padding:14px 18px;margin:0 0 8px}
+.answer h2{font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-2);margin:0 0 6px}
+.answer p{margin:0}
+ul.plain{margin:0 0 12px;padding-inline-start:22px}ul.plain li{margin-bottom:8px}
+.glance{background:var(--accent-soft);border-radius:14px;padding:16px 18px;margin-top:40px}
+.glance h2{margin:0 0 8px;font-size:20px}
+.glance ul{margin:0 0 6px;padding-inline-start:20px}
+.glance p{margin:4px 0 0;font-size:15px}
+.related ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.related li a{display:block;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 14px;text-decoration:none}
+.related li a:hover{text-decoration:underline}
+.shotnote{font-size:14px;color:var(--ink-2);margin:6px 0 0}
+.lede{margin-bottom:12px}
+.applist h2{font-size:22px;margin:36px 0 10px}
+.applist p{margin:0 0 8px;color:var(--ink-2)}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Language">
+<a class="brand" href="/pdfshrink/"><img src="/pdfshrink/assets/icon-192.png" width="36" height="36" alt="">PdfShrink</a>
+
+</nav>
+<main id="main">
+<ol class="crumbs"><li><a href="/">BumuStudios</a></li><li><a href="/pdfshrink/">PdfShrink</a></li><li><a href="/pdfshrink/guides/">Guides</a></li></ol>
+<h1 style="margin-top:14px">Why does a form say my PDF is too large when it is under the limit?</h1>
+<section class="answer" aria-labelledby="answer">
+<h2 id="answer">Short answer</h2>
+<p>Because a KB is not the same everywhere. Some systems count 1,000 bytes to a KB, others 1,024, so a file that is 2 MB for one is 2.1 MB for the other. Aim a little lower and both agree: in PdfShrink tap <b>Other size</b> and type <b>195 KB</b> for a 200 KB limit, <b>976 KB</b> for 1 MB or <b>1953 KB</b> for 2 MB.</p>
+</section>
+<a class="badge" href="https://play.google.com/store/apps/details?id=com.bumustudios.pdfshrink&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=pdf-too-large-under-limit&amp;utm_content=en&amp;referrer=utm_source%3Dbumustudios_site%26utm_medium%3Dweb%26utm_campaign%3Dpdf-too-large-under-limit%26utm_content%3Den"><img src="/assets/play-badge/badge-en.png" width="646" height="250" alt="Get it on Google Play"></a>
+<p class="note">Free on Google Play for Android 7.0 or newer. The app shows ads; a one-time purchase removes them. No subscription.</p>
+
+<section aria-labelledby="steps">
+<h2 id="steps">Step by step</h2>
+<ol class="steps">
+<li>Read the limit on the form again: is it for one file, or for all files together?</li>
+<li>Find the limit in the table below and open your PDF in PdfShrink.</li>
+<li>Tap <b>Other size</b>, type the number from the last column and tap <b>Compress</b>.</li>
+<li>On the Done screen check that it says the file is under your limit, then upload the new file, not the old one.</li>
+</ol>
+<div class="shots"><img src="/pdfshrink/assets/en-02-size.webp" width="540" height="960" alt="To a size: limits of 100 KB, 200 KB, 500 KB, 1 MB, 2 MB and Other size" loading="lazy" decoding="async"><img src="/pdfshrink/assets/en-01-result.webp" width="540" height="960" alt="Done screen: 5.4 MB to 182 KB, 96% smaller, under the 200 KB limit" loading="lazy" decoding="async"></div>
+
+</section>
+<section aria-labelledby="sizes">
+<h2 id="sizes">The size that fits both ways of counting</h2>
+<div style="overflow-x:auto">
+<table style="border-collapse:collapse;width:100%">
+<thead><tr><th scope="col" style="text-align:start;padding:8px 10px;border-bottom:1px solid var(--line)">Limit on the form</th><th scope="col" style="text-align:start;padding:8px 10px;border-bottom:1px solid var(--line)">Strict count, in bytes</th><th scope="col" style="text-align:start;padding:8px 10px;border-bottom:1px solid var(--line)">Type in Other size</th></tr></thead>
+<tbody>
+<tr><th scope="row" style="text-align:start;padding:8px 10px;border-bottom:1px solid var(--line)">100 KB</th><td style="text-align:start;padding:8px 10px;border-bottom:1px solid var(--line)">100,000</td><td style="text-align:start;padding:8px 10px;border-bottom:1px solid var(--line)"><b>97 KB</b></td></tr>
+<tr><th scope="row" style="text-align:start;padding:8px 10px;border-bottom:1px solid var(--line)">200 KB</th><td style="text-align:start;padding:8px 10px;border-bottom:1px solid var(--line)">200,000</td><td style="text-align:start;padding:8px 10px;border-bottom:1px solid var(--line)"><b>195 KB</b></td></tr>
+<tr><th scope="row" style="text-align:start;padding:8px 10px;border-bottom:1px solid var(--line)">500 KB</th><td style="text-align:start;padding:8px 10px;border-bottom:1px solid var(--line)">500,000</td><td style="text-align:start;padding:8px 10px;border-bottom:1px solid var(--line)"><b>488 KB</b></td></tr>
+<tr><th scope="row" style="text-align:start;padding:8px 10px;border-bottom:1px solid var(--line)">1 MB</th><td style="text-align:start;padding:8px 10px;border-bottom:1px solid var(--line)">1,000,000</td><td style="text-align:start;padding:8px 10px;border-bottom:1px solid var(--line)"><b>976 KB</b></td></tr>
+<tr><th scope="row" style="text-align:start;padding:8px 10px;border-bottom:1px solid var(--line)">2 MB</th><td style="text-align:start;padding:8px 10px;border-bottom:1px solid var(--line)">2,000,000</td><td style="text-align:start;padding:8px 10px;border-bottom:1px solid var(--line)"><b>1953 KB</b></td></tr>
+<tr><th scope="row" style="text-align:start;padding:8px 10px;border-bottom:1px solid var(--line)">5 MB</th><td style="text-align:start;padding:8px 10px;border-bottom:1px solid var(--line)">5,000,000</td><td style="text-align:start;padding:8px 10px;border-bottom:1px solid var(--line)"><b>4882 KB</b></td></tr>
+</tbody></table></div>
+</section>
+<section aria-labelledby="sources">
+<h2 id="sources">Checked</h2>
+<p>Checked on December 23, 2026 in PdfShrink 1.0.4 for Android.</p>
+<ul class="plain">
+<li><a href="https://developer.android.com/reference/android/text/format/Formatter">Android developers, Formatter: from Android 8 on, sizes are shown with 1 kB = 1000 bytes</a></li>
+<li><a href="https://physics.nist.gov/cuu/Units/binary.html">NIST, prefixes for binary multiples: 1 MB = 1 000 000 bytes, 1 MiB = 1 048 576 bytes</a></li>
+</ul>
+</section>
+<section aria-labelledby="tips">
+<h2 id="tips">Good to know</h2>
+<ul class="plain">
+<li>PdfShrink counts 1 KB as 1,024 bytes. That is why your file manager can show 205 kB for a file the app calls 200 KB: both are right.</li>
+<li>Uploading the old file by mistake is common. The compressed one has <b>_compressed</b> in its name and is in Documents/PDF Shrink.</li>
+<li>Some forms also limit the number of pages or the length of the file name. The message is often the same.</li>
+</ul>
+</section>
+
+<section aria-labelledby="limits">
+<h2 id="limits">What the app cannot do</h2>
+<ul class="plain">
+<li>If the form still refuses the file, its real limit may be lower than the page says. Try half the size once before you contact support.</li>
+<li>PdfShrink cannot split a document. If the limit is for each file, divide it with PDF Pages.</li>
+</ul>
+</section>
+
+<section aria-labelledby="faq">
+<h2 id="faq">Questions</h2>
+<div class="faq">
+<div><h3>Is 1 MB 1000 KB or 1024 KB?</h3><p>Both are in use. The international standard says 1 MB is 1,000,000 bytes; many programs mean 1,048,576 bytes. A file of 976 KB (counted with 1,024) fits both.</p></div>
+<div><h3>How big is 200 KB in bytes?</h3><p>200,000 bytes when counted in thousands, 204,800 when counted with 1,024.</p></div>
+<div><h3>Why does my phone show another size than my computer?</h3><p>The file is the same, only the unit differs. Android has counted 1,000 bytes to a kB since version 8.</p></div>
+</div>
+</section>
+
+<section class="glance" aria-labelledby="about">
+<h2 id="about">About PdfShrink</h2>
+<ul>
+<li>Android 7.0 or newer. Android only. The app is in 30 languages.</li>
+<li>No watermark, no account, no subscription. Free with ads; a one-time purchase removes them.</li>
+<li>Works offline. Documents are compressed on the phone and never uploaded.</li>
+<li>Your original is never changed: the smaller copy is a new PDF in <i>Documents/PDF Shrink</i>.</li>
+</ul>
+<p><a href="/pdfshrink/">PdfShrink: features and FAQ</a></p>
+</section>
+
+<section class="related" aria-labelledby="related">
+<h2 id="related">Related guides</h2>
+<ul>
+<li><a href="/pdfshrink/guides/compress-pdf-to-200kb/">How to reduce a PDF to 200 KB for an online application form</a></li>
+<li><a href="/pdfshrink/guides/pdf-not-getting-smaller/">Why your PDF will not get smaller, and what to do</a></li>
+<li><a href="/pdfshrink/guides/compress-pdf-to-100kb/">How to compress a PDF to under 100 KB on Android</a></li>
+</ul>
+</section>
+<div class="cta">
+<p>PdfShrink</p>
+<a class="badge" href="https://play.google.com/store/apps/details?id=com.bumustudios.pdfshrink&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=pdf-too-large-under-limit&amp;utm_content=en&amp;referrer=utm_source%3Dbumustudios_site%26utm_medium%3Dweb%26utm_campaign%3Dpdf-too-large-under-limit%26utm_content%3Den"><img src="/assets/play-badge/badge-en.png" width="646" height="250" alt="Get it on Google Play"></a>
+</div>
+</main>
+<footer>
+<p class="links"><a href="/pdfshrink/">PdfShrink: features and FAQ</a><a href="/pdfshrink/privacy/">Privacy policy</a><a href="/guides/">All guides</a><a href="/">BumuStudios apps</a><a href="mailto:bumustudios@gmail.com">Contact: bumustudios@gmail.com</a></p>
+<p>© 2026 BumuStudios · Updated <time datetime="2026-12-23">2026-12-23</time></p>
+<p>Google Play and the Google Play logo are trademarks of Google LLC.</p>
+</footer>
+</body>
+</html>

@@ -106,7 +106,7 @@
 <header>
   <h1>Gizlilik Politikası — Color Pour</h1>
   <p class="lede">Android oyunu, paket adı <code>com.bumustudios.colorpour</code></p>
-  <p class="dates"><span>Yürürlük tarihi: 28 Ağustos 2026.</span> <span>Son güncelleme: 4 Kasım 2026.</span></p>
+  <p class="dates"><span>Yürürlük tarihi: 28 Ağustos 2026.</span> <span>Son güncelleme: 23 Aralık 2026.</span></p>
 <p class="dates">Veri sorumlusu: Burak Gökgöz (BumuStudios), Türkiye — <a href="mailto:bumustudios@gmail.com">bumustudios@gmail.com</a></p>
 </header>
 
@@ -138,12 +138,12 @@ Sonsuz numaralı seviye ve günlük görev vardır. Hesap yok, abonelik yok, ene
 <h2>Oyun tamamen cihazınızda çalışır</h2>
 <p>En önemli bölüm bu, o yüzden açıkça yazıyoruz:</p>
 <ul>
-  <li><strong>Hamleleriniz ve ilerlemeniz yüklenmez.</strong> Oyunun kendine ait bir sunucusu
-  yoktur. İlerlemeniz, yıldızlarınız ve serileriniz oyuna ait hiçbir sunucuya
-  gönderilmez ve oyunun kendine ait bir liderlik tablosu yoktur (Google Play Games'i kullanırsanız
-  onun neler aldığı aşağıda kendi bölümünde anlatılır). Aşağıda anlatılan kullanım istatistikleri oyunun ne zaman
-  açıldığını, hangi ekranların gösterildiğini ve ne kadar süre açık kaldığını kaydeder;
-  hamlelerinizi, yıldızlarınızı ya da ilerlemenizi asla kaydetmez.</li>
+  <li><strong>Kayıtlı oyununuz cihazınızda kalır.</strong> Oyunun kendine ait bir sunucusu yoktur. Kayıtlı ilerlemeniz, yıldızlarınız ve serileriniz yalnızca
+  telefonunuzda tutulur; oyunun kendine ait bir liderlik tablosu yoktur (Google Play Games'i kullanırsanız
+  onun neler aldığı aşağıda kendi bölümünde anlatılır). Aşağıda anlatılan kullanım istatistikleri oyunun ne zaman açıldığını, hangi ekranların
+  gösterildiğini ve ne kadar süre açık kaldığını kaydeder; 1.2.0 sürümünden itibaren seviyelerin
+  nasıl geçtiğini de sayar: örneğin hangi seviyenin başlatıldığını ve çözülüp çözülmediğini. Adınızı
+  ya da kayıtlı oyununuzu asla içermez.</li>
   <li><strong>Günlük görevin sunucuya ihtiyacı yoktur.</strong> Aynı tarihte dünyadaki herkes aynı
   tahtayı alır, çünkü tahta tarihin kendisinden, cihazınızda matematiksel olarak türetilir.
   Hiçbir ağ isteği yapılmaz.</li>
@@ -151,13 +151,14 @@ Sonsuz numaralı seviye ve günlük görev vardır. Hesap yok, abonelik yok, ene
   mikrofon, kişiler veya konum izni istemez.</li>
   <li><strong>Seviyeler oynayışınızdan üretilmez.</strong> Her tahta, numarasının ya da tarihin sabit
   ve belirlenimci bir fonksiyonudur; siz daha görmeden kurulmuştur. Bu bir gizlilikten çok adillik
-  özelliğidir ama aynı sözün parçasıdır: hamlelerinizi ne oyun analiz eder ne de aşağıda anlatılan
-  kullanım istatistikleri — onlar hamlelerinizi hiç görmez.</li>
+  özelliğidir ama aynı sözün parçasıdır: oyun kendini oynayışınıza göre değiştirmez. Aşağıda anlatılan kullanım
+  istatistikleri yalnızca sonuçları sayar.</li>
 </ul>
 
 <h3>Oyunun cihazda sakladıkları</h3>
 <p>Oyun, cihazdaki kendi özel alanında az miktarda durum bilgisi tutar. Bunların hiçbiri kişisel
-bilgi değildir ve hiçbiri bir yere gönderilmez:</p>
+bilgi değildir ve bu kaydın kendisi bir yere gönderilmez (kullanım istatistiklerinin ne içerdiği
+aşağıda kendi bölümünde yazılıdır):</p>
 <ul>
   <li>tema, yazı boyutu, dil, ses, titreşim ve renk körlüğü tercihleriniz;</li>
   <li>açtığınız seviye, seviye başına yıldız ve en iyi puanlarınız, günlük seriniz;</li>
@@ -249,9 +250,10 @@ cihazda sakladığı standart rıza sinyali aracılığıyla bu ortaklara iletil
 <p>Oyunun nasıl kullanıldığını görmek ve çökmeleri bulup düzeltmek için geliştirici oyuna
 iki Google Firebase hizmeti eklemiştir: Google Analytics for Firebase ve Firebase Crashlytics.
 Google bu hizmetleri geliştiricinin veri işleyeni olarak sağlar; hizmetler yalnızca oyunun
-Google Play üzerinden dağıtılan sürümünde çalışır. Oyun, bu hizmetlerin topladıklarına
-kendinden hiçbir şey eklemez — özel olay, kullanıcı kimliği, kullanıcı özelliği, özel anahtar veya
-log kaydı yoktur; yani yalnızca hizmetlerin kendiliğinden yaptığı toplama geçerlidir:</p>
+Google Play üzerinden dağıtılan sürümünde çalışır.
+Oyun, 1.2.0 sürümünden itibaren seviyelerin nasıl geçtiğine dair birkaç olayı kendisi ekler;
+bunlar tabloda yazılıdır. Önceki sürümler hiçbir şey eklemez. Oyun kullanıcı kimliği ve kullanıcı
+özelliği tanımlamaz, çökme raporlarına özel anahtar veya log kaydı eklemez:</p>
 
 <div class="table-wrap">
 <table>
@@ -284,6 +286,15 @@ log kaydı yoktur; yani yalnızca hizmetlerin kendiliğinden yaptığı toplama 
       açtığı</td>
     </tr>
     <tr>
+      <td>Oyunun kendi olayları, 1.2.0 sürümünden itibaren — başlatılan veya biten seviye: adı ve türü, renk
+      sayısı, çözülüp çözülmediği, dökme ve geri alma sayısı, yıldızlar, altın kazanılıp kazanılmadığı,
+      ipucu veya ek tüp kullanılıp kullanılmadığı; günlük bulmacanın sonucu ve haftanın günü; bir
+      ipucunun, dersin veya "hamle kalmadı" uyarısının gösterilmesi; bir odanın veya özel seviyenin
+      açılması, bir hatıranın kazanılması veya bir kartpostalın tamamlanması</td>
+      <td>Hangi seviyelerin fazla zor veya kolay olduğunu ve oyuncuların nerede bıraktığını görmek,
+      seviyeleri iyileştirmek</td>
+    </tr>
+    <tr>
       <td>Oyunun nasıl kurulduğu — Google Play kurulum yönlendiricisi (örneğin mağaza
       sayfası ya da bir kampanya bağlantısı)</td>
       <td>Kurulumların nereden geldiğini saymak</td>
@@ -304,17 +315,19 @@ log kaydı yoktur; yani yalnızca hizmetlerin kendiliğinden yaptığı toplama 
 </table>
 </div>
 
-<p>Analytics bir ekranın gösterildiğini ve ne kadar süre açık kaldığını kaydeder, o ekranda ne
-yaptığınızı değil; bir çökme raporu da çökmenin kodun neresinde olduğunu gösterir, içeriğinizi
+<p>Analytics bu tablodaki olayları kaydeder; dokunuşlarınızı, ekranınızı ya da yazdığınız hiçbir şeyi
+kaydetmez. Bir çökme raporu da çökmenin kodun neresinde olduğunu gösterir, içeriğinizi
 değil. İki hizmet de adınızı, e-posta adresinizi veya herhangi bir hesap bilginizi almaz.</p>
-<p><strong>Ne zaman çalışırlar?</strong> İki hizmet de oyunun ilk açılışından itibaren, her
-bölgede ve herhangi bir rıza formu yanıtlanmadan önce çalışmaya başlar: oyun yanıtınızı beklemeden
-onları başlatır. AEA, Birleşik Krallık ve İsviçre dışında Analytics varsayılan olarak çalışır. AEA'da,
-Birleşik Krallık'ta ve İsviçre'de, aşağıda "Reklam tercihleriniz" bölümünde anlatılan rıza formunu
-yanıtladığınızda Analytics yanıtınıza uyar: tanımlayıcısını cihazınızda saklayıp saklayamayacağı
-("analytics storage") ve verilerin reklam amacıyla ("ad user data") ve reklam kişiselleştirmesi için
-kullanılıp kullanılamayacağı buna göre belirlenir; bu iki reklam amaçlı kullanım, bu bölgelerde siz
-izin verene kadar kapalı kalır. Yanıtınızı dilediğiniz zaman <strong>Ayarlar → Gizlilik
+<p><strong>Ne zaman çalışırlar?</strong> Crashlytics oyunun ilk açılışından itibaren her bölgede
+çalışır. Analytics ilk açılışta bekler: önce oyun, Google'ın rıza aracından sizin için hangi
+kuralların geçerli olduğunu öğrenir. AEA, Birleşik Krallık ve İsviçre dışında Analytics bundan
+sonra varsayılan olarak çalışır. AEA'da, Birleşik Krallık'ta ve İsviçre'de ise aşağıda "Reklam
+tercihleriniz" bölümünde anlatılan rıza formuna verdiğiniz yanıta uyar: tanımlayıcısını
+cihazınızda saklayıp saklayamayacağı ("analytics storage") ve verilerin reklam amacıyla ("ad user
+data") ve reklam kişiselleştirmesi için kullanılıp kullanılamayacağı buna göre belirlenir;
+bunların hepsi bu bölgelerde siz izin verene kadar kapalıdır. Saklamaya izin vermezseniz Analytics
+cihazınızda tanımlayıcı tutmaz, en fazla tanımlayıcı taşımayan temel kullanım sinyalleri
+gönderebilir; oyunun kendi olayları ise hiç gönderilmez. Yanıtınızı dilediğiniz zaman <strong>Ayarlar → Gizlilik
 seçenekleri</strong> yolundan değiştirebilirsiniz; bu giriş gerekli olduğu yerlerde görünür. Çökme
 raporları yanıtınızdan bağımsız olarak gönderilir: Crashlytics, geliştiricinin çökmeleri bulup düzeltme
 yönündeki meşru menfaatine dayanır.</p>

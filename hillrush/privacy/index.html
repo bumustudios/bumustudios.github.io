@@ -106,7 +106,7 @@
 <header>
   <h1>Privacy Policy — Hill Rush</h1>
   <p class="lede">Android game, package <code>com.bumustudios.hillrush</code></p>
-  <p class="dates"><span>Effective date: 28 August 2026.</span> <span>Last updated: 4 November 2026.</span></p>
+  <p class="dates"><span>Effective date: 28 August 2026.</span> <span>Last updated: 23 December 2026.</span></p>
 <p class="dates">Controller: Burak Gökgöz (BumuStudios), Türkiye — <a href="mailto:bumustudios@gmail.com">bumustudios@gmail.com</a></p>
 </header>
 
@@ -137,23 +137,24 @@ collecting coins and fuel, upgrading a five-part vehicle. There are fifteen stag
 <h2>The game runs entirely on your device</h2>
 <p>This is the most important section, so it is stated plainly:</p>
 <ul>
-  <li><strong>Your runs and your progress are not uploaded.</strong> The game has no backend of its
-  own. Your progress and your best distances are not transmitted anywhere
+  <li><strong>Your saved game stays on your device.</strong> The game has no backend of its own. Your saved progress and your best distances are kept only on
+  your phone,
   and there is no leaderboard of the game's own (Google Play Games' achievements and two scores are
-  described in their own section below). The usage statistics described below record when the game
-  is opened, which screens are shown and for how long —
-  never your runs, your distances or your progress.</li>
+  described in their own section below). The usage statistics described below record when the game is opened, which screens are shown and
+  for how long; since version 2.0.0 they also count how runs go: for example, which stage was driven
+  and how far the car got. They never contain your name or your saved game.</li>
   <li><strong>The game reads no files.</strong> It requests no storage, camera, microphone,
   contacts or location permission — not on any Android version.</li>
   <li><strong>Runs are not shaped by your play.</strong> The physics is fully deterministic — no
   rubber-banding, no difficulty that watches you. This is a fairness property rather than a
-  privacy one, but it is part of the same promise: your driving is not analysed — not by the
-  game, and not by the usage statistics described below, which never see it.</li>
+  privacy one, but it is part of the same promise: the game does not adapt itself to the way you play. The usage
+  statistics described below only count how runs end.</li>
 </ul>
 
 <h3>What the game stores locally</h3>
 <p>The game keeps a small amount of state in its own private storage on the device. None of it is
-personal information, and none of it is sent anywhere:</p>
+personal information, and this record itself is not sent anywhere (what the usage statistics contain
+is listed in their own section below):</p>
 <ul>
   <li>your theme, text size, language, sound, vibration and colour-blind choices;</li>
   <li>your coins, cars, upgrades and best distances per stage;</li>
@@ -243,9 +244,10 @@ consent signal that Google's consent tool stores on the device.</p>
 <p>To see how the game is used and to find and fix crashes, the developer has built two Google
 Firebase services into it: Google Analytics for Firebase and Firebase Crashlytics. Google provides
 them as the developer's data processor, and they are active only in the version of the game
-distributed through Google Play. The game adds nothing of its own to what they collect — no
-custom events, no user ID or user properties, no custom keys or log messages — so only their
-automatic collection applies:</p>
+distributed through Google Play.
+Since version 2.0.0 the game adds a few events of its own about how runs go; they are listed in
+the table. Earlier versions add nothing. The game sets no user ID and no user properties and adds
+no custom keys or log messages to crash reports:</p>
 
 <div class="table-wrap">
 <table>
@@ -278,6 +280,15 @@ automatic collection applies:</p>
       open</td>
     </tr>
     <tr>
+      <td>The game's own events, since version 2.0.0 — a run started or ended: the stage, the vehicle, the
+      mode, the number of the run, the distance, the time, how it ended, the coins and the stunts; a
+      trial started or ended, with its score and medal; a hint line shown on the first drives; an
+      upgrade or a vehicle bought with coins; a stage opened, a place found, a task or a rank reached;
+      the daily road; the light graphics mode switching on; sharing a result card; and an offer to
+      continue a run shown or used</td>
+      <td>Seeing where runs end and which stages, vehicles and upgrades are used, and balancing the game</td>
+    </tr>
+    <tr>
       <td>How the game was installed — the Google Play install referrer (for example the store
       listing or a campaign link)</td>
       <td>Counting where installations come from</td>
@@ -298,16 +309,18 @@ automatic collection applies:</p>
 </table>
 </div>
 
-<p>Analytics records that a screen was shown and for how long, not what you do on it, and a crash
-report shows where in the code the crash happened, not your content. Neither service receives your
+<p>Analytics records the events in this table; it does not record your touches, your screen or
+anything you type. A crash report shows where in the code the crash happened, not your content. Neither service receives your
 name, your email address or any account details.</p>
-<p><strong>When they run.</strong> Both services start on the first launch of the game, in every
-region, before any consent form has been answered: the game does not hold them back until you answer.
-Outside the EEA, the UK and Switzerland, Analytics runs by default. In the EEA, the UK and Switzerland,
-once you answer the consent form described below under "Your advertising choices", Analytics follows
-your answer, both for storing its identifier on your device ("analytics storage") and for using the
-data for advertising ("ad user data") and ad personalisation; those two advertising uses stay off
-there until you agree. You can change your answer at any time from
+<p><strong>When they run.</strong> Crashlytics runs from the first launch of the game, in every
+region. Analytics waits at the first launch until the game has learned from Google's consent tool
+which rules apply to you. Outside the EEA, the UK and Switzerland, Analytics then runs by default.
+In the EEA, the UK and Switzerland it follows the answer you give in the consent form described
+below under "Your advertising choices", both for storing its identifier on your device ("analytics
+storage") and for using the data for advertising ("ad user data") and ad personalisation; all of
+these stay off there until you agree. Without your agreement to storage, Analytics keeps no
+identifier on your device and can at most send basic usage signals that carry no identifier, and
+the game's own events are not sent at all. You can change your answer at any time from
 <strong>Settings → Privacy options</strong>; the entry appears where it is required. Crash reports
 are sent whatever you answer: Crashlytics relies on the developer's legitimate interest in finding and
 fixing crashes.</p>

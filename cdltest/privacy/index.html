@@ -106,18 +106,15 @@
 <header>
   <h1>Privacy Policy — CDL Test</h1>
   <p class="lede">Android app, package <code>com.bumustudios.cdltest</code> (on Google Play as "CDL Practice Test")</p>
-  <p class="dates"><span>Effective date: 15 November 2026.</span> <span>Last updated: 4 December 2026.</span></p>
+  <p class="dates"><span>Effective date: 15 November 2026.</span> <span>Last updated: 23 December 2026.</span></p>
 <p class="dates">Controller: Burak Gökgöz (BumuStudios), Türkiye — <a href="mailto:bumustudios@gmail.com">bumustudios@gmail.com</a></p>
 </header>
 
 <div class="callout">
   <p><strong>Your study progress stays on your phone.</strong> There is no account to make, no sign-in
-  and no server belonging to this app. Your answers, scores, license class, state and test date are kept
-  only in the app's private storage, and they are not included in Android backup.</p>
+  and no server belonging to this app. Which questions you answered, your state and your test date are kept only in the app's private storage, and they are not included in Android backup.</p>
   <p>What does leave your device is described in full below: Google's advertising service and the ad
-  networks it works with, Google's payment service, and the usage statistics and crash reports that the
-  developer collects through Google Firebase — never your answers or your test details. If you buy Pro,
-  the ads stop altogether; the usage statistics and crash reports do not depend on it.</p>
+  networks it works with, Google's payment service, and the usage statistics and crash reports that the developer collects through Google Firebase. The usage statistics include a few small totals from the app, for example how many questions of a practice exam were right, but never which questions you answered, your state or your test date. If you pay to remove the ads, the ads stop altogether; the usage statistics and crash reports do not depend on it.</p>
 </div>
 
 <h2>Who this policy is from</h2>
@@ -130,8 +127,7 @@ BumuStudios, in Türkiye. Contact: <a href="mailto:bumustudios@gmail.com">bumust
 
 <h2>What the app does</h2>
 <p>CDL Test helps you study for the knowledge test of the US commercial driver's license (CDL). It offers
-practice questions with explanations in English and Spanish, full exam simulations, a list of the
-questions you missed, a readiness score and a glossary of trucking terms. The questions are original,
+practice questions with explanations in English and Spanish, full practice exams, a list of the questions you missed, an estimated score for each test, an air pressure gauge and a glossary of trucking terms. The questions are original,
 written from the facts of the CDL manual.</p>
 <p><strong>CDL Test is an independent study app. It is not affiliated with or endorsed by the FMCSA, the
 U.S. Department of Transportation, AAMVA or any state DMV.</strong> Official information is at
@@ -139,15 +135,14 @@ U.S. Department of Transportation, AAMVA or any state DMV.</strong> Official inf
 your state's CDL manual.</p>
 
 <h2>What the app stores on your device</h2>
-<p>The app keeps the following in its own private storage on the device. It is used only by the app on
-your phone and is not sent anywhere:</p>
+<p>The app keeps the following in its own private storage on the device. It is used only by the app on your phone; the only things sent from it are the small totals listed under Usage statistics below:</p>
 <ul>
-  <li>your study profile: license class, the state you chose, your test date, your daily goal, the
-  language for explanations and whether English-only mode is on;</li>
+  <li>your study profile: license class, endorsements, the state you chose, your test date, your daily goal, the language for explanations, whether English-only mode is on, and the tests you told the app you passed;</li>
   <li>your progress: which questions you answered, how many times you got each one right or wrong, the
-  questions answered per day (for the daily goal and the streak) and your exam scores;</li>
-  <li>your theme, text size and app language choices;</li>
-  <li>whether Pro is active, and when an hour of Pro earned with a rewarded ad ends;</li>
+  day you last answered each one, the questions answered per day, and your exam scores with the time each exam took;</li>
+  <li>an exam you left open: its questions, your answers, your marks and the time so far, for up to 7 days;</li>
+  <li>your theme, text size and app language choices, and whether the daily reminder and reading aloud are on;</li>
+  <li>whether the ads are removed, and when an hour without ads earned with a rewarded ad ends;</li>
   <li>a counter of how many interstitial ads have been shown, used to keep ad frequency low.</li>
 </ul>
 <p>The app does not take part in Android backup: its storage is excluded from cloud backup and from
@@ -182,9 +177,7 @@ receives no personal data from AdMob or the partners — only aggregated, anonym
 impression and revenue totals.</p>
 <p>Because ads require an advertising identifier, the app declares the
 <code>com.google.android.gms.permission.AD_ID</code> permission. Ad formats used are a banner on the home
-and practice screens, an occasional interstitial that is shown only after you tap "See results" or
-"Finish exam" (never inside a question), and, only if you choose it, a rewarded ad: in More, or when the
-free daily exam is used, you can watch one ad and get Pro for one hour (no ads and unlimited exams).</p>
+and practice screens, an occasional interstitial that can appear only when you close the result of a practice round or of an exam you passed (never inside a question, never before a result), and, only if you choose it, a rewarded ad: in More you can watch one ad and get one hour without ads.</p>
 <p>How Google handles this data is governed by Google's own policies, not by this one:</p>
 <ul>
   <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
@@ -216,8 +209,7 @@ signals that Google's consent tool stores on the device.</p>
 <p>To see how the app is used and to find and fix crashes, the developer has built two Google Firebase
 services into it: Google Analytics for Firebase and Firebase Crashlytics. Google provides them as the
 developer's data processor, and they are active only in the version of the app distributed through
-Google Play. The app adds nothing of its own to what they collect — no custom events, no user ID or user
-properties, no custom keys or log messages — so only their automatic collection applies:</p>
+Google Play. Besides their automatic collection, the app sends nine short events of its own to Analytics; the table lists what they contain. It sends no user ID, no user properties, no custom keys and no log messages:</p>
 
 <div class="table-wrap">
 <table>
@@ -228,15 +220,15 @@ properties, no custom keys or log messages — so only their automatic collectio
     <tr><td>Approximate location — country or region, derived from your masked IP address, not GPS</td><td>Statistics by country and region</td></tr>
     <tr><td>Device and app information — device model, operating system version, language, app version</td><td>Statistics by device, Android version, language and app version</td></tr>
     <tr><td>Usage events — first open, sessions, screens viewed, engagement time, updates and removal of the app</td><td>How many people use the app, how often and for how long, and which screens they open</td></tr>
+    <tr><td>The app's own events: setup finished (license class, whether Spanish explanations and English-only mode are on, whether setup was skipped); first round finished (how many were right); practice round finished (kind of round, which test, how many questions, how many were right); exam finished (which test, how many questions, how many were right, passed or not, the estimated score rounded to 5, a time range, whether it was continued, how many questions were marked); exam left (which test, how many questions were answered); air gauge opened (from where); your answer to "How did it go?" (passed or not yet, how many tests, how many days you studied, the estimated score rounded to 5); rating sheet requested; share button tapped</td><td>Checking how close the estimated score is to real practice exam scores, and finding where people get stuck or stop</td></tr>
     <tr><td>How the app was installed — the Google Play install referrer</td><td>Counting where installations come from</td></tr>
-    <tr><td>Purchase events reported by Google Play — product, name and price of the one-time Pro purchase</td><td>Counting purchases; no card or payment details are included</td></tr>
+    <tr><td>Purchase events reported by Google Play — product, name and price of the one-time purchase that removes the ads</td><td>Counting purchases; no card or payment details are included</td></tr>
     <tr><td>Crash reports, sent only when the app crashes or hits a fatal error — the stack trace, the state of the app at that moment, device details (model, operating system version, orientation, free memory and disk space) and a random Crashlytics installation ID</td><td>Finding and fixing crashes, and counting how many installations a crash affects</td></tr>
   </tbody>
 </table>
 </div>
 
-<p>Analytics records that a screen was shown and for how long, not which questions you answered or how
-you scored, and a crash report shows where in the code the crash happened. Neither service receives your
+<p>Analytics never receives which questions you answered, the text of a question, your state or your test date; about your results it receives only the totals listed in the table. A crash report shows where in the code the crash happened. Neither service receives your
 name, your email address or any account details.</p>
 <p><strong>When they run.</strong> Crashlytics runs from the first launch. Analytics collects nothing
 until Google's consent tool has reported your consent state on the first launch; from then on it follows
@@ -260,18 +252,16 @@ including in the United States, and it is encrypted in transit (TLS).</p>
 </ul>
 
 <h2>Purchases — Google Play Billing</h2>
-<p>The app offers one optional, one-time, non-consumable purchase, CDL Test Pro: no ads and unlimited
-exam simulations. There is no subscription and nothing recurring.</p>
+<p>The app offers one optional, one-time, non-consumable purchase that removes the ads. It unlocks nothing else: everything you study with is free for everybody. There is no subscription and nothing recurring.</p>
 <p>The transaction is handled entirely by Google Play Billing. <strong>The developer never sees or
 receives your card number, bank details, billing address or full name.</strong> Google Play reports only
 aggregated sales figures, and Google Analytics for Firebase records that a purchase was made — product,
 name and price, with no payment details. Inside the app, the purchase is recorded as a single true/false
 flag on your device, restored from your Google Play account when you reinstall or move to a new device.</p>
 
-<h2>Updates — Google Play</h2>
+<h2>Updates and ratings — Google Play</h2>
 <p>The app uses Google Play's In-App Updates library. It asks Google Play whether a newer version of the
-app is available and, when there is one, lets Google Play offer it to you, download it and install it. It
-is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+app is available and, when there is one, lets Google Play offer it to you, download it and install it. It also uses Google Play's In-App Review library, which can show Google Play's own rating sheet; the app does not learn whether you rated it or what you wrote. Both are covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
 <h2>When you write to us</h2>
 <p>Every question has a "Report a problem with this question" link, and More has a Contact entry. Both
@@ -299,8 +289,7 @@ as described above; it does not switch off the crash reports.</p>
 <h3>Everywhere</h3>
 <p>You can control advertising at the operating-system level: open Android <strong>Settings → Privacy →
 Ads</strong> (the exact path varies by manufacturer and Android version) to reset your advertising ID, or
-to delete it entirely, which stops apps from receiving a stable advertising identifier. Buying Pro stops
-ad requests from the app altogether; an hour of Pro earned with a rewarded ad stops them for that hour.</p>
+to delete it entirely, which stops apps from receiving a stable advertising identifier. Paying to remove the ads stops ad requests from the app altogether; an hour without ads earned with a rewarded ad stops them for that hour.</p>
 
 <h2>Permissions the app requests</h2>
 <div class="card">
@@ -338,8 +327,7 @@ collected by a mediation partner according to that partner's policy, linked abov
 <p>Where the GDPR (EU/UK) applies, the legal basis for personalised advertising, including by the
 mediation partners, is your consent, collected through the form described above and withdrawable at any
 time. Non-personalised advertising, fraud prevention and the security of the ad services rely on
-legitimate interests. Processing your purchase is necessary to perform the contract you enter when you buy
-Pro. The usage statistics and crash reports rely on the developer's legitimate interest in keeping the app
+legitimate interests. Processing your purchase is necessary to perform the contract you enter when you pay to remove the ads. The usage statistics and crash reports rely on the developer's legitimate interest in keeping the app
 working and understanding, in aggregate, how it is used; in the EEA, the UK and Switzerland, Analytics'
 storage of its identifier on your device and any advertising use of the data rely on your consent (GDPR
 Art. 6(1)(a)). Answering your emails relies on our legitimate interest in replying to you.</p>
@@ -386,7 +374,7 @@ the extent those laws apply to the developer.</p>
   <li><strong>What is collected, and from where:</strong> identifiers (the advertising ID, the Firebase,
   Analytics and Crashlytics installation identifiers, and your IP address); internet or other electronic
   network activity (usage events and ad interactions); approximate geolocation (country or region, derived
-  from the IP address); commercial information (the one-time Pro purchase: product, name and price); device
+  from the IP address); commercial information (the one-time purchase that removes the ads: product, name and price); device
   information and crash reports; and, only if you email us, your email address and message. All of it
   comes from your device, through the app and the software components in it, or from your email. No
   sensitive personal information is collected.</li>
@@ -428,6 +416,8 @@ your device locked and up to date.</p>
 <p>The app lists the SKAdNetwork identifiers of Google and the ad networks it works with. SKAdNetwork is Apple's system for measuring whether an ad led to an app being installed. Apple sends the ad network a delayed, aggregated result that does not identify you or your device.</p>
 <h3>No purchases on iOS</h3>
 <p>The iOS version has no in-app purchase. The purchase described elsewhere in this policy is in the Android version only. (Corrected on 23 December 2026: this section used to describe a purchase that the iOS version does not have.)</p>
+<h3>Ads and practice exams on iOS</h3>
+<p>Until its next update the iOS version works as before: one full practice exam a day, an occasional interstitial after you tap "See results" or "Finish exam", and a rewarded ad that gives one hour without ads and without the daily exam limit.</p>
 <h3>No Firebase on iOS</h3>
 <p>The iOS version does not use Google Firebase: no Firebase Analytics usage statistics and no Crashlytics crash reports are collected on iPhone or iPad. If this ever changes, this policy will be updated first. Separately, if you have turned on Share With App Developers in Settings &gt; Privacy &amp; Security &gt; Analytics &amp; Improvements, Apple may share anonymous crash logs and usage figures with the developer; that is Apple's feature and is controlled by that setting.</p>
 <h3>Google Play features are Android only</h3>

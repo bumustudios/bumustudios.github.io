@@ -72,6 +72,11 @@ https://bumustudios.github.io/duovue/
 https://bumustudios.github.io/duovue/tr/
 https://bumustudios.github.io/duovue/privacy/
 https://bumustudios.github.io/duovue/privacy/tr/
+https://bumustudios.github.io/duovue/guides/
+https://bumustudios.github.io/duovue/guides/record-front-and-back-camera-at-the-same-time/
+https://bumustudios.github.io/duovue/guides/which-android-phones-record-two-cameras/
+https://bumustudios.github.io/duovue/guides/reaction-video-with-both-cameras/
+https://bumustudios.github.io/duovue/guides/dual-camera-app-no-ads-no-internet/
 https://bumustudios.github.io/formleaf/
 https://bumustudios.github.io/formleaf/tr/
 https://bumustudios.github.io/formleaf/privacy/

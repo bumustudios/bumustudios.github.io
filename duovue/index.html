@@ -80,7 +80,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:4px 18px}
 <h1>Dual Camera Front Back for Android: record both cameras together</h1>
 <p class="lede">Duovue is an Android camera app that shoots with the front and the back camera of your phone at the same time. Choose picture in picture, a top and bottom split or side by side, and take a photo or record a video of the whole scene and your own reaction in one file. Live recording of both cameras needs a phone that supports using two cameras at once, which many phones from about 2020 do; other phones get a mode that takes the two shots one after the other. Everything is processed on the phone, there is no account and there is no watermark.</p>
 <a class="badge" href="https://play.google.com/store/apps/details?id=com.bumustudios.dualcam&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=landing&amp;utm_content=en"><img src="/assets/play-badge/badge-en.png" width="646" height="250" alt="Get it on Google Play"></a>
-<p class="note">Coming to Google Play for Android 7.0 or newer. The app shows ads; a one-time purchase removes them. The Play listing opens when it is public.</p>
+<p class="note">Free on Google Play for Android 7.0 or newer. No ads. Duovue Pro is an optional one-time purchase, with no subscription.</p>
 </div>
 </section>
 
@@ -133,7 +133,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:4px 18px}
 <li>Source code: <a href="https://github.com/bumustudios-dev/Duovue">github.com/bumustudios-dev/Duovue</a></li>
 <li>APK built from that source and signed by us, with SHA-256 checksums: <a href="https://github.com/bumustudios-dev/Duovue/releases">GitHub Releases</a>. Signing certificate SHA-256 of the GitHub APK: <code>39:9A:B5:5C:EF:D3:0A:16:EB:96:CB:FD:C8:B8:DB:FD:5C:FF:4C:BE:37:6F:05:90:D9:23:9B:5E:83:C9:D2:11</code></li>
 <li>F-Droid: not available yet. The build recipe is ready; F-Droid reviews new apps before listing them. Until then, use the GitHub APK.</li>
-<li>Exodus Privacy report of the Google Play version (trackers and permissions): <a href="https://reports.exodus-privacy.eu.org/en/reports/com.bumustudios.dualcam/latest/">reports.exodus-privacy.eu.org</a> (requested for 2.0.0; if no report shows yet, the analysis is still queued)</li>
+<li>Exodus Privacy report of the Google Play version (trackers and permissions): <a href="https://reports.exodus-privacy.eu.org/en/reports/com.bumustudios.dualcam/latest/">reports.exodus-privacy.eu.org</a> (requested; the page does not open until Exodus has finished its analysis)</li>
 <li>The Google Play version sells an optional one-time Duovue Pro. The GitHub and F-Droid builds have every Pro feature unlocked and contain no Google library.</li>
 </ul>
 <h3>Permissions</h3>
@@ -157,7 +157,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:4px 18px}
 <ol>
 <li><b>No analytics, no Firebase Analytics, no Crashlytics or Sentry, no ad SDK.</b> The full list of libraries is in VERIFY.md and in the source; the release build fails if any of these is added.</li>
 <li><b>No telemetry and no connections to any server.</b> The app has no internet permission, so Android does not let it open a network connection. VERIFY.md shows zero sockets and zero bytes for the app during a full session, with the commands to repeat it.</li>
-<li><b>No internet permission.</b> On the phone: Settings, Apps, Duovue, Permissions. On a computer: <code>aapt2 dump permissions</code> on the APK. The Exodus report lists the same.</li>
+<li><b>No internet permission.</b> On the phone: Settings, Apps, Duovue, Permissions. On a computer: <code>aapt2 dump permissions</code> on the APK.</li>
 <li><b>Photos and videos stay on the phone.</b> They are saved to Pictures/Duovue and Movies/Duovue and leave the phone only when you share them yourself.</li>
 <li><b>The APK matches the source.</b> <code>tools/verify-apk.sh v2.0.0 Duovue-2.0.0-fdroid.apk fdroid</code> builds the tagged source and compares everything except the signature. The Google Play version is re-signed and split by Google; VERIFY.md explains how to compare it.</li>
 <li><b>Dual camera on your phone.</b> Live dual capture depends on the phone maker. Settings, "Does my phone support it?" shows what your phone reports. As of 2.0.0 we have not yet confirmed any phone model on real hardware ourselves; the capture pipeline is tested on the emulator. Confirmed models will be listed in VERIFY.md.</li>
@@ -180,6 +180,15 @@ footer .links{display:flex;flex-wrap:wrap;gap:4px 18px}
 </div>
 </section>
 
+<!--guides--><section aria-labelledby="guides">
+<h2 id="guides">Duovue guides</h2>
+<ul style="padding-inline-start:22px">
+<li><a href="/duovue/guides/record-front-and-back-camera-at-the-same-time/">How to record with the front and back camera at the same time on Android</a></li>
+<li><a href="/duovue/guides/which-android-phones-record-two-cameras/">Which Android phones can record with two cameras at once?</a></li>
+<li><a href="/duovue/guides/reaction-video-with-both-cameras/">How to record a reaction video with both cameras (picture in picture)</a></li>
+<li><a href="/duovue/guides/dual-camera-app-no-ads-no-internet/">A dual camera app with no ads and no internet permission</a></li>
+</ul>
+</section><!--/guides-->
 <div class="cta">
 <p>Duovue</p>
 <a class="badge" href="https://play.google.com/store/apps/details?id=com.bumustudios.dualcam&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=landing&amp;utm_content=en"><img src="/assets/play-badge/badge-en.png" width="646" height="250" alt="Get it on Google Play"></a>

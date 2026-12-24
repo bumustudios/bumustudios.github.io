@@ -80,7 +80,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:4px 18px}
 <h1>Android için Çift Kamera Ön Arka: iki kamerayı birlikte kaydedin</h1>
 <p class="lede">Duovue, telefonunuzun ön ve arka kamerasıyla aynı anda çeken bir Android kamera uygulamasıdır. Resim içinde resim, alt alta bölme ya da yan yana yerleşimini seçin; ortamı ve kendi tepkinizi tek dosyada fotoğraf olarak çekin ya da video olarak kaydedin. İki kameranın canlı kaydı, iki kamerayı aynı anda kullanmayı destekleyen bir telefon ister; yaklaşık 2020 sonrası pek çok telefon destekler. Diğer telefonlar için iki çekimi art arda alan bir mod vardır. Her şey telefonda işlenir, hesap gerekmez ve filigran yoktur.</p>
 <a class="badge" href="https://play.google.com/store/apps/details?id=com.bumustudios.dualcam&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=landing&amp;utm_content=tr"><img src="/assets/play-badge/badge-tr.png" width="646" height="250" alt="Google Play&#x27;den edinin"></a>
-<p class="note">Android 7.0 ve üzeri için Google Play'e geliyor. Uygulama reklam gösterir; tek seferlik bir satın alma reklamları kaldırır. Play sayfası herkese açıldığında açılır.</p>
+<p class="note">Android 7.0 ve üzeri için Google Play'de ücretsiz. Reklam yok. Duovue Pro isteğe bağlı, tek seferlik bir satın almadır; abonelik yoktur.</p>
 </div>
 </section>
 
@@ -134,7 +134,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:4px 18px}
 <li>Kaynak kod: <a href="https://github.com/bumustudios-dev/Duovue">github.com/bumustudios-dev/Duovue</a></li>
 <li>Bu kaynaktan derlenen ve bizim imzaladığımız APK, SHA-256 özetleriyle: <a href="https://github.com/bumustudios-dev/Duovue/releases">GitHub Releases</a>. GitHub APK imza sertifikası SHA-256: <code>39:9A:B5:5C:EF:D3:0A:16:EB:96:CB:FD:C8:B8:DB:FD:5C:FF:4C:BE:37:6F:05:90:D9:23:9B:5E:83:C9:D2:11</code></li>
 <li>F-Droid: henüz yok. Derleme tarifi hazır; F-Droid yeni uygulamaları listelemeden önce inceler. O zamana kadar GitHub APK'sını kullanın.</li>
-<li>Google Play sürümünün Exodus Privacy raporu (izleyiciler ve izinler): <a href="https://reports.exodus-privacy.eu.org/en/reports/com.bumustudios.dualcam/latest/">reports.exodus-privacy.eu.org</a> (2.0.0 için istendi; henüz rapor görünmüyorsa analiz sırada bekliyor)</li>
+<li>Google Play sürümünün Exodus Privacy raporu (izleyiciler ve izinler): <a href="https://reports.exodus-privacy.eu.org/en/reports/com.bumustudios.dualcam/latest/">reports.exodus-privacy.eu.org</a> (istendi; Exodus analizi bitirene kadar sayfa açılmaz)</li>
 <li>Google Play sürümü isteğe bağlı, tek seferlik Duovue Pro satar. GitHub ve F-Droid sürümlerinde tüm Pro özellikleri açıktır ve Google kütüphanesi yoktur.</li>
 </ul>
 <h3>İzinler</h3>
@@ -158,7 +158,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:4px 18px}
 <ol>
 <li><b>Analiz yok, Firebase Analytics yok, Crashlytics veya Sentry yok, reklam SDK'sı yok.</b> Kütüphanelerin tam listesi VERIFY.md'de ve kaynakta; bunlardan biri eklenirse sürüm derlemesi hata verir.</li>
 <li><b>Telemetri yok, hiçbir sunucuya bağlantı yok.</b> Uygulamanın internet izni yok; Android ağ bağlantısı açmasına izin vermez. VERIFY.md, tam bir kullanım boyunca uygulamanın sıfır soket ve sıfır bayt kullandığını, tekrar etme komutlarıyla gösterir.</li>
-<li><b>İnternet izni yok.</b> Telefonda: Ayarlar, Uygulamalar, Duovue, İzinler. Bilgisayarda: APK üzerinde <code>aapt2 dump permissions</code>. Exodus raporu da aynısını gösterir.</li>
+<li><b>İnternet izni yok.</b> Telefonda: Ayarlar, Uygulamalar, Duovue, İzinler. Bilgisayarda: APK üzerinde <code>aapt2 dump permissions</code>.</li>
 <li><b>Fotoğraf ve videolar telefonda kalır.</b> Pictures/Duovue ve Movies/Duovue klasörlerine kaydedilir; siz paylaşmadıkça telefondan çıkmaz.</li>
 <li><b>APK kaynakla aynıdır.</b> <code>tools/verify-apk.sh v2.0.0 Duovue-2.0.0-fdroid.apk fdroid</code> etiketli kaynağı derler ve imza dışındaki her şeyi karşılaştırır. Google Play sürümü Google tarafından yeniden imzalanır ve bölünür; nasıl karşılaştırılacağı VERIFY.md'de.</li>
 <li><b>Telefonunuzda çift kamera.</b> Canlı çift çekim telefon üreticisine bağlıdır. Ayarlar, "Telefonum destekliyor mu?" telefonunuzun ne bildirdiğini gösterir. 2.0.0 itibarıyla hiçbir telefon modelini gerçek cihazda kendimiz doğrulamadık; çekim hattı emülatörde test edildi. Doğrulanan modeller VERIFY.md'de listelenecek.</li>

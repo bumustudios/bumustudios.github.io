@@ -722,17 +722,37 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/duovue/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/duovue/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/duovue/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/duovue/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/duovue/tr/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/duovue/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/duovue/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/duovue/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/duovue/guides/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/duovue/guides/dual-camera-app-no-ads-no-internet/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/duovue/guides/reaction-video-with-both-cameras/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/duovue/guides/record-front-and-back-camera-at-the-same-time/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/duovue/guides/which-android-phones-record-two-cameras/</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://bumustudios.github.io/duovue/privacy/</loc>
@@ -1014,7 +1034,7 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/guides/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/guides/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/guides/pt/"/>

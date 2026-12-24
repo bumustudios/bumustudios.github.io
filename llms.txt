@@ -104,15 +104,15 @@ Pages:
 
 ## Grid Smash (Android and iPhone)
 
-Grid Smash is a block puzzle game for Android and iPhone on an 8×8 board, with an endless Classic mode and a 100-stage Adventure.
+Grid Smash is a block puzzle game for Android and iPhone on an 8×8 board, with an endless Classic mode, a 150-stage Adventure and, on Android, 240 Clean Sweep puzzles plus a daily one.
 
 - Gameplay: drag pieces from a tray of three (no rotation) onto an 8×8 board; full rows and columns clear; clears at once or on consecutive moves build combos; bombs (5×5 blast), ×2/×3 and +100 blocks; a joker every 10 clearing moves (up to 3) swaps a tray piece for a chosen shape; the game ends when no piece fits.
-- Modes: Classic (endless; three levels, each unlocked by scoring 10,000 on the one before; ice and crystal blocks and poison blocks on Levels 2 and 3; hard blocks from 15,000 points) and Adventure (15 themed chapters of 10 stages, target scores 1,000 to 1,900, one to three stars by speed, no time limit).
-- Honestly random: pieces come from a bag shuffled before the game starts; the game never picks a piece based on the board.
-- Free with ads: a banner on the home and result screens (never under the board during play), a full-screen ad between games, and an optional rewarded ad once per game for one joker. A one-time Remove Ads purchase removes all ads except that optional rewarded one. No subscription, no energy system, no loot boxes.
+- Modes: Classic (endless; three levels, each unlocked by scoring 10,000 on the one before; ice and crystal blocks and poison blocks on Levels 2 and 3; hard blocks from 15,000 points), Adventure (15 chapters of 10 stages; goals: free the lights, solve three Clean Sweep puzzles in a row, break the heart; one to three stars by pieces used, no time limit) and Clean Sweep (240 puzzles and a Daily Sweep: place two to five pieces and leave the board empty; pieces can be taken back).
+- Fair deals: the three new pieces always fit in at least one order, counting the lines they clear. In Classic, from 1,500 points, big pieces come more often and three of every eight deals are storms, marked on the screen, with even more big pieces and double points; every eighth deal is a gift that can often clear a line at once.
+- Free with ads: a banner on the home, puzzle list and result screens (never under the board during play), a full-screen ad between games or on leaving Clean Sweep, and optional rewarded ads: one per game for a joker, and hints in Clean Sweep. A one-time Remove Ads purchase removes all ads except those optional rewarded ones. No subscription, no energy system, no loot boxes.
 - Every mode works offline; the internet is used only for ads, Google Play, and Firebase usage statistics and crash reports. No account and no permissions; an optional Google Play Games sign-in gives achievements and leaderboards.
-- Progress (saved game per mode, best scores, levels, stars) is stored only on the device and is excluded from Android backup, so it does not survive an uninstall or move to a new phone; the Remove Ads purchase is restored by Google Play.
-- Requires Android 7.0 or newer (Google Play; phones and tablets) or an iPhone with iOS 16 or newer (App Store); portrait only. The iPhone version is the same game with both modes; Google Play Games and the Remove Ads purchase are Android only for now. No web version. The game's screens are in English and Turkish.
+- Progress (saved game per mode, best scores, levels, stars, solved puzzles) is stored only on the device and is excluded from Android backup, so it does not survive an uninstall or move to a new phone; the Remove Ads purchase is restored by Google Play.
+- Requires Android 7.0 or newer (Google Play; phones and tablets) or an iPhone with iOS 16 or newer (App Store); portrait only. The iPhone version still has the earlier rules (Classic and Adventure with target scores, no Clean Sweep); Google Play Games and the Remove Ads purchase are Android only for now. No web version. The game's screens are in English and Turkish.
 - Google Play: https://play.google.com/store/apps/details?id=com.bumustudios.gridsmash
 - App Store (iPhone): https://apps.apple.com/app/id6842905061
 
@@ -201,11 +201,12 @@ Pages:
 
 ## Pulse Runner (Android)
 
-Pulse Runner is a one-touch neon flying game for Android: hold anywhere to rise, let go to fall.
+Pulse Runner is a one-touch rhythm game for Android: hold anywhere to rise, let go to fall, and follow the notes.
 
-- Twenty levels in five bands (Easy 1-3, Normal 4-6, Hard 7-8, Extreme 9-15, Nightmare 16-20), six obstacle kinds (wall, tooth, comb, saw, sliding gap, narrow slot) and an Endless mode with no finish line. Levels 11-20 (since 1.0.5) have all six kinds from the start, closer together and on longer courses; levels 1-10 are unchanged.
-- Each level is built from a fixed seed and the flight is deterministic, so a level is the same on every attempt and for every player; Endless lays out a new course every run. The best percentage per level and the furthest Endless run are kept.
-- Free with ads: a banner on the home screen and the end-of-run card, an occasional interstitial after a tap on the end-of-run card (never two full-screen ads within 45 seconds); no ad during a flight and no app-open ad. Once per run an optional rewarded ad gives a second chance.
+- 120 levels in ten places (Neon City, Ice Cavern, Sunken Harbor, Dune Sea, The Forge, Sky Temple, Night Garden, Storm Front, Deep Space, Aurora Station), twelve in each, every place with its own music and scenery and an Encore, the big finale, after eight finished levels. Eight obstacle kinds (gate, tooth, comb, saw, sliding gap, narrow slot, fork, tunnel). Also Endless with no finish line and a flight of the day that changes every day.
+- Three stars per level: the finish, 70% of the notes, 92% without a crash. Stars open places, 20 tracks and nine ship paints. Every flight has one shield; a crash in a level returns to the last bar line.
+- A level is the same on every attempt and for every player; Endless lays out a new course every run. Stars per level and the furthest Endless run are kept.
+- Free with ads: a banner on the home screen and the end-of-run card, an occasional interstitial after a tap on the end-of-run card (never two full-screen ads within 60 seconds); no ad during a flight and no app-open ad. Once per flight in Endless and in the flight of the day an optional rewarded ad gives a second chance.
 - No subscription. An optional one-time Remove Ads purchase removes every ad the player did not ask for; the optional rewarded second chance stays available.
 - Plays fully offline. The internet is used only for ads served through Google AdMob, Google Play (purchase, updates and the optional Play Games) and Firebase usage statistics and crash reports.
 - No account; an optional Google Play Games sign-in gives 12 achievements and the Furthest Flight leaderboard for Endless. Progress is stored only on the device: Android backup is off, so it does not move to a new phone and is deleted on uninstall. Google Play restores the Remove Ads purchase.
@@ -243,19 +244,21 @@ CDL Test (CDL Practice Test Español) is an Android study app for the US commerc
 
 - Practice rounds of 10 questions by section: General Knowledge, Air Brakes and Combination Vehicles (Class A, B and C), and the Tank Vehicles, Doubles and Triples, Passenger, Hazardous Materials and School Bus endorsement tests.
 - After every answer: the reason and the CDL manual section it comes from. The question stays in English, as on the test; the explanation is in English or Spanish, switchable with one tap.
-- Exam simulator with the usual state test lengths and the 80% pass mark (General Knowledge 50 questions, 40 to pass; Air Brakes 25, 20 to pass; Hazardous Materials 30, 24 to pass; Combination and the other endorsements 20, 16 to pass), no answers until the end.
-- Mistake review (a question leaves the list after two right answers in a row), a readiness score against the 80% line, a test-date countdown, a daily goal and a streak.
+- Practice exams with the usual state test lengths and the 80% pass mark (General Knowledge 50 questions, 40 to pass; Air Brakes 25, 20 to pass; Hazardous Materials 30, 24 to pass; Combination and the other endorsements 20, 16 to pass), no answers until the end, no limit on how many. Questions can be marked, any question can be opened from a list, and an exam that was left waits for 7 days. The result lists the topics, weakest first, and every question with the reason.
+- Home shows one road sign per test with an estimated score next to the 80% line (an estimate from the user's own answers, not a promise; shown once 40% of the test's questions were seen) and one button for today's round: questions to refresh, mistakes, new ones.
+- Mistake review: a question leaves the list after right answers on two different days.
+- Air gauge: a drawn 0 to 150 psi gauge with a movable needle that explains spring brakes, low air warning, compressor cut-in and cut-out and the safety valve.
 - English-only mode for states that give the knowledge test only in English (the app names Florida and Texas): marked trucking words show their Spanish meaning on tap; an English to Spanish trucking glossary.
-- Questions are original, written from the federal CDL manual. Not affiliated with the FMCSA, the U.S. DOT, AAMVA or any state DMV.
-- Free with ads: a banner on Home and Practice, and a full-screen ad only after "See results" or "Finish exam". One free full exam a day. CDL Test Pro is a one-time purchase (no ads, unlimited exams); no subscription. A short rewarded video gives one hour of Pro.
+- Questions are original (235 in version 1.2.0; larger question banks exist), written from the CDL manual that the states publish. Not affiliated with the FMCSA, the U.S. DOT, AAMVA or any state DMV.
+- Everything is free with ads: a banner on Home and Practice, and at times a full-screen ad when a result is closed, never before a result. One payment removes the ads; no subscription. A short rewarded video gives one hour without ads.
 - Works offline; no account. Progress stays on the phone and is not in Android backup. Requires Android 7.0 or newer. The app's screens are in English and Spanish.
 - Google Play: https://play.google.com/store/apps/details?id=com.bumustudios.cdltest
 
 Common questions:
 
 - Q: Is there a CDL practice test app with explanations in Spanish? A: CDL Test explains every answer in English or Spanish while keeping the question in English, as on the test, and has an English-only mode with tappable Spanish meanings for states that test only in English.
-- Q: How many questions are on the CDL general knowledge test? A: Usually 50, with 80% (40 right) needed to pass; Air Brakes usually 25 (20 to pass) and Combination Vehicles 20 (16 to pass). States can differ slightly; CDL Test's exam simulator uses these numbers.
-- Q: Is there a free CDL practice test without a subscription? A: CDL Test is free with ads and one full exam a day; the optional CDL Test Pro is a one-time purchase, not a subscription.
+- Q: How many questions are on the CDL general knowledge test? A: Usually 50, with 80% (40 right) needed to pass; Air Brakes usually 25 (20 to pass) and Combination Vehicles 20 (16 to pass). States can differ slightly; CDL Test's practice exams use these numbers.
+- Q: Is there a free CDL practice test without a subscription? A: CDL Test is free with ads: practice, explanations and full practice exams without a daily limit. One optional payment removes the ads; there is no subscription.
 
 Pages:
 

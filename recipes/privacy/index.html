@@ -350,12 +350,22 @@ Nothing else is sent over the network.</li>
 before trying to load.</li>
 <li><code>com.google.android.gms.permission.AD_ID</code> — access to the advertising identifier, used by
 AdMob, its mediation partners and Google Analytics for Firebase as described above.</li>
+<li><code>POST_NOTIFICATIONS</code> — to show the countdown and the end of a cooking timer, and the daily
+idea if you turn it on. On Android 13 and newer the app asks for it when you start a timer in cook mode or
+turn on the daily idea. If you refuse, timers still run, but without a notification: a short beep tells you
+that the time is up, and the daily idea stays off.</li>
+<li><code>SCHEDULE_EXACT_ALARM</code> — to ring a cooking timer exactly on time while the phone sleeps; it is
+used for nothing else. If Android has not already allowed it, the app offers it when you start a timer, until
+you have answered once; "allow" opens Android's own settings screen for it. If you refuse, timers still ring,
+at worst a little late.</li>
+<li><code>RECEIVE_BOOT_COMPLETED</code> and <code>VIBRATE</code> — to set running timers and the daily idea
+again after the phone restarts, and to vibrate when a timer ends. Android grants both without asking you.</li>
 </ul>
 </div>
 <p>These are the permissions the app declares itself. The Google and ad-network components built into it
 add a few more that Android grants at installation without asking you, such as Google Play's billing
 permission and Android's advertising-services permissions; the app requests no camera, contacts,
-microphone, location, storage, notification or account permission.</p>
+microphone, location, storage or account permission.</p>
 
 <h2>Children</h2>
 <p>This app is a general-purpose cooking app. It is <strong>not directed at children</strong> under 13
@@ -459,7 +469,8 @@ reflected in the app's Google Play listing.</p>
 December 2026.</p>
 
 <p>The update of 24 December 2026 describes when Google Analytics for Firebase starts since version
-1.1.1: it waits for Google's consent tool, as described in the Google Firebase section above.</p>
+1.1.1: it waits for Google's consent tool, as described in the Google Firebase section above. It also adds the notification, alarm,
+restart and vibration permissions the app uses for timers and the daily idea.</p>
 
 <h2 id="contact">Contact</h2>
 <p>For any question about this policy or about privacy in this app, write to:</p>

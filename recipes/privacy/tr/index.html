@@ -424,12 +424,24 @@ silebilirsiniz; silmek uygulamaların sabit bir reklam tanımlayıcısı alması
   olup olmadığını denetlemesini sağlar.</li>
   <li><code>com.google.android.gms.permission.AD_ID</code> — yukarıda anlatıldığı gibi AdMob'un,
   aracılık ortaklarının ve Google Analytics for Firebase'in kullandığı reklam tanımlayıcısına erişim.</li>
+  <li><code>POST_NOTIFICATIONS</code> — pişirme zamanlayıcısının geri sayımını ve bittiğini, açtıysanız
+  günün önerisini bildirim olarak göstermek için. Android 13 ve sonrasında uygulama bu izni, pişirme modunda
+  bir zamanlayıcı başlattığınızda ya da günün önerisini açtığınızda ister. İzin vermezseniz zamanlayıcılar
+  yine çalışır ama bildirim göstermez: sürenin dolduğunu kısa bir bip sesi haber verir; günün önerisi
+  kapalı kalır.</li>
+  <li><code>SCHEDULE_EXACT_ALARM</code> — telefon uykudayken pişirme zamanlayıcısını tam zamanında çalmak
+  için; başka hiçbir şey için kullanılmaz. Android bu izni zaten vermemişse uygulama, bir zamanlayıcı
+  başlattığınızda, siz bir kez yanıtlayana kadar bunu önerir; izin vermeyi seçerseniz Android'in kendi ayar
+  ekranı açılır. İzin vermezseniz zamanlayıcılar yine çalar, en kötü durumda biraz geç.</li>
+  <li><code>RECEIVE_BOOT_COMPLETED</code> ve <code>VIBRATE</code> — telefon yeniden başladığında çalışan
+  zamanlayıcıları ve günün önerisini yeniden kurmak ve bir zamanlayıcı bittiğinde titreşim vermek için. Android
+  ikisini de size sormadan verir.</li>
 </ul>
 </div>
 <p>Uygulamanın kendisinin tanımladığı izinler bunlardır. İçindeki Google ve reklam ağı bileşenleri,
 Android'in kurulum sırasında size sormadan verdiği birkaç izin daha ekler (örneğin Google Play'in
 faturalandırma izni ve Android'in reklam hizmetleri izinleri); uygulama kamera, kişiler, mikrofon, konum,
-depolama, bildirim veya hesap izni istemez.</p>
+depolama veya hesap izni istemez.</p>
 
 <h2>Çocuklar</h2>
 <p>Bu uygulama genel amaçlı bir yemek uygulamasıdır. 13 yaş altındaki (veya ülkenizdeki eşdeğer asgari
@@ -588,7 +600,9 @@ uygulamanın Google Play sayfasına da yansıtılır.</p>
 <p>Bu politika, Malzemeye Göre Yemek Tarifleri'nin ilk sürümüyle birlikte 14 Aralık 2026'da yayımlandı.</p>
 
 <p>24 Aralık 2026 tarihli güncelleme, Google Analytics for Firebase'in 1.1.1 sürümünden beri ne zaman
-başladığını anlatır: yukarıdaki Google Firebase bölümünde yazdığı gibi, Google'ın rıza aracını bekler.</p>
+başladığını anlatır: yukarıdaki Google Firebase bölümünde yazdığı gibi, Google'ın rıza aracını bekler.
+Ayrıca zamanlayıcılar ve günün önerisi için kullanılan bildirim, alarm, yeniden başlatma ve titreşim
+izinlerini ekler.</p>
 
 <h2 id="contact">İletişim</h2>
 <p>Bu politikayla veya uygulamadaki gizlilikle ilgili her soru için:</p>

@@ -175,8 +175,8 @@ old and new names, sizes and status — needed to show progress, retry failures 
 <li>your theme and language choices and the last settings you used;</li>
 <li>whether Premium is active, and a counter of how many interstitial ads have been shown, used to keep
 ad frequency low;</li>
-<li>a count of app sessions and finished batches, used to decide when to show Google Play's rating box
-(at most once a month).</li>
+<li>a count of batches finished without errors and whether Google Play's rating box has already been
+requested, used to decide when to ask for it (at most once per installation).</li>
 </ul>
 <p><strong>Nothing the app stores is included in Android backup or in device-to-device transfer</strong>:
 the app turns backup off and excludes all of its storage. Google's advertising and consent components
@@ -304,7 +304,8 @@ move to a new device.</p>
 <h2>Updates and ratings — Google Play</h2>
 <p>The app uses Google Play's In-App Updates library, which asks Google Play whether a newer version is
 available and lets Google Play offer, download and install it, and Google Play's In-App Review box,
-which Google Play shows at most once a month after a finished batch; the app is not told whether or how
+which the app requests at most once per installation, on the result screen of a batch that finished without
+errors, from the second such batch on; Google Play decides whether the box appears, and the app is not told whether or how
 you rated it. Both are covered by the <a href="https://policies.google.com/privacy">Google Privacy
 Policy</a>.</p>
 
@@ -448,7 +449,8 @@ reflected in the app's Google Play listing.</p>
 December 2026.</p>
 
 <p>The update of 24 December 2026 describes when Google Analytics for Firebase starts since version
-1.0.3: it waits for Google's consent tool, as described in the Google Firebase section above.</p>
+1.0.3: it waits for Google's consent tool, as described in the Google Firebase section above. It also corrects when the rating box can
+appear.</p>
 
 <h2 id="contact">Contact</h2>
 <p>For any question about this policy or about privacy in this app, write to:</p>

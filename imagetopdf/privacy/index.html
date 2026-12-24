@@ -107,7 +107,7 @@
   <h1>Privacy Policy — ImageToPdf</h1>
   <p class="lede">Android app, package <code>com.bumustudios.imgtopdf</code></p>
   <!--appstore:lede--><p class="lede">Also on iPhone: <a href="https://apps.apple.com/app/id6842854213">ImageToPdf on the App Store</a></p><!--/appstore:lede-->
-  <p class="dates"><span>Effective date: 16 August 2026.</span> <span>Last updated: 4 December 2026.</span></p>
+  <p class="dates"><span>Effective date: 16 August 2026.</span> <span>Last updated: 24 December 2026.</span></p>
 <p class="dates">Controller: Burak Gökgöz (BumuStudios), Türkiye — <a href="mailto:bumustudios@gmail.com">bumustudios@gmail.com</a></p>
 </header>
 
@@ -327,13 +327,14 @@ properties, no custom keys or log messages:</p>
 receives the files you pick or create, their names or contents, or a password. A crash
 report shows where in the code the crash happened, not your content. Neither service receives your
 name, your email address or any account details.</p>
-<p><strong>When they run.</strong> Both services start on the first launch of the app, in every
-region, before any consent form has been answered: the app does not hold them back until you answer.
-Outside the EEA, the UK and Switzerland, Analytics runs by default. In the EEA, the UK and Switzerland,
-once you answer the consent form described below under "Your advertising choices", Analytics follows
-your answer, both for storing its identifier on your device ("analytics storage") and for using the
-data for advertising ("ad user data") and ad personalisation; those two advertising uses stay off
-there until you agree. You can change your answer at any time from
+<p><strong>When they run.</strong> Crashlytics runs from the first launch of the app, in every
+region. Analytics waits at the first launch until the app has learned from Google's consent tool
+which rules apply to you. Outside the EEA, the UK and Switzerland, Analytics then runs by default.
+In the EEA, the UK and Switzerland it follows the answer you give in the consent form described
+below under "Your advertising choices", both for storing its identifier on your device ("analytics
+storage") and for using the data for advertising ("ad user data") and ad personalisation; all of
+these stay off there until you agree. Without your agreement to storage, Analytics keeps no
+identifier on your device and can at most send basic usage signals that carry no identifier. You can change your answer at any time from
 <strong>Settings → Privacy options</strong>; the entry appears where it is required. Crash reports
 are sent whatever you answer: Crashlytics relies on the developer's legitimate interest in finding and
 fixing crashes.</p>
@@ -448,7 +449,7 @@ Processing your purchase is necessary to perform the contract you enter when you
 The usage statistics and crash reports rely on the developer's legitimate interest in keeping the
 app working and understanding, in aggregate, how it is used; in the EEA, the UK and Switzerland, Analytics' storage of its identifier on your device and
 any advertising use of the data rely on your consent (GDPR Art. 6(1)(a)) once you answer the consent
-form; until you answer, Analytics already runs from the first launch.</p>
+form; until you answer, Analytics normally waits, and it stores no identifier, as described above.</p>
 <p>Under the GDPR you have the right to ask whether your personal data is processed, to access
 it, to have it corrected or erased, to restrict or object to its processing, to data portability, and
 to withdraw consent at any time, and you may lodge a complaint with the data protection authority of
@@ -570,6 +571,10 @@ contains the software of the other ad networks listed before.</p>
 usage statistics and crash reports run (from the first launch, in every region; in the EEA, the UK and
 Switzerland, Analytics follows your answer in the consent form once you give it); adds the transfers outside Türkiye and the EEA, the rights of users in Türkiye (KVKK) and in US states, a security section and the Google Play libraries used for updates and ratings;
 and removes the sentence that treated continued use as acceptance of a revised policy. It also corrects what Android's backup can include (see "What the app stores locally"). It adds that the one-hour ad-free offer is also on the Home screen (since version 1.2.7).</p>
+
+<p>The update of 24 December 2026 corrects when Google Analytics for Firebase starts: since version
+1.3.0 of the app, Crashlytics alone runs from the first launch, and Analytics waits for Google's
+consent tool, as described in the Google Firebase section above.</p>
 
 <h2 id="contact">Contact</h2>
 <p>For any question about this policy or about privacy in this app, write to:</p>

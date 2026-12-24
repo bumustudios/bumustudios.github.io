@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası — Pistograf</title>
+<meta name="description" content="Android oyunu Pistograf için gizlilik politikası. Fotoğraflarınız telefonunuzda kalır. Hesap yok, oyuna ait sunucu yok; reklamlar, satın almalar, kullanım istatistikleri ve çökme raporları Google üzerinden yürür.">
+<meta name="color-scheme" content="light dark">
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f4f6f8;
+    --surface-strong: #e9eef2;
+    --text: #14181c;
+    --muted: #55606a;
+    --rule: #d9e0e6;
+    --accent: #0b6b4f;
+    --accent-soft: #e6f4ee;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111417;
+      --surface: #191d21;
+      --surface-strong: #22282d;
+      --text: #e8ecef;
+      --muted: #a3adb6;
+      --rule: #2c3338;
+      --accent: #57d3a4;
+      --accent-soft: #172a23;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    padding: 1.75rem 1.15rem 4rem;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 44rem; margin: 0 auto; }
+  header { border-bottom: 1px solid var(--rule); padding-bottom: 1.25rem; margin-bottom: 1.5rem; }
+  h1 { font-size: 1.85rem; line-height: 1.25; margin: 0 0 .4rem; letter-spacing: -.02em; }
+  h2 {
+    font-size: 1.2rem; line-height: 1.3; margin: 2.4rem 0 .7rem;
+    letter-spacing: -.01em; padding-top: .2rem;
+  }
+  h3 { font-size: 1rem; margin: 1.6rem 0 .4rem; }
+  p, ul, ol { margin: 0 0 1rem; }
+  ul, ol { padding-left: 1.35rem; }
+  li { margin-bottom: .45rem; }
+  a { color: var(--accent); text-overflow: ellipsis; overflow-wrap: break-word; }
+  a:hover { text-decoration: none; }
+  .lede { font-size: 1.05rem; color: var(--muted); margin-bottom: 0; }
+  .dates { font-size: .9rem; color: var(--muted); margin: .9rem 0 0; }
+  .dates span { white-space: nowrap; }
+  .callout {
+    background: var(--accent-soft);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    padding: 1rem 1.15rem .35rem;
+    margin: 1.5rem 0 2rem;
+  }
+  .callout p:last-child { margin-bottom: .65rem; }
+  .callout strong { font-weight: 650; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    padding: 1rem 1.15rem .3rem;
+    margin: 1.1rem 0 1.4rem;
+  }
+  .card p:last-child, .card ul:last-child { margin-bottom: 1rem; }
+  code {
+    background: var(--surface-strong);
+    padding: .12em .38em;
+    border-radius: 4px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: .88em;
+  }
+  .table-wrap { overflow-x: auto; margin: 1rem 0 1.4rem; }
+  table { border-collapse: collapse; width: 100%; min-width: 30rem; font-size: .95rem; }
+  th, td { text-align: left; padding: .6rem .7rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-weight: 650; background: var(--surface); }
+  .lang { font-size: .93rem; margin: 0 0 1.5rem; }
+  .lang .sep { color: var(--muted); margin: 0 .45rem; }
+  footer {
+    margin-top: 3rem; padding-top: 1.25rem;
+    border-top: 1px solid var(--rule);
+    font-size: .88rem; color: var(--muted);
+  }
+  @media (min-width: 40rem) {
+    body { padding: 3rem 2rem 5rem; font-size: 18px; }
+    h1 { font-size: 2.25rem; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+<p class="lang"><a href="/">BumuStudios</a><span class="sep">·</span><a href="../">English version</a><span class="sep">·</span><a href="/imagetopdf/privacy/tr/">ImageToPdf politikası</a><span class="sep">·</span><a href="/pdfpages/privacy/tr/">PdfPages politikası</a></p>
+
+<header>
+  <h1>Gizlilik Politikası — Pistograf</h1>
+  <p class="lede">Android oyunu, paket adı <code>com.bumustudios.pistograf</code></p>
+  <p class="dates"><span>Yürürlük tarihi: 25 Aralık 2026.</span> <span>Son güncelleme: 25 Aralık 2026.</span></p>
+<p class="dates">Veri sorumlusu: Burak Gökgöz (BumuStudios), Türkiye — <a href="mailto:bumustudios@gmail.com">bumustudios@gmail.com</a></p>
+</header>
+
+<div class="callout">
+  <p><strong>Fotoğraflarınız telefonunuzda kalır.</strong> Oyunda hesap açılmaz, oyunun bir sunucusu da yoktur; yani
+  fotoğraflarınızı gönderebileceği bir yer yoktur. Fotoğraftaki yolu telefonun kendisinde, internet olmadan bulur. Bir fotoğraf telefonunuzdan yalnızca
+  iki durumda çıkar ve ikisi de sizin elinizdedir: birine kart ya da film gönderdiğinizde ve her şeyi kendi yeni telefonunuza
+  taşıdığınızda.</p>
+  <p>Telefonunuzdan kendiliğinden çıkan her şey aşağıda ayrıntısıyla anlatılmıştır: Google'ın reklam hizmetinin, onun birlikte
+  çalıştığı reklam ağlarının ve Google'ın ödeme hizmetinin aldığı veriler ile geliştiricinin Google Firebase aracılığıyla topladığı
+  kullanım istatistikleri ve çökme raporları. Bunların hiçbiri fotoğraflarınızı ya da yazdığınız bir adı almaz. Tek seferlik reklam
+  kaldırma, oyundaki bütün reklamları bitirir.</p>
+</div>
+
+<h2>Bu politika kime ait</h2>
+<p>Bu politika, Google Play üzerinden <code>com.bumustudios.pistograf</code> paket adıyla dağıtılan
+<em>Pistograf</em> Android oyununu kapsar. Oyunun bağımsız geliştiricisi tarafından yazılmıştır.
+Sorularınızı <a href="#contact">İletişim</a> bölümündeki adrese iletebilirsiniz.</p>
+<p>Bu politikada anlatılan kişisel verilerin veri sorumlusu, yani GDPR ve KVKK dahil veri
+koruma mevzuatı karşısında bu verilerden sorumlu taraf, oyunu BumuStudios adıyla yayımlayan
+Burak Gökgöz'dür (Türkiye). İletişim: <a href="mailto:bumustudios@gmail.com">bumustudios@gmail.com</a>.</p>
+
+<h2>Oyun nedir</h2>
+<p>Pistograf bir fotoğrafı yola çevirir. Oyun resimde bir çizgi bulur, örneğin bir masanın kenarını ya da bir sıra çatıyı; siz de küçük
+bir arabayla o çizgide gidersiniz. Kendi fotoğraflarınızı ya da oyunla birlikte gelen hazır kareleri kullanabilirsiniz. Pistleriniz bir
+albümde durur; birini kart olarak bir arkadaşınıza gönderebilirsiniz. Hesap yok, abonelik yok, liderlik tablosu yok.</p>
+
+<h2>Oyun tamamen cihazınızda çalışır</h2>
+<p>En önemli bölüm bu, o yüzden açıkça yazıyoruz:</p>
+<ul>
+  <li><strong>Hesap ve profil yok.</strong> Oyun kim olduğunuzu hiç sormaz; çevrimiçi profil de yoktur.</li>
+  <li><strong>Her fotoğrafı siz verirsiniz.</strong> Bir fotoğraf oyuna üç yoldan gelir: Android'in fotoğraf seçicisinde siz seçersiniz,
+  telefonunuzun kendi kamera uygulamasıyla siz çekersiniz ya da başka bir uygulamadan oyunla siz paylaşırsınız. Oyun yalnızca bu
+  resimleri görür. Kamera, galeri ya da depolama izni istemez; galerinize bakamaz.</li>
+  <li><strong>Yol telefonda bulunur.</strong> Bunun için internet gerekmez. Oyunla birlikte gelen küçük bir model, resimdeki asıl şeyi
+  arka plandan ayırmaya yardım eder; kişileri ya da yüzleri tanımaz.</li>
+  <li><strong>Albümünüz cihazınızda kalır.</strong> Geliştirici fotoğraflarınızı, pistlerinizi ya da sürelerinizi açamaz.</li>
+</ul>
+<p>Aşağıda anlatılan kullanım istatistikleri oyunun ne zaman açıldığını, ne kadar süre kullanıldığını ve bir sürüşün nasıl geçtiğini
+sayılarla kaydeder: örneğin sürüşün 412 metrede bittiğini. Fotoğrafı, yolu ya da yazdığınız herhangi bir şeyi asla içermez.</p>
+
+<h3>Bir fotoğrafa ne olur</h3>
+<p>Oyun kendi kopyasıyla çalışır: uzun kenarı en çok 2.048 pikseldir, resmin nerede ve ne zaman çekildiği kopyaya yazılmaz. Galerinizdeki
+asıl fotoğraf değişmez. Kopya, albümünüzdeki bir pist onu kullandığı sürece oyunun özel alanında durur; o pisti sildiğinizde kopya da
+silinir, galerinizdeki fotoğrafa dokunulmaz. Oyunun içinden çektiğiniz bir fotoğrafı kamera uygulamanız oyunun geçici bir dosyasına yazar;
+oyun okuduktan sonra o dosyayı siler. Kamera uygulamanızın galerinizde ayrıca bir kopya tutup tutmadığı o uygulamaya bağlıdır.</p>
+
+<h3>Oyunun cihazda sakladıkları</h3>
+<p>Oyun, cihazdaki kendi özel alanında aşağıdakileri tutar. Bu kaydın kendisi geliştiriciye gönderilmez (kullanım
+istatistiklerinin ne içerdiği aşağıda kendi bölümünde yazılıdır):</p>
+<ul>
+  <li>pistleriniz: fotoğrafın kopyası, içindeki yol, ne zaman yaptığınız, verdiğiniz ad, en iyi süreleriniz, madalyalarınız, deneme
+  sayınız ve kendinizle yarışabilmeniz için en iyi sürüşünüzün pedalları;</li>
+  <li>açtığınız kartlardan gelen pistler: aynı bilgiler, bir de gönderenin karta koyduğu ad ve süre;</li>
+  <li>albümünüzün sayfaları, günün konusu için aldığınız damgalar, ne kadar yol gittiğiniz, arabalarınız, yol görünümleriniz ve
+  çerçeveleriniz;</li>
+  <li>ayarlarınız: dil, ses, titreşim, Kolay Sürüş, hatırlatma, yazdıysanız kartlarınızdaki ad ve hangi ipuçlarının gösterildiği;</li>
+  <li>oyunu kaç kez açtığınız ve kaç kart gönderdiğiniz, oyunun sizden en son ne zaman Google Play puanı istediği, kaç tam ekran reklam
+  gösterildiği, hangi güncellemeyi ne zaman ertelediğiniz ve tek seferlik "reklamları kaldır" satın almasının etkin olup olmadığı.</li>
+</ul>
+<h3>Android yedeğiniz ve yeni telefon</h3>
+<p>Android'de yedekleme açıksa bu listenin ilk dört maddesi yedeğe girer, <strong>ama fotoğraflar girmez</strong>: yollarınız, adlar,
+süreler, damgalar, garaj ve ayarlar yeni bir telefonda da sürer; fotoğraflarınız ise yedeğe hiç konmaz. Yedekten dönen bir pist yine
+sürülebilir, yalnızca resmi eksiktir. Bir telefondan ötekine doğrudan aktarım yaptığınızda fotoğraflar da birlikte taşınır (Android 9'dan
+itibaren). Yedeği Android alır ve kendi Google Hesabınızda durur; geliştiricinin ona erişimi yoktur. Yedeklemeyi Android ayarlarından
+kapatabilirsiniz. Son madde ikisine de girmez; satın alma Google Play'den yeniden okunur.</p>
+<p>Google'ın reklam ve rıza bileşenleri de kendi
+ayarlarını cihazda, Google'ın denetiminde tutar; aşağıda anlatılan Google Firebase bileşenleri ise
+oyunun özel alanında üç rastgele tanımlayıcı saklar: bir Firebase kurulum kimliği, Analytics
+uygulama örneği kimliği ve bir Crashlytics kurulum kimliği. Yukarıdaki listenin aksine bu
+tanımlayıcılar kullanım istatistikleri ve çökme raporlarıyla birlikte gönderilir. Bunların hiçbiri yedeğe girmez. Oyunu
+kaldırmak veya verilerini temizlemek, bu tanımlayıcılar dahil oyunun telefonda sakladığı her şeyi siler; bir yedek ise siz silene kadar
+Google Hesabınızda kalabilir.</p>
+
+<h3>Gönderdiğiniz kartlar ve filmler</h3>
+<p>Bir pistinizi arkadaşınıza kart olarak gönderebilirsiniz. Kart bir resimdir: fotoğrafı, sizin sürenizi ya da yolun hedefini ve deseninde
+yolu, süreyi ve adınızı taşıyan bir şeridi gösterir. Oyun bu adı bir kez sorar; boş bırakabilirsiniz, oyun adı hiçbir zaman telefonunuzdan
+ya da bir hesaptan almaz. Bir sürüşü, arabayı fotoğrafınızdaki yolda gösteren kısa bir film olarak da paylaşabilirsiniz. İkisi de
+telefonunuzda hazırlanır. Sonra Android'in kendi paylaşma penceresi açılır ve <strong>kart ya da film yalnızca orada sizin seçtiğiniz
+uygulamaya ya da kişiye gider</strong>; oyun hangisini seçtiğinizi öğrenmez. Bundan sonrası için o uygulamanın kendi gizlilik politikası
+geçerlidir; resmi alan kişi onu başkasına da iletebilir. Fotoğrafta başkası varsa lütfen önce ona sorun. Gönderilirken dosya oyunun geçici
+bir klasöründe durur; eskiler, bir sonrakini gönderdiğinizde silinir.</p>
+<p>Bir arkadaşınızdan gelen kartı açtığınızda oyun yolu, süreyi ve adı resimden, telefonunuzda okur ve pisti albümünüze koyar. Siz silene
+kadar orada durur. Açtığınız kimseye bildirilmez.</p>
+
+<h3>Günün konusunu hatırlatma</h3>
+<p>Siz bu hatırlatmayı açmadıkça oyun bildirim göndermez. Açarsanız telefonunuzun kendisi günde en çok bir bildirim gösterir, sabah on ile
+akşam sekiz arasında; hiçbir sunucudan mesaj gelmez. Oyunun ayarlarından ya da Android ayarlarından kapatabilirsiniz.</p>
+
+<h3>Oyunu başkalarına anlatmak</h3>
+<p>Ayarlarda "Uygulamayı paylaş" düğmesine dokunursanız Android'in kendi paylaşma penceresi, kısa bir metin ve oyunun mağaza bağlantısıyla
+açılır. İçinde sizinle ya da fotoğraflarınızla ilgili hiçbir şey yoktur. Yalnızca orada seçtiğiniz uygulamaya ya da kişiye gider; oyun
+hangisini seçtiğinizi öğrenmez. Oyun panoyu kullanmaz.</p>
+
+<h2>Reklamlar — Google AdMob ve aracılık (mediation) ortakları</h2>
+<p>Oyun ücretsizdir ve Google AdMob (bölgenize göre Google Ireland Limited / Google LLC)
+üzerinden sunulan reklamlarla desteklenir. AdMob oyuna bir yazılım geliştirme kiti olarak
+gömülüdür ve <strong>geliştiriciden bağımsız olarak veri toplar</strong>. Reklamlar sunulurken
+AdMob ve Google'ın reklam ortakları şunları toplayıp işleyebilir:</p>
+
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Veri</th><th>Ne için</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>Reklam kimliği (Android tarafından atanan, sıfırlanabilir tanımlayıcı)</td>
+      <td>Reklam sunumu, sıklık sınırlama, reklam ölçümü, sahtekârlık önleme</td>
+    </tr>
+    <tr>
+      <td>Yaklaşık konum — GPS değil, IP adresinizden türetilen kaba konum</td>
+      <td>Ülkenize veya bölgenize uygun reklam sunumu ve yasal uyum</td>
+    </tr>
+    <tr>
+      <td>Cihaz bilgileri — model, işletim sistemi sürümü, dil, ekran ve ağ özellikleri</td>
+      <td>Reklamların doğru görüntülenmesi, reklam ölçümü, sahtekârlık önleme</td>
+    </tr>
+    <tr>
+      <td>Uygulama etkileşim olayları — bir reklamın istendiği, gösterildiği, tıklandığı veya
+      kapatıldığı bilgisi</td>
+      <td>Reklam ölçümü, reklamverenlere faturalama, sahtekârlık önleme</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+<p>Oyun GPS veya hassas konum izni <strong>istemez</strong>;
+fotoğraflarınızı, pistlerinizi, sürelerinizi ya da yazdığınız bir adı
+AdMob'a ya da aşağıda sayılan aracılık ortaklarından herhangi birine göndermez. Geliştirici
+AdMob'dan veya ortaklardan hiçbir kişisel veri almaz — yalnızca gösterim ve gelir
+toplamları gibi toplulaştırılmış, anonim raporlar.</p>
+<p>Reklamlar bir reklam tanımlayıcısı gerektirdiğinden oyun
+<code>com.google.android.gms.permission.AD_ID</code> iznini tanımlar. Kullanılan reklam biçimleri:
+iki sürüş arasında ara sıra tam ekran bir reklam ve sizin başlattığınız bir video. Banner yoktur. İlk sürüşünüzü bitirene kadar oyun hiç
+reklam istemez. Tam ekran reklam yalnızca biten bir sürüşün sonuç sayfasından ayrılırken çıkabilir: en çok üç bitmiş sürüşte bir, en az iki
+buçuk dakika arayla gelir; "Tekrar" düğmesine dokunduğunuzda ve devrilen bir sürüşten sonra hiç gelmez. Videoyu her zaman siz seçersiniz: altın
+madalya almadan bir fotoğrafın B yüzünü açar, günün ikinci karesini getirir ya da kilitli bir arabayı bir günlüğüne verir. Hiçbir tam ekran reklam ya da video bir
+sürüşü bölmez.</p>
+<p>Google'ın bu verileri nasıl işlediği bu politikaya değil, Google'ın kendi politikalarına tabidir:</p>
+<ul>
+  <li><a href="https://policies.google.com/privacy?hl=tr">Google Gizlilik Politikası</a></li>
+  <li><a href="https://policies.google.com/technologies/partner-sites?hl=tr">Google, hizmetlerimizi
+  kullanan site ve uygulamalardan gelen bilgileri nasıl kullanır</a></li>
+  <li><a href="https://support.google.com/admob/answer/6128543?hl=tr">AdMob ve üçüncü taraf reklamcılık</a></li>
+</ul>
+
+<h3>Aracılık ortakları</h3>
+<p>Oyun, AdMob'un aracılık (mediation) özelliğiyle başvurabildiği iki reklam
+ağının yazılımını da içerir. Oyun bir reklam istediğinde AdMob bu isteği bu ortaklardan birine
+iletebilir; reklamı sunan ortak da yukarıdaki tabloda sayılan veri türlerinin aynısını (reklam
+kimliği, IP adresinizden türetilen yaklaşık konum, cihaz bilgileri ve reklam etkileşim olayları)
+alır ve kendi gizlilik politikasına göre işler:</p>
+<ul>
+  <li>Unity Ads — <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity
+  Oyuncu ve Uygulama Kullanıcısı Gizlilik Politikası</a></li>
+  <li>Liftoff Monetize (eski adıyla Vungle) — <a href="https://liftoff.ai/privacy-policy/">Liftoff
+  Gizlilik Politikası</a></li>
+</ul>
+<p>Google Play'in veri güvenliği bölümü için yayımladıkları yanıtlarda Unity Ads, yazılımının satın alma geçmişini, kullanıcı kimliklerini, uygulama etkileşimlerini
+(ör. reklamının içindeki dokunuşlar), uygulama kullanım sürelerini (yalnızca Unity'nin optimizasyon
+özellikleri açıksa) ve teşhis verilerini de reklam, analiz, dolandırıcılığın önlenmesi ve uygulama
+işlevleri için toplayabildiğini belirtir; Liftoff Monetize ise yaklaşık konumu analiz, uygulama
+işlevleri ve reklam için topladığını belirtir. Oyunun Google Play'deki veri güvenliği bölümü bu
+yanıtları da içerir.</p>
+<p>Belirli bir reklamı hangi ortağın sunacağına (ya da hiçbirinin sunmayacağına) AdMob karar verir.
+"Reklam tercihleriniz" bölümünde anlatılan rıza formundaki seçimleriniz, Google'ın rıza aracının
+cihazda sakladığı standart rıza sinyali aracılığıyla bu ortaklara iletilir.</p>
+
+<h2>Kullanım istatistikleri ve çökme raporları — Google Firebase</h2>
+<p>Oyunun nasıl kullanıldığını görmek ve çökmeleri bulup düzeltmek için geliştirici oyuna
+iki Google Firebase hizmeti eklemiştir: Google Analytics for Firebase ve Firebase Crashlytics.
+Google bu hizmetleri geliştiricinin veri işleyeni olarak sağlar; hizmetler yalnızca oyunun
+Google Play üzerinden dağıtılan sürümünde çalışır.
+Oyun, sürüşlere, kartlara ve videolara dair birkaç olayı kendisi ekler; bunlar
+tabloda yazılıdır. Kullanıcı kimliği ve kullanıcı
+özelliği tanımlamaz, çökme raporlarına özel anahtar veya log kaydı eklemez:</p>
+
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Veri</th><th>Ne için</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>Uygulama örneği kimliği — Analytics'in bu kurulum için oluşturduğu rastgele bir
+      tanımlayıcı</td>
+      <td>Kim olduğunuzu bilmeden kurulumları ve oturumları saymak</td>
+    </tr>
+    <tr>
+      <td>Reklam kimliği — yukarıda anlatılan sıfırlanabilir tanımlayıcı; oyun AdMob için
+      <code>AD_ID</code> iznini tanımladığından Analytics de ona erişebilir</td>
+      <td>Kullanım istatistikleri; reklam amaçlı kullanım yalnızca rıza seçimlerinizin izin
+      verdiği ölçüde (aşağıda)</td>
+    </tr>
+    <tr>
+      <td>Yaklaşık konum — GPS değil, maskelenmiş IP adresinizden türetilen ülke veya bölge</td>
+      <td>Ülkeye ve bölgeye göre istatistikler</td>
+    </tr>
+    <tr>
+      <td>Cihaz ve oyun bilgileri — cihaz modeli, işletim sistemi sürümü, dil, oyun
+      sürümü</td>
+      <td>Cihaza, Android sürümüne, dile ve oyun sürümüne göre istatistikler</td>
+    </tr>
+    <tr>
+      <td>Kullanım olayları — ilk açılış, oturumlar, görüntülenen ekranlar, etkileşim süresi,
+      oyunun güncellenmesi ve kaldırılması</td>
+      <td>Oyunu kaç kişinin, ne sıklıkla ve ne kadar süre kullandığı, hangi ekranları
+      açtığı</td>
+    </tr>
+    <tr>
+      <td>Oyunun kendi olayları — bir fotoğrafın açıldığı ve onu başka bir uygulamanın verip vermediği; bir sürüşün başladığı, nasıl bittiği (tamamlandı
+      ya da devrildi) ve kaç metre sonra bittiği; bir kartın, filmin ya da oyunun bağlantısının paylaşıldığı; bir videonun sonuna kadar izlendiği ve ne için
+      izlendiği (B yüzü, günün ikinci karesi ya da bir araba); değiştirdiğiniz ayar ve yeni değeri, dil dahil, ama kartlarınızdaki ad hiçbir zaman; satın
+      almanızın geri yüklenmesini istediğiniz</td>
+      <td>Yolların fazla zor ya da fazla kolay olup olmadığını, insanların nerede bıraktığını ve oyunun hangi bölümlerinin kullanıldığını görmek</td>
+    </tr>
+    <tr>
+      <td>Oyunun nasıl kurulduğu — Google Play kurulum yönlendiricisi (örneğin mağaza
+      sayfası ya da bir kampanya bağlantısı)</td>
+      <td>Kurulumların nereden geldiğini saymak</td>
+    </tr>
+    <tr>
+      <td>Google Play'in bildirdiği satın alma olayları — tek seferlik "reklamları kaldır" satın
+      almasının ürünü, adı ve fiyatı</td>
+      <td>Satın almaları saymak; kart veya ödeme bilgisi içermez</td>
+    </tr>
+    <tr>
+      <td>Çökme raporları; yalnızca oyun çöktüğünde ya da ölümcül bir hatayla
+      karşılaştığında gönderilir — yığın izi (stack trace), oyunun o andaki durumu, cihaz
+      bilgileri (model, işletim sistemi sürümü, ekran yönü, boş bellek ve disk alanı) ve rastgele
+      bir Crashlytics kurulum kimliği</td>
+      <td>Çökmeleri bulup düzeltmek ve bir çökmenin kaç kurulumu etkilediğini saymak</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+<p>Analytics bu tablodaki olayları kaydeder; dokunuşlarınızı, ekranınızı, fotoğraflarınızı ya da yazdığınız hiçbir şeyi
+kaydetmez. Oyunun bekletilmiş bir olayı, kaç saniye önce olduğunu da taşır. Bir çökme raporu da çökmenin kodun neresinde olduğunu gösterir, fotoğraflarınızı
+değil. İki hizmet de adınızı, e-posta adresinizi veya herhangi bir hesap bilginizi almaz.</p>
+<p><strong>Ne zaman çalışırlar?</strong> Crashlytics oyunun ilk açılışından itibaren her bölgede
+çalışır. Analytics ilk açılışta bekler: önce oyun, Google'ın rıza aracından sizin için hangi
+kuralların geçerli olduğunu öğrenir. AEA, Birleşik Krallık ve İsviçre dışında Analytics bundan
+sonra varsayılan olarak çalışır. AEA'da, Birleşik Krallık'ta ve İsviçre'de ise aşağıda "Reklam
+tercihleriniz" bölümünde anlatılan rıza formuna verdiğiniz yanıta uyar: tanımlayıcısını
+cihazınızda saklayıp saklayamayacağı ("analytics storage") ve verilerin reklam amacıyla ("ad user
+data") ve reklam kişiselleştirmesi için kullanılıp kullanılamayacağı buna göre belirlenir;
+bunların hepsi bu bölgelerde siz izin verene kadar kapalıdır. Saklamaya izin vermezseniz Analytics
+cihazınızda tanımlayıcı tutmaz, en fazla tanımlayıcı taşımayan temel kullanım sinyalleri
+gönderebilir; oyunun kendi olayları ise hiç gönderilmez. Yanıtınızı dilediğiniz zaman <strong>Ayarlar → Reklam gizlilik tercihleri</strong> yolundan değiştirebilirsiniz; bu giriş gerekli olduğu yerlerde görünür. Çökme
+raporları yanıtınızdan bağımsız olarak gönderilir: Crashlytics, geliştiricinin çökmeleri bulup düzeltme
+yönündeki meşru menfaatine dayanır.</p>
+<p>Oyunda kullanım istatistikleri veya çökme raporları için ayrı bir anahtar yoktur. Bunlara itiraz
+etmek için <a href="#contact">İletişim</a> bölümündeki adrese yazabilirsiniz; oyunu kaldırmak
+ikisini de durdurur.</p>
+<p>Analytics, bir kurulumun tanımlayıcılarına bağlı verileri en fazla 14 ay saklar; tanımlayıcı
+içermeyen toplu raporlar daha uzun tutulabilir. Crashlytics çökme raporlarını 90 gün saklar.</p>
+<p>Google bu verileri geliştirici adına, veri işleyen sıfatıyla, Firebase ve Google Analytics veri
+işleme koşulları kapsamında işler. Veriler, Amerika Birleşik Devletleri dahil olmak üzere ülkeniz
+dışındaki Google sunucularında işlenebilir ve aktarım sırasında şifrelenir (TLS).</p>
+<p>Google bu hizmetleri şu sayfalarda anlatır:</p>
+<ul>
+  <li><a href="https://firebase.google.com/support/privacy">Firebase gizlilik ve güvenlik bilgileri</a></li>
+  <li><a href="https://policies.google.com/privacy?hl=tr">Google Gizlilik Politikası</a></li>
+</ul>
+
+<h2>Satın almalar — Google Play Faturalandırma</h2>
+<p>Oyun, bütün reklamları kalıcı olarak kaldıran isteğe bağlı, tek seferlik ve tüketilemez tek bir satın alma sunar.
+Bir videonun açacağı şeyler bundan sonra videosuz açılır. Abonelik ya da yinelenen hiçbir ödeme yoktur.</p>
+<p>İşlem tamamen Google Play Faturalandırma tarafından yürütülür. <strong>Geliştirici kart
+numaranızı, banka bilgilerinizi, fatura adresinizi veya tam adınızı hiçbir zaman görmez ya da
+almaz.</strong> Google Play
+yalnızca toplulaştırılmış satış rakamlarını bildirir; Google Analytics for Firebase de satın
+almanın yapıldığını — ürünü, adını ve fiyatını, hiçbir ödeme bilgisi olmadan — kaydeder
+(yukarıya bakın). Oyun içinde satın
+alma, cihazınızda tek bir doğru/yanlış bayrağı olarak kaydedilir ve yeniden kurduğunuzda veya yeni
+bir cihaza geçtiğinizde Google Play hesabınızdan geri yüklenir.</p>
+<p>Ödeme verilerinizin Google tarafından işlenmesi
+<a href="https://policies.google.com/privacy?hl=tr">Google Gizlilik Politikası</a> ve Google Play
+koşulları kapsamındadır.</p>
+
+<h2>Güncellemeler ve puanlama — Google Play</h2>
+<p>Oyun iki Google Play kitaplığı kullanır. Play Uygulama İçi Güncellemeler (In-App Updates),
+Google Play'e oyunun daha yeni bir sürümünün olup olmadığını sorar ve varsa Google Play'in bunu size
+sunmasını, indirmesini ve kurmasını sağlar. Play Uygulama İçi Değerlendirme (In-App Review) ara sıra
+Google Play'in kendi puanlama kartını gösterir; kartın görünüp görünmeyeceğine Google Play karar verir,
+verdiğiniz puan ya da yorum Google Hesabınızla Google Play'e gider. Oyuna puan verip vermediğiniz hiçbir zaman
+bildirilmez; geliştirici Google Play Console'da yalnızca herkese açık yorumları ve toplu puanları görür.
+İkisi de <a href="https://policies.google.com/privacy?hl=tr">Google Gizlilik Politikası</a>
+kapsamındadır.</p>
+
+<h2>Reklam tercihleriniz</h2>
+
+<h3>AEA, Birleşik Krallık veya İsviçre'deyseniz</h3>
+<p>Herhangi bir reklam istenmeden önce oyun, Google'ın User Messaging Platform'uyla
+oluşturulmuş bir rıza formu gösterir ve yukarıda sayılan reklam ortakları da dahil olmak üzere neye izin vereceğinizi orada seçersiniz. Form, bitirdiğiniz ilk sürüşten sonra başlangıç sayfasına döndüğünüzde çıkar. Siz yanıtlayana kadar oyun reklam istemez. Seçiminiz
+Google'ın bileşeni tarafından cihazınızda saklanır ve sonraki açılışlarda dikkate alınır.</p>
+<p>Kararınızı dilediğiniz zaman değiştirebilirsiniz: oyunu açın,
+<strong>Ayarlar → Reklam gizlilik tercihleri</strong> yolunu izleyin, aynı form yeniden görünür. Rızanızı
+oradan geri çekebilirsiniz. Rızayı geri çekmek oyunu devre dışı bırakmaz; oynamaya devam
+edebilirsiniz ve reklamlar
+kişiselleştirilmemiş biçimde gösterilmeye devam edebilir. Oradaki yanıtınız, yukarıda anlatıldığı gibi Google Analytics for Firebase için de geçerlidir;
+çökme raporlarını kapatmaz.</p>
+
+<h3>Gizlilik yasası bulunan bir ABD eyaletindeyseniz</h3>
+<p>Bir ABD eyaletinin gizlilik yasasının uygulandığı yerlerde (örneğin Kaliforniya'da), aynı Google rıza
+aracı, bilgilerinizin hedefli reklamcılık için kullanılmasına ilişkin bir bildirim gösterebilir ve
+bilgilerinizin satışını veya paylaşılmasını reddetmenize olanak tanır. Bunun geçerli olduğu yerlerde
+<strong>Ayarlar → Reklam gizlilik tercihleri</strong> girişi görünür ve seçimlerinizi yeniden açar. Bu
+eyaletlerdeki haklarınız aşağıda <a href="#us">ABD eyaletlerindeki gizlilik hakları</a> bölümünde
+anlatılır.</p>
+
+<h3>Diğer her yerde</h3>
+<p>"Reklam gizlilik tercihleri" girişi yalnızca rıza seçiminin yasal olarak gerekli olduğu yerlerde
+görünür, dolayısıyla siz görmeyebilirsiniz. Reklamları yine de işletim sistemi düzeyinde
+denetleyebilirsiniz: Android <strong>Ayarlar → Gizlilik → Reklamlar</strong> yolundan (kesin
+konum üreticiye ve Android sürümüne göre değişir) reklam kimliğinizi sıfırlayabilir ya da tamamen
+silebilirsiniz; silmek uygulamaların sabit bir reklam tanımlayıcısı almasını durdurur.</p>
+
+<h3>Reklamları tamamen kaldırmak</h3>
+<p>Tek seferlik reklam kaldırma, iki reklam türünü de bitirir: tam ekran reklamlar ve video. Oyun bundan sonra hiç reklam istemez.</p>
+
+<h2>Oyunun istediği izinler</h2>
+<div class="card">
+<ul>
+  <li><code>INTERNET</code> — reklamların ve rıza formunun alınması, Google Play Faturalandırma ile iletişim ve yukarıda
+  anlatılan kullanım istatistikleriyle çökme raporlarının gönderilmesi için gereklidir. Ağ
+  üzerinden başka hiçbir şey gönderilmez.</li>
+  <li><code>ACCESS_NETWORK_STATE</code> — reklam bileşenlerinin yüklemeye çalışmadan önce bağlantı
+  olup olmadığını denetlemesini sağlar.</li>
+  <li><code>com.google.android.gms.permission.AD_ID</code> — yukarıda anlatıldığı gibi AdMob'un,
+  aracılık ortaklarının ve Google Analytics for Firebase'in kullandığı reklam tanımlayıcısına erişim.</li>
+  <li><code>VIBRATE</code> — sürüş sırasındaki kısa titreşimler; ayarlardan kapatabilirsiniz.</li>
+  <li><code>POST_NOTIFICATIONS</code> — yukarıda anlatılan, günde bir hatırlatma. Android 13'ten itibaren Android bunu size sorar, o da
+  yalnızca hatırlatmayı açtığınızda.</li>
+  <li><code>RECEIVE_BOOT_COMPLETED</code> — telefon yeniden başlatıldıktan sonra da hatırlatmanın sürmesini sağlar.</li>
+</ul>
+</div>
+<p>Oyunun kendisinin tanımladığı izinler bunlardır. İçindeki Google ve reklam ağı bileşenleri, Android'in kurulumda size sormadan verdiği şu izinleri ekler: <code>com.android.vending.BILLING</code> (Google Play satın almaları), <code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code> ve <code>ACCESS_ADSERVICES_TOPICS</code> (Android'in reklam hizmetleri), <code>BIND_GET_INSTALL_REFERRER_SERVICE</code> (oyunun hangi Google Play bağlantısından kurulduğunu istatistiklere bildirir) ve <code>WAKE_LOCK</code> (bir bileşenin işini, örneğin bir rapor göndermeyi bitirmesini sağlar). Android'in destek kitaplığı da <code>com.bumustudios.pistograf.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code> iznini ekler; bu yalnızca oyunun içinde geçerlidir ve hiçbir şeye erişim vermez. Oyun hiçbir Android sürümünde depolama, galeri, kamera, kişiler, mikrofon, konum ya da hesap izni istemez.</p>
+
+<h2>Çocuklar</h2>
+<p>Bu oyun yetişkinler içindir: Google Play'deki hedef kitlesi 18 yaş ve üzeridir. <strong>Çocuklara yönelik
+değildir</strong>, bir çocuk kategorisinde listelenmez, çocuklar için tasarlanmamış ve çocuklara pazarlanmamıştır. Geliştirici çocuklardan bilerek hiçbir
+kişisel bilgi toplamaz. Bir çocuğun bu oyundaki reklam, analiz veya çökme
+raporlama hizmetleri aracılığıyla kişisel bilgi
+verdiğini düşünüyorsanız aşağıdaki adrese ve bu bilgiyi tutacak olan Google'a yazın.</p>
+
+<h2>Verilerin saklanması</h2>
+<p>Geliştiricinin bir sunucusu yoktur ve kendi elinde hiçbir kullanıcı verisi saklamaz. Kullanım
+istatistikleri ve çökme raporları geliştirici adına Google'da tutulur: bir kurulumun
+tanımlayıcılarına bağlı Analytics verileri en fazla 14 ay (tanımlayıcı içermeyen toplu raporlar
+daha uzun tutulabilir), çökme raporları ise 90 gün.
+Cihazınızdaki veriler, siz pisti silene, oyunun verilerini temizleyene ya da oyunu kaldırana kadar orada kalır; Android yedeği, siz silene kadar Google
+Hesabınızda durur. Google'ın AdMob ve Google Play üzerinden topladığı veriler
+<a href="https://policies.google.com/privacy?hl=tr">Google Gizlilik Politikası</a>'nda anlatılan kendi
+saklama takvimlerine göre; bir aracılık ortağının topladığı veriler ise yukarıda bağlantısı
+verilen o ortağın politikasına göre tutulur.</p>
+
+<h2>Hukuki dayanaklar ve haklarınız</h2>
+<p>GDPR'ın (AB/BK) uygulandığı yerlerde, aracılık ortaklarınınki dahil kişiselleştirilmiş reklamların hukuki dayanağı, yukarıda
+anlatılan formla alınan ve dilediğiniz zaman geri çekebileceğiniz rızanızdır. Kişiselleştirilmemiş
+reklamcılık, sahtekârlık önleme ve reklam hizmetlerinin güvenliği meşru menfaate dayanır. Satın
+almanızın işlenmesi, reklam kaldırma satın aldığınızda kurulan sözleşmenin
+ifası için gereklidir. Kullanım istatistikleri ve çökme raporları, geliştiricinin oyunu
+çalışır durumda tutma ve nasıl kullanıldığını toplu olarak anlama yönündeki meşru menfaatine
+dayanır; AEA'da, Birleşik Krallık'ta ve İsviçre'de Analytics'in tanımlayıcısını cihazınızda saklaması ve
+verilerin reklam amacıyla kullanılması, rıza formunu yanıtladığınızda rızanıza (GDPR md. 6/1-a) dayanır;
+siz yanıt verene kadar Analytics, yukarıda anlatıldığı gibi bekler.</p>
+<p>GDPR kapsamında kişisel verilerinizin işlenip işlenmediğini öğrenme, bunlara erişme,
+düzeltilmesini veya silinmesini isteme, işlenmesini kısıtlama veya işlenmesine itiraz etme, veri
+taşınabilirliği ve rızanızı dilediğiniz zaman geri çekme haklarına sahipsiniz; ayrıca ülkenizin veri
+koruma otoritesine şikâyette bulunabilirsiniz. Türkiye'deki kullanıcıların KVKK kapsamındaki hakları ve
+başvuru yolu aşağıdaki <a href="#kvkk">KVKK Aydınlatma Metni</a> bölümündedir.</p>
+<p>Kullanım istatistikleri ve çökme raporları takma adlıdır: adınızı ya da e-posta adresinizi değil,
+rastgele tanımlayıcılar taşır; bu yüzden geliştirici hangi kayıtların size ait olduğunu bilemez.
+Rıza formunun gösterildiği yerlerde rızanızı dilediğiniz zaman <strong>Ayarlar → Reklam gizlilik tercihleri</strong> yolundan geri çekebilirsiniz; ayrıca bu işlemeye itiraz etmek ya da bu konuda
+soru sormak için aşağıdaki adrese yazabilirsiniz. Oyunu kaldırmak ya da verilerini temizlemek
+eski tanımlayıcılarla bağı koparır; daha önce gönderilmiş veriler de yukarıdaki sürelerin sonunda
+silinir.
+Reklam verilerine ilişkin talepler, bu verileri elinde tutan taraf olarak Google'a ya da ilgili
+aracılık ortağına, yukarıda bağlantısı verilen politikalardaki araçlar kullanılarak iletilmelidir. Bunun dışındaki her şey için ya da doğru yolu bulmakta yardım için
+aşağıdaki adrese yazın.</p>
+
+<h2 id="transfers">Türkiye ve AEA dışına aktarım</h2>
+<p>Geliştirici Türkiye'den çalışır ve bir sunucusu yoktur. Bu politikada anlatılan veriler cihazınızdan
+doğrudan aşağıdaki sağlayıcılara gider; bu sağlayıcılar verileri Türkiye ve Avrupa Ekonomik Alanı
+dışında, özellikle Amerika Birleşik Devletleri'nde işler. Geliştirici, kullanım istatistiklerini ve
+çökme raporlarını Firebase konsolunda Türkiye'den görüntüler.</p>
+<ul>
+  <li>Google (Google Ireland Limited / Google LLC): AdMob, Google Analytics for Firebase, Firebase Crashlytics ve Google Play Faturalandırma —
+  <a href="https://policies.google.com/privacy/frameworks?hl=tr">Google'ın veri aktarım çerçeveleri</a>,
+  <a href="https://firebase.google.com/support/privacy">Firebase'de gizlilik ve güvenlik</a>;</li>
+  <li>Unity (Unity Ads) — <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Oyuncu ve Uygulama Kullanıcısı Gizlilik Politikası</a>;</li>
+  <li>Liftoff (Liftoff Monetize, eski adıyla Vungle) — <a href="https://liftoff.ai/privacy-policy/">Liftoff Gizlilik Politikası</a>.</li>
+</ul>
+<p>Bu sağlayıcılar politikalarında, AEA, Birleşik Krallık ve İsviçre'den yapılan aktarımlar için Avrupa
+Komisyonu'nun Standart Sözleşme Maddeleri gibi güvencelere ve sertifikalı oldukları ölçüde AB–ABD Veri
+Gizliliği Çerçevesi'ne dayandıklarını belirtir. Ayrıntılar yukarıda bağlantısı verilen
+politikalardadır.</p>
+
+<h2 id="kvkk">KVKK Aydınlatma Metni</h2>
+<p>Bu bölüm, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi uyarınca hazırlanmış
+aydınlatma metnidir ve yukarıdaki bölümleri özetler.</p>
+<ul>
+  <li><strong>Veri sorumlusu:</strong> Burak Gökgöz (BumuStudios), Türkiye — <a href="mailto:bumustudios@gmail.com">bumustudios@gmail.com</a>.</li>
+  <li><strong>İşlenen kişisel veriler:</strong> cihaz ve kurulum tanımlayıcıları (Android reklam kimliği, Firebase kurulum kimliği, Analytics uygulama örneği kimliği, Crashlytics kurulum kimliği); IP adresi ve ondan türetilen yaklaşık konum (ülke ya da bölge); cihaz ve oyun bilgileri (model, işletim sistemi sürümü, dil, sürüm); kullanım olayları (ilk açılış, oturumlar, görüntülenen ekranlar, etkileşim süresi), oyunun kendi olayları (sürüşlerin nasıl geçtiği; yukarıdaki tabloda) ve reklam etkileşim olayları; çökme raporları; tek seferlik "reklamları kaldır" satın almasının ürünü, adı ve fiyatı (ödeme bilgisi olmadan); bize yazarsanız e-posta adresiniz ve mesajınız. Hesap ve ödeme bilgileriniz işlenmez; fotoğraflarınız, pistleriniz ve yazdığınız adlar geliştiriciye ulaşmaz.</li>
+  <li><strong>Toplama yöntemi:</strong> Veriler, oyun ve içindeki yazılım bileşenleri (SDK'lar:
+  Google AdMob, Unity Ads, Liftoff Monetize, Google Analytics for Firebase, Firebase Crashlytics, Google Play Faturalandırma) aracılığıyla elektronik ortamda, otomatik yollarla toplanır. Bize yazdığınız
+  e-posta, sizin gönderdiğiniz yolla bize ulaşır.</li>
+  <li><strong>Amaçlar:</strong> oyunu çalışır durumda tutmak, çökmeleri bulup düzeltmek; oyunun nasıl kullanıldığını toplu olarak anlamak; oyunu ücretsiz sunan reklamları göstermek, ölçmek ve sahtekârlığı önlemek; reklam kaldırma satın almasını yürütmek; başvurularınızı ve sorularınızı yanıtlamak.</li>
+  <li><strong>Hukuki sebepler:</strong> Kullanım istatistikleri, çökme raporları,
+  kişiselleştirilmemiş reklam, sahtekârlığın önlenmesi ve başvurularınızın yanıtlanması
+  için, temel hak ve özgürlüklerinize zarar vermemek kaydıyla veri sorumlusunun meşru menfaati (KVKK
+  md. 5/2-f); satın almanın yürütülmesi için bir sözleşmenin kurulması veya ifası (md. 5/2-c); kişiselleştirilmiş
+  reklam ile AEA, Birleşik Krallık ve İsviçre'de Analytics'in tanımlayıcısını saklaması ve verilerin
+  reklam amacıyla kullanılması için açık rıza (md. 5/1). Bu açık rıza AEA, Birleşik Krallık ve
+  İsviçre'de oyunun gösterdiği Google rıza formuyla alınır ve <strong>Ayarlar → Reklam gizlilik tercihleri</strong> yolundan geri çekilebilir. Türkiye'de oyun bu formu göstermez; reklamların
+  kişiselleştirilmesini Android'in <strong>Ayarlar → Gizlilik → Reklamlar</strong> yolundan reklam
+  kimliğinizi silerek sınırlayabilirsiniz.</li>
+  <li><strong>Aktarılan taraflar ve amaçları:</strong> Google (Google Ireland Limited / Google LLC): Google Analytics for Firebase ve Firebase Crashlytics'te geliştirici adına veri işleyen olarak istatistik ve çökme raporları için; AdMob'da reklamların sunulması, ölçülmesi ve sahtekârlığın önlenmesi için; Google Play Faturalandırma'da satın almanın yürütülmesi için. Unity (Unity Ads) ve Liftoff (Liftoff Monetize): AdMob aracılığıyla reklam sunduklarında reklamların sunulması, ölçülmesi ve sahtekârlığın önlenmesi için. AdMob, Unity ve Liftoff reklam
+  verilerini kendi politikalarına göre kendi adlarına da işler. Geliştirici kişisel verileri bunlar
+  dışında kimseye aktarmaz ve para karşılığı satmaz.</li>
+  <li><strong>Yurt dışına aktarım:</strong> Bu sağlayıcılar verileri Türkiye dışında, özellikle Amerika
+  Birleşik Devletleri'nde işler; ayrıntılar ve sağlayıcıların belirttiği güvenceler
+  <a href="#transfers">Türkiye ve AEA dışına aktarım</a> bölümündedir.</li>
+  <li><strong>Saklama süreleri:</strong> "Verilerin saklanması" bölümünde anlatıldığı gibidir.</li>
+</ul>
+<p><strong>KVKK md. 11 kapsamındaki haklarınız.</strong> Veri sorumlusuna başvurarak:</p>
+<ul>
+  <li>kişisel verilerinizin işlenip işlenmediğini öğrenme,</li>
+  <li>işlenmişse buna ilişkin bilgi talep etme,</li>
+  <li>işlenme amacını ve bunların amacına uygun kullanılıp kullanılmadığını öğrenme,</li>
+  <li>yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme,</li>
+  <li>eksik veya yanlış işlenmişse düzeltilmesini isteme,</li>
+  <li>KVKK md. 7'de öngörülen şartlar çerçevesinde silinmesini veya yok edilmesini isteme,</li>
+  <li>düzeltme, silme veya yok etme işlemlerinin, verilerin aktarıldığı üçüncü kişilere bildirilmesini
+  isteme,</li>
+  <li>işlenen verilerin münhasıran otomatik sistemler vasıtasıyla analiz edilmesi suretiyle aleyhinize
+  bir sonucun ortaya çıkmasına itiraz etme,</li>
+  <li>kişisel verilerinizin kanuna aykırı olarak işlenmesi sebebiyle zarara uğramanız hâlinde zararın
+  giderilmesini talep etme</li>
+</ul>
+<p>haklarına sahipsiniz. Açık rızanızı dilediğiniz zaman geri çekebilirsiniz.</p>
+<p><strong>Başvuru yolu.</strong> Haklarınızı kullanmak için önce veri sorumlusuna, <a href="mailto:bumustudios@gmail.com">bumustudios@gmail.com</a> adresine
+e-postayla başvurun. Başvurunuz en geç 30 gün içinde ve kural olarak ücretsiz sonuçlandırılır (KVKK
+md. 13). Kullanım istatistikleri ve çökme raporları adınızla değil rastgele tanımlayıcılarla tutulur;
+bu yüzden geliştirici bu kayıtlardan hangilerinin size ait olduğunu kendiliğinden bilemez. Başvurunuz
+reddedilirse, verilen yanıtı yetersiz bulursanız ya da süresinde yanıt verilmezse, yanıtı öğrendiğiniz
+tarihten itibaren 30 gün içinde ve her hâlde başvuru tarihinden itibaren 60 gün içinde Kişisel Verileri
+Koruma Kurulu'na şikâyette bulunabilirsiniz (KVKK md. 14).</p>
+
+<h2 id="us">ABD eyaletlerindeki gizlilik hakları</h2>
+<p>Bu bölüm, Kaliforniya'da ve tüketici gizliliği yasası bulunan diğer ABD eyaletlerinde yaşayanlar
+içindir ve bu yasaların geliştiriciye uygulandığı ölçüde geçerlidir.</p>
+<ul>
+  <li><strong>Toplananlar ve kaynağı:</strong> tanımlayıcılar (reklam kimliği; Firebase, Analytics ve Crashlytics kurulum tanımlayıcıları; IP adresiniz); internet veya diğer elektronik ağ etkinliği (kullanım olayları ve reklam etkileşimleri); yaklaşık konum (IP adresinden türetilen ülke ya da bölge); ticari bilgi ("reklamları kaldır" satın almasının ürünü, adı ve fiyatı); cihaz bilgileri ve çökme raporları. Hepsi cihazınızdan, oyun ve
+  içindeki yazılım bileşenleri aracılığıyla gelir. Hassas kişisel bilgi toplanmaz.</li>
+  <li><strong>Neden:</strong> yukarıda anlatılan amaçlar: reklamları sunmak, ölçmek ve sahtekârlığı
+  önlemek; oyunu çalışır tutmak ve çökmeleri bulmak; nasıl kullanıldığını toplu olarak
+  anlamak; satın almanızı yürütmek.</li>
+  <li><strong>Satış ve paylaşım:</strong> Geliştirici kişisel bilgileri para karşılığı satmaz. Oyundaki
+  reklam bileşenleri (Google AdMob, Unity Ads ve Liftoff Monetize) reklam sunmak ve ölçmek için
+  tanımlayıcıları, ağ etkinliğini ve yaklaşık konumu alır; bu, bağlamlar arası davranışsal (hedefli)
+  reklamcılığı içerebilir. Kaliforniya yasasına göre bu "paylaşım" sayılır; diğer eyalet yasaları bunu
+  "satış" ya da hedefli reklamcılık olarak görebilir. Geliştirici 16 yaşından küçük tüketicilerin kişisel
+  bilgilerini bilerek satmaz veya paylaşmaz.</li>
+  <li><strong>Seçimleriniz:</strong> Kişisel bilgilerinizin satışını veya paylaşılmasını ve hedefli
+  reklamcılığı reddedebilirsiniz: Google'ın gizlilik mesajının geçerli olduğu yerlerde oyundaki
+  <strong>Ayarlar → Reklam gizlilik tercihleri</strong> girişinden; her telefonda Android'in
+  <strong>Ayarlar → Gizlilik → Reklamlar</strong> yolundan reklam kimliğinizi silerek; ya da bize
+  yazarak.</li>
+  <li><strong>Haklarınız:</strong> Hangi kişisel bilgilerin toplandığını, nasıl kullanıldığını ve kime
+  açıklandığını öğrenme, bunlara erişme, silinmesini veya düzeltilmesini isteme. Taleplerinizi <a href="mailto:bumustudios@gmail.com">bumustudios@gmail.com</a>
+  adresine gönderin. Kayıtlar yalnızca rastgele tanımlayıcılar taşıdığından ilgili kayıtları bulmamızı
+  sağlayacak bilgiyi isteyebiliriz. Yetkili bir temsilci kullanabilirsiniz. Bir talebi reddedersek
+  yanıtımıza cevap vererek itiraz edebilirsiniz.</li>
+  <li><strong>Ayrımcılık yok:</strong> Bu hakları kullanmanız oyunun sizin için nasıl çalıştığını ya
+  da fiyatını değiştirmez.</li>
+  <li><strong>Saklama:</strong> Yukarıdaki "Verilerin saklanması" bölümünde anlatıldığı gibidir.</li>
+</ul>
+
+<h2>Güvenlik</h2>
+<p>Oyunun sakladıkları, Android'in diğer uygulamalardan yalıttığı, cihazınızdaki özel depolama
+alanında tutulur. Oyunun hesabı ve sunucusu yoktur; bu yüzden geliştiricide fotoğraflarınızın ya da albümünüzün açığa
+çıkabilecek bir kopyası yoktur; kullanıyorsanız Android yedeğinizi Google Hesabınız korur. Google'a ve reklam ortaklarına gönderilen veriler şifreli olarak (TLS)
+aktarılır. Hiçbir saklama veya aktarım yöntemi kusursuz derecede güvenli değildir; cihazınızı kilitli ve
+güncel tutun.</p>
+
+<h2>Bu politikadaki değişiklikler</h2>
+<p>Oyunun veri uygulamaları değişirse — örneğin yeni bir üçüncü taraf hizmeti eklenirse — bu sayfa güncellenir ve
+üstteki "son güncelleme" tarihi değişir. Önemli değişiklikler oyunun Google Play sayfasına da yansıtılır.</p>
+<p>Bu, politikanın ilk sürümüdür. Oyunun ilk deneme sürümünden önce, 25 Aralık 2026 tarihinde yayımlandı.</p>
+
+<h2 id="contact">İletişim</h2>
+<p>Bu politikayla veya oyundaki gizlilikle ilgili her soru için:</p>
+<div class="card">
+  <p><a href="mailto:bumustudios@gmail.com">bumustudios@gmail.com</a></p>
+  <p>Bu adres, oyunun Google Play sayfasında da yazan adrestir. Hata bildirimleri, gizlilik
+  soruları ve veri talepleri buraya ulaşır.</p>
+</div>
+
+<footer>
+  Pistograf — hesap yok, abonelik yok, fotoğraflarınız telefonunuzda kalır.
+</footer>
+
+</main>
+</body>
+</html>

@@ -301,6 +301,8 @@ https://bumustudios.github.io/pdfshrink/zh-CN/
 https://bumustudios.github.io/pdfshrink/zh-TW/
 https://bumustudios.github.io/pennyleaf/privacy/
 https://bumustudios.github.io/pennyleaf/privacy/tr/
+https://bumustudios.github.io/pistograf/privacy/
+https://bumustudios.github.io/pistograf/privacy/tr/
 https://bumustudios.github.io/pulserunner/
 https://bumustudios.github.io/pulserunner/ar/
 https://bumustudios.github.io/pulserunner/de/
@@ -363,6 +365,8 @@ https://bumustudios.github.io/textleaf/guides/type-on-pdf-form/pt/
 https://bumustudios.github.io/textleaf/guides/type-on-pdf-form/tr/
 https://bumustudios.github.io/textleaf/privacy/
 https://bumustudios.github.io/textleaf/privacy/tr/
+https://bumustudios.github.io/teyel/privacy/
+https://bumustudios.github.io/teyel/privacy/tr/
 https://bumustudios.github.io/tomatofocus/privacy/
 https://bumustudios.github.io/tomatofocus/privacy/tr/
 https://bumustudios.github.io/lanternlit/privacy/

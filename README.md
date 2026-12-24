@@ -79,6 +79,10 @@ dependencies: every page carries its own `<style>` block. Edit the HTML, push to
 | Tabula Domino gizlilik politikası (TR) | <https://bumustudios.github.io/tabula-domino/privacy/tr/> |
 | Tabula Domino politique de confidentialité (FR) | <https://bumustudios.github.io/tabula-domino/privacy/fr/> |
 | Tabula Domino سياسة الخصوصية (AR) | <https://bumustudios.github.io/tabula-domino/privacy/ar/> |
+| Pistograf privacy policy (EN) | <https://bumustudios.github.io/pistograf/privacy/> |
+| Pistograf gizlilik politikası (TR) | <https://bumustudios.github.io/pistograf/privacy/tr/> |
+| Teyel privacy policy (EN) | <https://bumustudios.github.io/teyel/privacy/> |
+| Teyel gizlilik politikası (TR) | <https://bumustudios.github.io/teyel/privacy/tr/> |
 | Tabula Domino account deletion (EN; tr/, ar/, fr/) | <https://bumustudios.github.io/tabula-domino/delete-account/> |
 | Tabula Domino table invitation (tr/en/es/pt) | <https://bumustudios.github.io/tabula-domino/join/?c=CODE> |
 

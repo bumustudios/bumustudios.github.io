@@ -2857,6 +2857,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/pennyleaf/privacy/"/>
   </url>
   <url>
+    <loc>https://bumustudios.github.io/pistograf/privacy/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/pistograf/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/pistograf/privacy/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/pistograf/privacy/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/pistograf/privacy/tr/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/pistograf/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/pistograf/privacy/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/pistograf/privacy/"/>
+  </url>
+  <url>
     <loc>https://bumustudios.github.io/pulserunner/</loc>
     <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/pulserunner/"/>
@@ -3491,6 +3505,20 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/oakleaf/privacy/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/oakleaf/privacy/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/oakleaf/privacy/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/teyel/privacy/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/teyel/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/teyel/privacy/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/teyel/privacy/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/teyel/privacy/tr/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/teyel/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/teyel/privacy/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/teyel/privacy/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/tiyo/privacy/</loc>

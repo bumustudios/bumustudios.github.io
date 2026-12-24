@@ -106,7 +106,7 @@
 <header>
   <h1>Gizlilik Politikası — PaperLite</h1>
   <p class="lede">Android uygulaması, paket adı <code>com.bumustudios.paperlite</code></p>
-  <p class="dates"><span>Yürürlük tarihi: 9 Ekim 2026.</span> <span>Son güncelleme: 4 Aralık 2026.</span></p>
+  <p class="dates"><span>Yürürlük tarihi: 9 Ekim 2026.</span> <span>Son güncelleme: 24 Aralık 2026.</span></p>
 <p class="dates">Veri sorumlusu: Burak Gökgöz (BumuStudios), Türkiye — <a href="mailto:bumustudios@gmail.com">bumustudios@gmail.com</a></p>
 </header>
 
@@ -471,14 +471,16 @@ log kaydı yoktur; yani yalnızca hizmetlerin kendiliğinden yaptığı toplama 
 yaptığınızı değil; bir çökme raporu da çökmenin kodun neresinde olduğunu gösterir, taramalarınızı
 veya onların metnini değil. İki hizmet de adınızı, e-posta adresinizi veya herhangi bir hesap
 bilginizi almaz.</p>
-<p><strong>Ne zaman çalışırlar?</strong> İki hizmet de uygulamanın ilk açılışından itibaren, her
-bölgede ve herhangi bir rıza formu yanıtlanmadan önce çalışmaya başlar: uygulama yanıtınızı beklemeden
-onları başlatır. AEA, Birleşik Krallık ve İsviçre dışında Analytics varsayılan olarak çalışır. AEA'da,
-Birleşik Krallık'ta ve İsviçre'de, aşağıda "Reklam tercihleriniz" bölümünde anlatılan rıza formunu
-yanıtladığınızda Analytics yanıtınıza uyar: tanımlayıcısını cihazınızda saklayıp saklayamayacağı
-("analytics storage") ve verilerin reklam amacıyla ("ad user data") ve reklam kişiselleştirmesi için
-kullanılıp kullanılamayacağı buna göre belirlenir; bu iki reklam amaçlı kullanım, bu bölgelerde siz
-izin verene kadar kapalı kalır. Yanıtınızı dilediğiniz zaman <strong>Ayarlar → Gizlilik
+<p><strong>Ne zaman çalışırlar?</strong> Crashlytics uygulamanın ilk açılışından itibaren her bölgede
+çalışır. Analytics ilk açılışta bekler: önce uygulama, Google'ın rıza aracından sizin için hangi
+kuralların geçerli olduğunu öğrenir. AEA, Birleşik Krallık ve İsviçre dışında Analytics bundan
+sonra varsayılan olarak çalışır. AEA'da, Birleşik Krallık'ta ve İsviçre'de ise aşağıda "Reklam
+tercihleriniz" bölümünde anlatılan rıza formuna verdiğiniz yanıta uyar: tanımlayıcısını
+cihazınızda saklayıp saklayamayacağı ("analytics storage") ve verilerin reklam amacıyla ("ad user
+data") ve reklam kişiselleştirmesi için kullanılıp kullanılamayacağı buna göre belirlenir;
+bunların hepsi bu bölgelerde siz izin verene kadar kapalıdır. Saklamaya izin vermezseniz Analytics
+cihazınızda tanımlayıcı tutmaz, en fazla tanımlayıcı taşımayan temel kullanım sinyalleri
+gönderebilir. Yanıtınızı dilediğiniz zaman <strong>Ayarlar → Gizlilik
 seçenekleri</strong> yolundan değiştirebilirsiniz; bu giriş gerekli olduğu yerlerde görünür. Çökme
 raporları yanıtınızdan bağımsız olarak gönderilir: Crashlytics, geliştiricinin çökmeleri bulup düzeltme
 yönündeki meşru menfaatine dayanır.</p>
@@ -606,7 +608,7 @@ kurulan sözleşmenin ifası için gereklidir. Kullanım istatistikleri ve çök
 geliştiricinin uygulamayı çalışır durumda tutma ve nasıl kullanıldığını toplu olarak anlama
 yönündeki meşru menfaatine dayanır; AEA'da, Birleşik Krallık'ta ve İsviçre'de Analytics'in tanımlayıcısını cihazınızda saklaması ve
 verilerin reklam amacıyla kullanılması, rıza formunu yanıtladığınızda rızanıza (GDPR md. 6/1-a) dayanır;
-siz yanıt verene kadar Analytics ilk açılıştan itibaren zaten çalışır. Tarama ve metin
+siz yanıt verene kadar Analytics, yukarıda anlatıldığı gibi, normalde bekler ve tanımlayıcı saklamaz. Tarama ve metin
 tanıma, sizin isteğiniz üzerine cihazınızda yapılır ve geliştirici bu verilerin hiçbirini almaz.
 Yapay zekâyla düzelt, bir sayfanın metnini yalnızca istediğiniz düzeltmeyi sağlamak için işler (GDPR
 md. 6/1-b).</p>
@@ -779,6 +781,10 @@ geliştiricinin Cloudflare üzerindeki sunucusuna gönderen ve saklamayan isteğ
 <a href="#ai-fix">Yapay zekâyla düzelt</a>; cihazdaki temizleme, otomatik düzeltme ve yazım önerileri;
 Google Play puanlama isteği ve Araçlar sekmesi. Bir saatlik reklamsız teklif kaldırıldı; ödüllü
 reklamlar artık yalnızca bir yapay zekâ düzeltmesinden önce gelir.</p>
+
+<p>24 Aralık 2026 tarihli güncelleme, Google Analytics for Firebase'in ne zaman başladığını düzeltir:
+uygulamanın 1.1.1 sürümünden beri ilk açılıştan itibaren yalnızca Crashlytics çalışır; Analytics,
+yukarıdaki Google Firebase bölümünde anlatıldığı gibi Google'ın rıza aracını bekler.</p>
 
 <h2 id="contact">İletişim</h2>
 <p>Bu politikayla veya uygulamadaki gizlilikle ilgili her türlü soru için:</p>

@@ -106,7 +106,7 @@
 <header>
   <h1>Privacy Policy — Knight Fist</h1>
   <p class="lede">Android game, package <code>com.bumustudios.knightfist</code></p>
-  <p class="dates"><span>Effective date: 31 October 2026.</span> <span>Last updated: 4 December 2026.</span></p>
+  <p class="dates"><span>Effective date: 31 October 2026.</span> <span>Last updated: 24 December 2026.</span></p>
 <p class="dates">Controller: Burak Gökgöz (BumuStudios), Türkiye — <a href="mailto:bumustudios@gmail.com">bumustudios@gmail.com</a></p>
 </header>
 
@@ -239,11 +239,14 @@ version of the game distributed through Google Play. No user ID or user properti
 </table>
 </div>
 
-<p>Neither service receives your name, your email address or any account details. Both services start on the first launch, in every region, before any consent form has
-been answered; outside the EEA, the UK and Switzerland, Analytics runs by default. In the EEA, the UK
-and Switzerland, once you answer the consent form described below under "Your advertising choices",
-Analytics follows your answer, both for storing its identifier on your device and for using the data
-for advertising, which stays off there until you agree. You can change your answer at any time from
+<p>Neither service receives your name, your email address or any account details. Crashlytics runs from the first launch, in every
+region. Analytics waits at the first launch until the game has asked Google's consent tool which
+rules apply to you; outside the EEA, the UK and Switzerland it then runs by default. In the EEA, the
+UK and Switzerland it follows the answer you give in the consent form described below under "Your
+advertising choices", both for storing its identifier on your device and for using the data for
+advertising; both stay off there until you agree. If you do not agree, or if the consent tool cannot
+be reached before your choice is known, Analytics keeps no identifier on your device and sends only
+usage signals that carry no identifier, the game's own events among them. You can change your answer at any time from
 <strong>Settings → Privacy options</strong>; the entry appears where it is required. Crash reports are
 sent whatever you answer, on the developer's legitimate interest in finding and fixing crashes. The
 game has no separate switch for either service: to object, write to the address below; uninstalling
@@ -332,7 +335,7 @@ advertising, fraud prevention and the security of the ad services rely on legiti
 usage statistics and crash reports rely on the developer's legitimate interest in keeping the game
 working and balanced; in the EEA, the UK and Switzerland, Analytics' storage of its identifier on your device and
 any advertising use of the data rely on your consent (GDPR Art. 6(1)(a)) once you answer the consent
-form; until you answer, Analytics already runs from the first launch.</p>
+form; until you answer, Analytics normally waits, and it stores no identifier, as described above.</p>
 <p>Under the GDPR you have the right to ask whether your personal data is processed, to access
 it, to have it corrected or erased, to restrict or object to its processing, to data portability, and
 to withdraw consent at any time, and you may lodge a complaint with the data protection authority of
@@ -435,6 +438,10 @@ will be updated and the "last updated" date at the top will change.</p>
 usage statistics and crash reports run (from the first launch, in every region; in the EEA, the UK and
 Switzerland, Analytics follows your answer in the consent form once you give it); adds the transfers outside Türkiye and the EEA, the rights of users in Türkiye (KVKK) and in US states and a security section;
 and removes the sentence that treated continued use as acceptance of a revised policy. It also describes what happens when the consent service cannot be reached at launch.</p>
+
+<p>The update of 24 December 2026 corrects when Google Analytics for Firebase starts: since version
+1.0.2 of the game, Crashlytics alone runs from the first launch, and Analytics waits for Google's
+consent tool, as described in the Google Firebase section above.</p>
 
 <h2 id="contact">Contact</h2>
 <p>For any question about this policy or about privacy in this game, write to:</p>

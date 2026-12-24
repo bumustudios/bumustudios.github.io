@@ -222,7 +222,8 @@ cihazda sakladığı standart rıza sinyali aracılığıyla bu ortaklara iletil
 <p>Bölümlerin gerçek oyuncular için ne kadar zor olduğunu görmek ve çökmeleri bulup düzeltmek için
 geliştirici oyuna iki Google Firebase hizmeti ekledi: Google Analytics for Firebase ve Firebase
 Crashlytics. Google bunları geliştiricinin veri işleyeni olarak sağlar; yalnızca Google Play'den dağıtılan
-sürümde çalışırlar. Kullanıcı kimliği ya da kullanıcı özelliği atanmaz.</p>
+sürümde çalışırlar. Kullanıcı kimliği atanmaz. 1.1.0 sürümünden beri oyun tek bir
+kullanıcı özelliği atar: bitirdiğiniz en ileri bölüm.</p>
 
 <div class="table-wrap">
 <table>
@@ -234,6 +235,7 @@ sürümde çalışırlar. Kullanıcı kimliği ya da kullanıcı özelliği atan
     <tr><td>Cihaz ve oyun bilgisi — cihaz modeli, işletim sistemi sürümü, dil, oyun sürümü</td><td>Cihaza, Android sürümüne, dile ve oyun sürümüne göre istatistik</td></tr>
     <tr><td>Kendiliğinden toplanan kullanım olayları — ilk açılış, oturumlar, oyunda geçen süre, güncelleme ve kaldırma</td><td>Kaç kişinin, ne sıklıkla ve ne kadar oynadığı</td></tr>
     <tr><td>Oyunun gönderdiği bölüm olayları — bir bölümün başlaması, devam etmesi, bitmesi ya da kaybedilmesi; bölüm numarası, kahraman, zorluk; bitince süre, derece, giden can ve puan; yenilince nereye kadar gelindiği ve boss'un kalan canı; reklamla devam etmenin seçildiği</td><td>Oyuncuların nerede zorlandığını görmek, her bölümün ve boss'un zorluğunu ayarlamak</td></tr>
+    <tr><td>Oyunun gönderdiği diğer olaylar (çoğu 1.1.0 sürümünden beri) — oyunun ne kadar sürede açıldığı; ilk hareketinizin, ilk vuruşunuzun ve ilk yendiğiniz düşmanın kaçıncı saniyede olduğu; bir arenanın temizlenmesi, boss'a ulaşılması ya da bir bölümün yarıda bırakılması, süre ve kalan canla birlikte; bölüme hangi silahla girdiğiniz; yenilince Silahtar zorluğuna geçtiğiniz ya da fazladan bir can aldığınız; savaş borusu teklifini kullandığınız; bir reklam arasının gösterildiği ya da Play puanlamasının istendiği</td><td>Oyuncuların nerede bıraktığını görmek; başlangıcı, zorluğu ve reklam aralarını ayarlamak</td></tr>
     <tr><td>Oyunun nasıl yüklendiği — Google Play yükleme yönlendiricisi</td><td>Kurulumların nereden geldiğini saymak</td></tr>
     <tr><td>Çökme raporları, yalnızca oyun çöktüğünde ya da ölümcül bir hata olduğunda — yığın izi, cihaz bilgisi (model, işletim sistemi sürümü, ekran yönü, boş bellek ve disk alanı) ve rastgele bir Crashlytics kurulum kimliği</td><td>Çökmeleri bulup düzeltmek ve bir çökmenin kaç kurulumu etkilediğini saymak</td></tr>
   </tbody>

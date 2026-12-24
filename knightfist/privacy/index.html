@@ -221,7 +221,8 @@ consent signal that Google's consent tool stores on the device.</p>
 <p>To see how hard the stages are for real players and to find and fix crashes, the developer has
 built two Google Firebase services into the game: Google Analytics for Firebase and Firebase
 Crashlytics. Google provides them as the developer's data processor, and they are active only in the
-version of the game distributed through Google Play. No user ID or user properties are set.</p>
+version of the game distributed through Google Play. No user ID is set. Since version 1.1.0 the game sets one user
+property, the highest stage you have cleared.</p>
 
 <div class="table-wrap">
 <table>
@@ -233,6 +234,7 @@ version of the game distributed through Google Play. No user ID or user properti
     <tr><td>Device and game information — device model, operating system version, language, game version</td><td>Statistics by device, Android version, language and game version</td></tr>
     <tr><td>Usage events collected automatically — first open, sessions, engagement time, updates and removal of the game</td><td>How many people play, how often and for how long</td></tr>
     <tr><td>Stage events sent by the game — a stage started, resumed, cleared or lost, with the stage number, the hero, the difficulty, and on a clear the time, rank, lives lost and score, on a defeat how far you got and the boss's remaining health; and that you chose to fight on after an ad</td><td>Seeing where players struggle, to tune the difficulty of each stage and boss</td></tr>
+    <tr><td>Other events sent by the game (most of them since version 1.1.0) — how long the game took to open; how many seconds your first move, first hit and first win over an enemy took; an arena cleared, the boss reached or a stage left unfinished, with the time and your remaining health; the weapon you carry into a stage; that you switched to the Squire difficulty after a defeat or got an extra life; that you used the war horn offer; that an ad break was shown or a Play rating was asked for</td><td>Seeing where players stop, and tuning the start, the difficulty and the ad breaks</td></tr>
     <tr><td>How the game was installed — the Google Play install referrer</td><td>Counting where installations come from</td></tr>
     <tr><td>Crash reports, sent only when the game crashes or hits a fatal error — the stack trace, device details (model, operating system version, orientation, free memory and disk space) and a random Crashlytics installation ID</td><td>Finding and fixing crashes, and counting how many installations a crash affects</td></tr>
   </tbody>

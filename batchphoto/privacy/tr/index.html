@@ -106,7 +106,7 @@
 <header>
   <h1>Gizlilik Politikası — Batch Photo Resizer &amp; Renamer</h1>
   <p class="lede">Android uygulaması, paket adı <code>com.bumustudios.batchphoto</code></p>
-  <p class="dates"><span>Yürürlük tarihi: 12 Aralık 2026.</span> <span>Son güncelleme: 12 Aralık 2026.</span></p>
+  <p class="dates"><span>Yürürlük tarihi: 12 Aralık 2026.</span> <span>Son güncelleme: 24 Aralık 2026.</span></p>
 <p class="dates">Veri sorumlusu: Burak Gökgöz (BumuStudios), Türkiye — <a href="mailto:bumustudios@gmail.com">bumustudios@gmail.com</a></p>
 </header>
 
@@ -324,14 +324,16 @@ log kaydı yoktur; yani yalnızca hizmetlerin kendiliğinden yaptığı toplama 
 <p>Analytics bir ekranın gösterildiğini ve ne kadar süre açık kaldığını kaydeder, o ekranda ne
 yaptığınızı değil; bir çökme raporu da çökmenin kodun neresinde olduğunu gösterir, içeriğinizi
 değil. İki hizmet de adınızı, e-posta adresinizi veya herhangi bir hesap bilginizi almaz.</p>
-<p><strong>Ne zaman çalışırlar?</strong> İki hizmet de uygulamanın ilk açılışından itibaren çalışır. Size
-bir rıza formunun uygulanıp uygulanmadığı belli olana kadar Analytics tanımlayıcısını cihazınızda saklamaz
-("analytics storage" ve "ad storage" kapalı başlar). AEA, Birleşik Krallık ve İsviçre dışında bunlara
-ardından varsayılan olarak izin verilir; AEA'da, Birleşik Krallık'ta ve İsviçre'de Analytics, aşağıda
+<p><strong>Ne zaman çalışırlar?</strong> Crashlytics uygulamanın ilk açılışından itibaren her bölgede
+çalışır. 1.0.3 sürümünden beri Analytics ilk açılışta bekler: önce uygulama, Google'ın rıza aracından sizin
+için hangi kuralların geçerli olduğunu öğrenir. Daha eski sürümler Analytics'i ilk açılışta başlatır, ama
+bu belli olana kadar tanımlayıcısını cihazınızda saklamaz. AEA, Birleşik Krallık ve İsviçre dışında
+saklamaya ("analytics storage" ve "ad storage") bundan sonra varsayılan olarak izin verilir; AEA'da, Birleşik Krallık'ta ve İsviçre'de Analytics, aşağıda
 "Reklam tercihleriniz" bölümünde anlatılan rıza formuna verdiğiniz yanıta uyar: tanımlayıcısını
 cihazınızda saklayıp saklayamayacağı ve verilerin reklam amacıyla ("ad user data") ve reklam
 kişiselleştirmesi için kullanılıp kullanılamayacağı buna göre belirlenir; bunlar bu bölgelerde siz izin
-verene kadar kapalı kalır. Yanıtınızı dilediğiniz zaman <strong>Ayarlar → Gizlilik seçenekleri</strong>
+verene kadar kapalı kalır. Saklamaya izin vermezseniz Analytics cihazınızda tanımlayıcı tutmaz, en fazla
+tanımlayıcı taşımayan temel kullanım sinyalleri gönderebilir. Yanıtınızı dilediğiniz zaman <strong>Ayarlar → Gizlilik seçenekleri</strong>
 yolundan değiştirebilirsiniz; bu giriş gerekli olduğu yerlerde görünür. Çökme raporları yanıtınızdan
 bağımsız olarak gönderilir: Crashlytics, geliştiricinin çökmeleri bulup düzeltme yönündeki meşru
 menfaatine dayanır.</p>
@@ -451,7 +453,7 @@ ifası için gereklidir. Kullanım istatistikleri ve çökme raporları, gelişt
 çalışır durumda tutma ve nasıl kullanıldığını toplu olarak anlama yönündeki meşru menfaatine
 dayanır; AEA'da, Birleşik Krallık'ta ve İsviçre'de Analytics'in tanımlayıcısını cihazınızda saklaması ve
 verilerin reklam amacıyla kullanılması, rıza formunu yanıtladığınızda rızanıza (GDPR md. 6/1-a) dayanır;
-siz yanıt verene kadar Analytics ilk açılıştan itibaren zaten çalışır.</p>
+siz yanıt verene kadar Analytics, yukarıda anlatıldığı gibi, cihazınızda tanımlayıcı saklamaz.</p>
 <p>GDPR kapsamında kişisel verilerinizin işlenip işlenmediğini öğrenme, bunlara erişme,
 düzeltilmesini veya silinmesini isteme, işlenmesini kısıtlama veya işlenmesine itiraz etme, veri
 taşınabilirliği ve rızanızı dilediğiniz zaman geri çekme haklarına sahipsiniz; ayrıca ülkenizin veri
@@ -579,6 +581,9 @@ kusursuz derecede güvenli değildir; cihazınızı kilitli ve güncel tutun.</p
 sayfa güncellenir ve en üstteki "son güncelleme" tarihi değişir. Esaslı değişiklikler ayrıca
 uygulamanın Google Play sayfasına da yansıtılır.</p>
 <p>Bu politika, Batch Photo Resizer &amp; Renamer'ın ilk sürümüyle birlikte 12 Aralık 2026'da yayımlandı.</p>
+
+<p>24 Aralık 2026 tarihli güncelleme, Google Analytics for Firebase'in 1.0.3 sürümünden beri ne zaman
+başladığını anlatır: yukarıdaki Google Firebase bölümünde yazdığı gibi, Google'ın rıza aracını bekler.</p>
 
 <h2 id="contact">İletişim</h2>
 <p>Bu politikayla veya uygulamadaki gizlilikle ilgili her soru için:</p>

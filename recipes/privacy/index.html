@@ -106,7 +106,7 @@
 <header>
 <h1>Privacy Policy — Recipes by Ingredients Offline</h1>
 <p class="lede">Android app, package <code>com.bumustudios.recipes</code></p>
-<p class="dates"><span>Effective date: 14 December 2026.</span> <span>Last updated: 23 December 2026.</span></p>
+<p class="dates"><span>Effective date: 14 December 2026.</span> <span>Last updated: 24 December 2026.</span></p>
 <p class="dates">Controller: Burak Gökgöz (BumuStudios), Türkiye — <a href="mailto:bumustudios@gmail.com">bumustudios@gmail.com</a></p>
 </header>
 
@@ -276,13 +276,15 @@ settings you use — so only their automatic collection applies:</p>
 <p>Analytics records that a screen was shown and for how long, not what you do on it, and a crash
 report shows where in the code the crash happened, not your ingredients, lists or settings. Neither
 service receives your name, your email address or any account details.</p>
-<p><strong>When they run.</strong> Both services start on the first launch of the app. Until it is
-known whether a consent form applies to you, Analytics does not store its identifier on your device
-("analytics storage" and "ad storage" start denied). Outside the EEA, the UK and Switzerland they are then
-allowed by default; in the EEA, the UK and Switzerland Analytics follows your answer to the consent form
+<p><strong>When they run.</strong> Crashlytics runs from the first launch of the app, in every
+region. Since version 1.1.1, Analytics waits at the first launch until the app has learned from Google's
+consent tool which rules apply to you; earlier versions start Analytics at the first launch, without
+storing its identifier on your device until then. Outside the EEA, the UK and Switzerland, storing it
+("analytics storage" and "ad storage") is then allowed by default; in the EEA, the UK and Switzerland Analytics follows your answer to the consent form
 described below under "Your advertising choices", both for storing its identifier on your device and for
 using the data for advertising ("ad user data") and ad personalisation, which stay off there until you
-agree. You can change your answer at any time from <strong>Settings → Privacy options</strong>; the entry
+agree. Without your agreement to storage, Analytics keeps no identifier on your device and can at most
+send basic usage signals that carry no identifier. You can change your answer at any time from <strong>Settings → Privacy options</strong>; the entry
 appears where it is required. Crash reports are sent whatever you answer: Crashlytics relies on the
 developer's legitimate interest in finding and fixing crashes.</p>
 <p>The app has no separate switch for the usage statistics or the crash reports. To object to them,
@@ -455,6 +457,9 @@ will be updated and the "last updated" date at the top will change. Material cha
 reflected in the app's Google Play listing.</p>
 <p>This policy was first published with the first version of Recipes by Ingredients Offline, on 14
 December 2026.</p>
+
+<p>The update of 24 December 2026 describes when Google Analytics for Firebase starts since version
+1.1.1: it waits for Google's consent tool, as described in the Google Firebase section above.</p>
 
 <h2 id="contact">Contact</h2>
 <p>For any question about this policy or about privacy in this app, write to:</p>

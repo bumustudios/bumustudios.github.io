@@ -3001,20 +3001,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/sealleaf/privacy/"/>
   </url>
   <url>
-    <loc>https://bumustudios.github.io/solitairegrove/privacy/</loc>
-    <lastmod>2026-10-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/solitairegrove/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/solitairegrove/privacy/tr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/solitairegrove/privacy/"/>
-  </url>
-  <url>
-    <loc>https://bumustudios.github.io/solitairegrove/privacy/tr/</loc>
-    <lastmod>2026-10-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/solitairegrove/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/solitairegrove/privacy/tr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/solitairegrove/privacy/"/>
-  </url>
-  <url>
     <loc>https://bumustudios.github.io/speakleaf/</loc>
     <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/speakleaf/"/>
@@ -3459,6 +3445,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/textleaf/privacy/"/>
   </url>
   <url>
+    <loc>https://bumustudios.github.io/lanternlit/privacy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/lanternlit/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/lanternlit/privacy/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/lanternlit/privacy/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/lanternlit/privacy/tr/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/lanternlit/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/lanternlit/privacy/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/lanternlit/privacy/"/>
+  </url>
+  <url>
     <loc>https://bumustudios.github.io/oakleaf/privacy/</loc>
     <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/oakleaf/privacy/"/>
@@ -3499,20 +3499,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tomatofocus/privacy/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tomatofocus/privacy/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tomatofocus/privacy/"/>
-  </url>
-  <url>
-    <loc>https://bumustudios.github.io/wordhunt/privacy/</loc>
-    <lastmod>2026-10-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/wordhunt/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/wordhunt/privacy/tr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/wordhunt/privacy/"/>
-  </url>
-  <url>
-    <loc>https://bumustudios.github.io/wordhunt/privacy/tr/</loc>
-    <lastmod>2026-10-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/wordhunt/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/wordhunt/privacy/tr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/wordhunt/privacy/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/zen2048/privacy/</loc>

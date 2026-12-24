@@ -311,8 +311,8 @@ https://bumustudios.github.io/qrpocket/privacy/tr/
 https://bumustudios.github.io/sealleaf/
 https://bumustudios.github.io/sealleaf/privacy/
 https://bumustudios.github.io/sealleaf/privacy/tr/
-https://bumustudios.github.io/solitairegrove/privacy/
-https://bumustudios.github.io/solitairegrove/privacy/tr/
+https://bumustudios.github.io/oakleaf/privacy/
+https://bumustudios.github.io/oakleaf/privacy/tr/
 https://bumustudios.github.io/speakleaf/
 https://bumustudios.github.io/speakleaf/tr/
 https://bumustudios.github.io/speakleaf/privacy/
@@ -360,8 +360,8 @@ https://bumustudios.github.io/textleaf/privacy/
 https://bumustudios.github.io/textleaf/privacy/tr/
 https://bumustudios.github.io/tomatofocus/privacy/
 https://bumustudios.github.io/tomatofocus/privacy/tr/
-https://bumustudios.github.io/wordhunt/privacy/
-https://bumustudios.github.io/wordhunt/privacy/tr/
+https://bumustudios.github.io/lanternlit/privacy/
+https://bumustudios.github.io/lanternlit/privacy/tr/
 https://bumustudios.github.io/zen2048/privacy/
 https://bumustudios.github.io/zen2048/privacy/tr/
 https://bumustudios.github.io/cdltest/guides/cdl-air-brake-numbers/

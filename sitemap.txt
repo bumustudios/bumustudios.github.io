@@ -154,8 +154,8 @@ https://bumustudios.github.io/knightfist/privacy/
 https://bumustudios.github.io/knightfist/privacy/tr/
 https://bumustudios.github.io/linguasnap/privacy/
 https://bumustudios.github.io/linguasnap/privacy/tr/
-https://bumustudios.github.io/mahjong/privacy/
-https://bumustudios.github.io/mahjong/privacy/tr/
+https://bumustudios.github.io/boxwood/privacy/
+https://bumustudios.github.io/boxwood/privacy/tr/
 https://bumustudios.github.io/ourbaby/privacy/
 https://bumustudios.github.io/ourbaby/privacy/tr/
 https://bumustudios.github.io/ourbaby/terms/

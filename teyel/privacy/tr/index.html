@@ -157,12 +157,13 @@ istatistiklerinin ne içerdiği aşağıda kendi bölümünde yazılıdır):</p>
 <ul>
   <li>birlikte oynadığınız kişiler: yazdıysanız onlara verdiğiniz ad, sözü hanginizin söylediği, telefonda hangi dilde konuştuğunuz,
   bulmacalarınızın ayarı ve hediye sözünün girilip girilmediği;</li>
-  <li>yorganlarınız: her yamanın numarası, tarihi, bulmacanın türü, mührü ve altına yazdığınız satır;</li>
+  <li>yorganlarınız: her yamanın numarası, tarihi, bulmacanın türü, mührü ve altına yazdığınız satır; bir de
+  oyunun sözünüzden çıkarıp ikinizin işareti olarak kullandığı iki resim. Söz bu resimlerden okunamaz;</li>
   <li>ayarlarınız: dil, ses, titreşim, Uzaktan oku, çarşının liste olarak gösterilmesi, yazdıysanız kendi adınız ve girişteki provayı görüp
   görmediğiniz;</li>
   <li>bu kişilerin her biriyle ortak sözünüz;</li>
   <li>başladığınız bulmacalar, işaretleriniz ve kullandığınız ipuçlarıyla birlikte, en çok bir hafta;</li>
-  <li>oyunu kaç kez açtığınız, oyunun sizden en son ne zaman Google Play puanı istediği, kaç tam ekran reklam gösterildiği, hangi güncellemeyi
+  <li>oyunun sizden en son ne zaman Google Play puanı istediği, kaç tam ekran reklam gösterildiği, hangi güncellemeyi
   ne zaman ertelediğiniz ve tek seferlik "reklamları kaldır" satın almasının etkin olup olmadığı.</li>
 </ul>
 <h3>Android yedeğiniz ve yeni telefon</h3>
@@ -181,8 +182,11 @@ Google Hesabınızda kalabilir.</p>
 <h3>Davet</h3>
 <p>Birini davet ettiğinizde Android'in kendi paylaşma penceresi hazır bir mesajla açılır: oyunun ne olduğu, sözünüz ve bir bağlantı. Mesaj
 yalnızca orada seçtiğiniz uygulamaya ya da kişiye gider; oyun hangisini seçtiğinizi öğrenmez. Bundan sonrası için o uygulamanın kendi
-gizlilik politikası geçerlidir. Bağlantıda söz <code>#</code> işaretinden sonra durur. Bir bağlantı açıldığında bu bölüm telefonda ya da
-tarayıcıda kalır, sunucuya gönderilmez: sözünüzü ne sitemiz ne de Google Play alır.</p>
+gizlilik politikası geçerlidir. Sözü söyleyen sizseniz bağlantıda, öteki telefonun aynı bulmacayı kurması için
+gerekenler de bulunur: söz, bulmacalarınızın ayarı, telefonda konuştuğunuz dil, bugünün tarihi ve yamanın numarası. Bunların hepsi
+<code>#</code> işaretinden sonra durur. Bir bağlantı açıldığında bu bölüm telefonda ya da
+tarayıcıda kalır, sunucuya gönderilmez: sözünüzü ne sitemiz ne de Google Play alır. Sözü duyan sizseniz bağlantı
+yalnızca oyunun mağaza sayfasına gider. Mesajınızı taşıyan uygulama ve mesajı alan herkes içindeki sözü okuyabilir.</p>
 
 <h3>Oyunu olmayan misafir</h3>
 <p>Bağlantı, misafirinizin kendi yarısını tarayıcıda oynayabildiği bir sayfamıza gider. <strong>Bu sayfa hiçbir şey toplamaz.</strong> Reklam,
@@ -193,9 +197,11 @@ adresi barındırana ulaşır; GitHub bunu güvenlik amacıyla saklar
 Geliştirici bu kayıtları görmez.</p>
 
 <h3>Yorganın resmi ve kitapçığı</h3>
-<p>Biten bir yorganı resim ya da küçük bir kitapçık olarak kaydedebilir veya paylaşabilirsiniz. İçlerinde tarihleriyle yamalar, kitapçıkta bir
-de altlarına yazılan satırlar vardır; ad yazdıysanız adlar da görünür. İkisi de telefonunuzda hazırlanır ve yalnızca sizin kaydettiğiniz ya
-da gönderdiğiniz yere gider.</p>
+<p>Biten bir yorganı resim ya da küçük bir kitapçık (PDF) olarak gönderebilirsiniz. İçlerinde mühürleri ve tarihleriyle yamalar, kitapçıkta
+bir de sorular ve altlarına yazılan satırlar vardır; ad yazdıysanız adlar da görünür. Oyun bunlara sözünüzü koymaz, ama sözden çıkardığı iki
+resim görünebilir. İkisi de telefonunuzda hazırlanır ve Android'in kendi paylaşma penceresi açılır: yalnızca orada seçtiğiniz uygulamaya ya da
+kişiye gider. Oyunun geçici alanında kalan kopya hiçbir yedeğe girmez. Bir saatten eski kopya, bir sonraki yorganı gönderdiğinizde silinir; o
+kişiyi oyundan sildiğinizde yorganlarının bütün kopyaları da silinir.</p>
 
 <h3>Oyunu başkalarına anlatmak</h3>
 <p>Ayarlarda "Oyunu paylaş" düğmesine dokunursanız Android'in kendi paylaşma penceresi, kısa bir metin ve oyunun mağaza bağlantısıyla
@@ -241,8 +247,8 @@ toplamları gibi toplulaştırılmış, anonim raporlar.</p>
 <p>Reklamlar bir reklam tanımlayıcısı gerektirdiğinden oyun
 <code>com.google.android.gms.permission.AD_ID</code> iznini tanımlar. Kullanılan reklam biçimleri:
 bir banner ve ara sıra tam ekran bir reklam. İlk bulmacanızı bitirene kadar hiç reklam yoktur. Banner, bir kişinin sayfasının ve bir yamanın
-sayfasının kenarında durur; bulmacada ve mühürde hiç yoktur. Tam ekran reklam yalnızca biten bir bulmacadan sonra çıkabilir, oyuna her
-girişinizde en çok bir kez, ve <strong>görüşme sürerken hiç çıkmaz</strong>. İpuçları ücretsizdir; onlar için izlenecek bir video yoktur.</p>
+sayfasının kenarında durur; bulmacada ve mühürde hiç yoktur. Tam ekran reklam yalnızca yeni diktiğiniz bir yamayı kapatırken ya da biten
+yorganlarınızın durduğu sandıktan çıkarken görünebilir, oyuna her girişinizde en çok bir kez, ve <strong>görüşme sürerken hiç çıkmaz</strong>. İpuçları ücretsizdir; onlar için izlenecek bir video yoktur.</p>
 <p>Google'ın bu verileri nasıl işlediği bu politikaya değil, Google'ın kendi politikalarına tabidir:</p>
 <ul>
   <li><a href="https://policies.google.com/privacy?hl=tr">Google Gizlilik Politikası</a></li>

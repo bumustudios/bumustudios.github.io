@@ -9,5 +9,17 @@
         "14:6A:3E:23:E3:87:BE:B2:35:FC:D4:9A:79:37:C0:D3:78:13:22:98:F4:08:FC:DE:EE:7A:0D:B1:96:19:48:DB"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.bumustudios.teyel",
+      "sha256_cert_fingerprints": [
+        "8F:91:57:A0:A5:19:5A:09:FB:42:E1:0A:69:64:A8:D0:C0:F7:46:11:92:0B:00:00:98:FB:69:25:1F:4E:93:77",
+        "B4:4D:91:62:84:34:BE:78:17:DF:34:DF:13:0D:8A:3C:9A:0F:D5:B6:BB:C4:53:E2:EF:35:95:48:FF:B5:03:F6",
+        "4A:E6:9D:D1:BB:7D:B1:51:3C:28:7B:D2:E5:7C:91:56:F0:48:5E:A5:EA:21:D8:CC:85:42:36:95:69:4C:68:80"
+      ]
+    }
   }
 ]

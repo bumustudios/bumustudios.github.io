@@ -292,6 +292,27 @@ Pages:
 - Same page in [Español](https://bumustudios.github.io/citizenship/es/)
 - [Citizenship Test privacy policy](https://bumustudios.github.io/citizenship/privacy/)
 
+## Our Baby (Android)
+
+Our Baby (Our Baby: Pregnancy Tracker) is a pregnancy tracker and baby tracker in one Android app, without ads and without an account.
+
+- Pregnancy: due date, week by week size and weight, kick counter, contraction timer, weight, notes, birth bag list.
+- Baby: feeding (breast with sides, bottle), sleep, diapers, weight, length and head size with the CDC Growth Charts (United States, 2000), development guide by age from the CDC milestone checklists.
+- A 3D baby on the home screen lives at the same week or age as the family's own; one touch on Feed, Sleep or Nappy writes the entry.
+- Everything is open for 7 days; after that new entries and timers need Pro, a one-time purchase. No subscription. Existing records, articles, the emergency card and deleting data stay open.
+- No ads. Records are encrypted on the phone, never sent to the developer, not part of the Android backup and not moved to a new phone. Optional PIN or fingerprint lock.
+- The diary, timers, articles and stories work without internet; Google Play's own parts (purchase, updates, extra pictures) use it.
+- Two phones cannot be linked in this version; several people can write on the same phone.
+- Not a medical device; general information only.
+- Requires Android 8.0 or newer. English, Turkish, Spanish, Portuguese, German, French, Japanese, Korean, Russian, Hindi.
+- Google Play: in closed testing, not publicly listed yet (package com.bumustudios.ourbaby).
+
+Pages:
+
+- [Our Baby: how it works and FAQ (English)](https://bumustudios.github.io/ourbaby/)
+- Same page in [Türkçe](https://bumustudios.github.io/ourbaby/tr/)
+- [Our Baby privacy policy](https://bumustudios.github.io/ourbaby/privacy/)
+
 ## How-to guides
 
 Step-by-step guides for single tasks, each with the real steps, screenshots, the limits of the app and a short FAQ. English pages; the same guide in other languages is listed after it.

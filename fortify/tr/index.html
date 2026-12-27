@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fortify: Android için kule savunma strateji oyunu</title>
-<meta name="description" content="Fortify bir kule savunma strateji oyunu: dört kule kur ve yükselt, kahramanını yönet, 30 haritada on dalgaya dayan. Şans, enerji ve hesap yok; internetsiz oynanır.">
+<meta name="description" content="Fortify bir kule savunma strateji oyunu: dört kule kur ve yükselt, kahramanını yönet, 90 haritada yolu tut. Şans, enerji ve hesap yok; internetsiz oynanır.">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://bumustudios.github.io/fortify/tr/">
 <link rel="alternate" hreflang="en" href="https://bumustudios.github.io/fortify/">
@@ -21,9 +21,9 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BumuStudios">
 <meta property="og:title" content="Fortify: Android için kule savunma strateji oyunu">
-<meta property="og:description" content="Fortify bir kule savunma strateji oyunu: dört kule kur ve yükselt, kahramanını yönet, 30 haritada on dalgaya dayan. Şans, enerji ve hesap yok; internetsiz oynanır.">
+<meta property="og:description" content="Fortify bir kule savunma strateji oyunu: dört kule kur ve yükselt, kahramanını yönet, 90 haritada yolu tut. Şans, enerji ve hesap yok; internetsiz oynanır.">
 <meta property="og:url" content="https://bumustudios.github.io/fortify/tr/">
-<meta property="og:image" content="https://bumustudios.github.io/fortify/assets/feature-graphic-tr.jpg">
+<meta property="og:image" content="https://bumustudios.github.io/fortify/assets/v160-feature.jpg">
 <meta property="og:image:width" content="1024">
 <meta property="og:image:height" content="500">
 <meta property="og:locale" content="tr_TR">
@@ -38,7 +38,7 @@
    "@id": "https://bumustudios.github.io/fortify/#app",
    "name": "Fortify",
    "alternateName": "Fortify: Tower Defense",
-   "description": "Fortify bir kule savunma strateji oyunu: dört kule kur ve yükselt, kahramanını yönet, 30 haritada on dalgaya dayan. Şans, enerji ve hesap yok; internetsiz oynanır.",
+   "description": "Fortify bir kule savunma strateji oyunu: dört kule kur ve yükselt, kahramanını yönet, 90 haritada yolu tut. Şans, enerji ve hesap yok; internetsiz oynanır.",
    "applicationCategory": "GameApplication",
    "genre": "Strategy",
    "operatingSystem": "Android 7.0 or later",
@@ -47,12 +47,14 @@
    "downloadUrl": "https://play.google.com/store/apps/details?id=com.bumustudios.fortify",
    "image": "https://bumustudios.github.io/fortify/assets/icon-512.png",
    "screenshot": [
-    "https://bumustudios.github.io/fortify/assets/tr-01-battle.webp",
-    "https://bumustudios.github.io/fortify/assets/tr-02-hero-skill.webp",
-    "https://bumustudios.github.io/fortify/assets/tr-03-towers.webp",
-    "https://bumustudios.github.io/fortify/assets/tr-04-heroes.webp",
-    "https://bumustudios.github.io/fortify/assets/tr-05-victory.webp",
-    "https://bumustudios.github.io/fortify/assets/tr-06-maps.webp"
+    "https://bumustudios.github.io/fortify/assets/v160-tr-01.webp",
+    "https://bumustudios.github.io/fortify/assets/v160-tr-02.webp",
+    "https://bumustudios.github.io/fortify/assets/v160-tr-03.webp",
+    "https://bumustudios.github.io/fortify/assets/v160-tr-04.webp",
+    "https://bumustudios.github.io/fortify/assets/v160-tr-05.webp",
+    "https://bumustudios.github.io/fortify/assets/v160-tr-06.webp",
+    "https://bumustudios.github.io/fortify/assets/v160-tr-07.webp",
+    "https://bumustudios.github.io/fortify/assets/v160-tr-08.webp"
    ],
    "inLanguage": "tr",
    "isAccessibleForFree": true,
@@ -62,13 +64,16 @@
     "priceCurrency": "USD"
    },
    "featureList": [
-    "Dört kule, üç seviye: Volt, Pierce, Ravager ve Glacier; her biri iki kez yükseltilir. Her kuleyi harcadığının %70'ine satabilirsin.",
-    "Dört kahraman: Fire, Ice, Nature ve Rock: ücretsizdir, ölmez ve her birinin savaşta iki kez kullanılan büyük bir yeteneği var.",
-    "Beş bölümde 30 harita: Her haritada on dalga, kendi yolu ve doğası, sonunda bir ejderha boss'u ve en fazla üç yıldız.",
+    "Dört kule, sekiz son biçim: Volt, Pierce, Ravager ve Glacier; her biri iki kez yükseltilir, ikinci yükseltmede iki yoldan birini seçersin. Her kuleyi harcadığının %70'ine satabilirsin.",
+    "Dört kahraman: Ateş, Buz, Doğa ve Kaya: ücretsizdir, ölmez ve her birinin savaşta 3 kez kullanılan büyük bir yeteneği var.",
+    "On bir bölümde 90 harita: On beş dünyanın içinden geçen tek bir yol. Her haritanın kendi kıvrımlı yolu, sonunda bir boss'u ve en fazla üç yıldızı var.",
+    "13 düşman türü, dört boss: Balçıklardan ve iskeletlerden yalnız yakından görünen Gölge'ye. En sonda ejderha, Hidra, Dev Heykel ya da Anka gelir.",
+    "Sırada kim var, gör: Sonraki dalga, dalgayı başlatan düğmenin yanında durur; en büyük tehdide iyi gelen kule kartının köşesi altın olur.",
     "Cephanelik: Kazandığın yıldızları kalıcı güçlendirmelere harca: daha güçlü kuleler, daha çok başlangıç altını, daha çok kazandıran öldürmeler, daha sert kale mancınığı ve daha güçlü kahraman yeteneği.",
-    "Başarımlar ve liderlik tabloları: İsteğe bağlı Google Play Games: 17 başarım ve iki liderlik tablosu, Sefer Yıldızları ile Yenilen Düşmanlar.",
+    "Destansı: Kazandığın her haritada çok daha dayanıklı düşmanlara karşı bir taç için yeniden savaş.",
+    "Başarımlar ve liderlik tabloları: İsteğe bağlı Google Play Games: 28 başarım ve iki liderlik tablosu, Sefer Yıldızları ile Yenilen Düşmanlar.",
     "Şans değil strateji: Rastgele kritik vuruş yok, gizli zar yok: her savaş tamamen belirlenimci.",
-    "İnternetsiz oynanır: 30 haritanın hepsi internet bağlantısı olmadan oynanır.",
+    "İnternetsiz oynanır: 90 haritanın hepsi internet bağlantısı olmadan oynanır.",
     "Enerji yok, ganimet kutusu yok: İstediğin kadar savaş oyna; hesap da gerekmez.",
     "Abonelik yok: Reklamlarla ücretsiz. İsteğe bağlı tek seferlik bir satın alma bütün reklamları kalıcı olarak kaldırır."
    ],
@@ -89,7 +94,7 @@
      "name": "Fortify nasıl oynanır?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Düşmanların kalene yürüdüğü yolun kenarına kuleler kur, kazandığın altınla onları yükselt ve yanlarında savaşması için bir kahraman yerleştir. Bir haritayı kazanmak için on dalganın hepsini atlat. Kuralların tamamı ana ekrandaki Nasıl oynanır bölümünde."
+      "text": "Düşmanların kalene yürüdüğü yolun kenarına kuleler kur, kazandığın altınla onları yükselt ve yanlarında savaşması için bir kahraman yerleştir. Bir haritayı kazanmak için bütün dalgalarını atlat: ilk haritada altı, diğerlerinde on. Kuralların tamamı ana ekrandaki Nasıl oynanır bölümünde."
      }
     },
     {
@@ -97,7 +102,7 @@
      "name": "Fortify ücretsiz mi?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Evet. Oyun ücretsizdir ve reklamlarla finanse edilir: ana ekranda ve zafer ile yenilgi kartlarında bir banner, biten bir savaştan kartın düğmelerinden biriyle çıkarken de bir tam ekran reklam (45 saniye içinde asla iki tane değil). Bu düğmeler kart açıldıktan sonraki ilk anda dokunuşa tepki vermez; savaşa yönelik bir dokunuş reklam başlatmaz. Oynarken savaş alanında hiçbir zaman reklam gösterilmez, oyuna geri döndüğünde de reklam çıkmaz."
+      "text": "Evet. Oyun ücretsizdir ve reklamlarla finanse edilir: ana ekranda ve zafer ile yenilgi kartlarının altında bir banner, kazandığın bir savaştan çıkarken de bir tam ekran reklam (45 saniye içinde asla iki tane değil). Kaybedilen savaştan sonra tam ekran reklam çıkmaz. Kartın düğmeleri, kart açıldıktan sonraki ilk anda dokunuşa tepki vermez; savaşa yönelik bir dokunuş reklam başlatmaz. Oynarken savaş alanında hiçbir zaman reklam gösterilmez, oyuna geri döndüğünde de reklam çıkmaz."
      }
     },
     {
@@ -113,7 +118,15 @@
      "name": "Fortify internetsiz oynanır mı?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Evet. 30 haritanın hepsi internet bağlantısı olmadan oynanabilir. İnternet yalnızca reklamlar, Google Play (satın almalar, güncellemeler ve isteğe bağlı Play Games), bir de Google Firebase'e giden kullanım istatistikleri ve çökme raporları için kullanılır."
+      "text": "Evet. 90 haritanın hepsi internet bağlantısı olmadan oynanabilir. İnternet yalnızca reklamlar, Google Play (satın almalar, güncellemeler ve isteğe bağlı Play Games), bir de Google Firebase'e giden kullanım istatistikleri ve çökme raporları için kullanılır."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "1.6.0 sürümünde neler yeni?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Kahramanlar, bütün düşmanlar ve kuleler baştan çizildi; kahraman yetenekleri, kule atışları ve her düşmanın düşüşü için yeni efektler ve sesler geldi. Yeni seçme ekranı, seçtiğin kahramanı yeteneği ve değerleriyle yakından gösteriyor. Sefer haritaları artık dünyaların içinden geçen tek bir yolda diziliyor, yetenek düğmesi de basılı tutulurken menzilini gösteriyor. Önceki sürümlerden haritaların, yıldızların, taçların ve Cephanelik seviyelerin olduğu gibi kalır."
      }
     },
     {
@@ -121,7 +134,7 @@
      "name": "İlerlemem kaydediliyor mu?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Evet, kendiliğinden ve telefonunda: açılan haritalar, yıldızlar ve en iyi skorlar. Bulut kaydı yoktur: ilerleme Android yedeklerine dahil edilmez, bu yüzden yeni telefona taşınmaz ve oyunu kaldırırsan silinir."
+      "text": "Evet, kendiliğinden ve telefonunda: açılan haritalar, yıldızlar, taçlar ve Cephanelik seviyeleri. Bulut kaydı yoktur: ilerleme Android yedeklerine dahil edilmez, bu yüzden yeni telefona taşınmaz ve oyunu kaldırırsan silinir."
      }
     },
     {
@@ -142,10 +155,10 @@
     },
     {
      "@type": "Question",
-     "name": "Bir haritada 3 yıldızı nasıl alırım?",
+     "name": "Bir haritada üç yıldızı nasıl alırım?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Kalenin 6 canından en az 4'ü kalmışken kazan. 3 canla kazanmak 2 yıldız, diğer her galibiyet 1 yıldız verir. Her galibiyet sonraki haritayı açar; yıldızlar için sonra geri dönebilirsin."
+      "text": "Kalenin 10 canından en az 8'i kalmışken kazan. 5 ila 7 canla kazanmak iki yıldız, diğer her galibiyet bir yıldız verir. Sonraki bazı haritalar daha katıdır: 51 ile 60 arasındaki haritalarda en fazla bir can kaybedebilirsin, 61. haritadan itibaren hiç kaybetmemen gerekir. Bunu haritanın kartı söyler. Her galibiyet sonraki haritayı açar; yıldızlar için sonra geri dönebilirsin."
      }
     },
     {
@@ -153,7 +166,7 @@
      "name": "Fortify'da kaç harita var?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Beş bölümde 30 sefer haritası: Eski Krallık, Vahşi Sınır, Derin Diyarlar, Ejderhanın Toprakları (1.1.4) ve 1.2.0 sürümüyle gelen, en zorlu bölüm olan Son Direniş. Her haritada on dalga, kendi yolu ve doğası, sonunda bir ejderha boss'u ve en fazla üç yıldız var: toplam 90 yıldız. 7. haritadan itibaren düşman ordularını getirir: Sürü, Zırhlı Kol, Gökten Gelenler ve Lejyon. Her galibiyet sonraki haritayı açar."
+      "text": "On bir bölümde 90 sefer haritası: Eski Krallık, Vahşi Sınır, Derin Diyarlar, Ejderhanın Toprakları, Son Direniş, İkiz Kapılar, Dar Toprak, Kestirme, Sis, Kavşaklar ve Kuşatma Beyleri. İlk haritada altı, diğerlerinde on dalga var. Her birinin kendi yolu, sonunda bir boss'u ve en fazla üç yıldızı var, toplam 270 yıldız; kazandığın her haritada Destansı modda bir taç için yeniden savaşabilirsin."
      }
     },
     {
@@ -161,7 +174,7 @@
      "name": "Zor bir dalga için ipucu var mı?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Pierce zırhı deler; orklar, golemler ve ejderha için o var. Glacier kalabalığı yavaşlatır, diğer kuleler de vurur; Ravager yolun bir bölümünü birden vurur. Çevresindeki düşmanları iyileştirdiği için önce Ruh'u öldür. Kahramanını yolun sıkıştığı yere taşı, yeteneğini büyük bir dalgaya sakla, sonraki dalgayı ise yalnızca savunman öndeyken erken çağır."
+      "text": "Önce sonraki dalganın resimlerine bak. Pierce zırhı deler; orklar, golemler ve ejderha için o var. Volt ve Glacier hızlı düşmanları yakalar, Ravager kalabalığı birden vurur. Çevresindeki düşmanları iyileştirdiği için önce Ruh'u düşür. Kahramanını yolun sıkıştığı yere taşı, yeteneğini büyük bir dalgaya sakla, sonraki dalgayı ise yalnızca savunman öndeyken erken çağır. Kalen düşerse oyun sana neyin geçtiğini ve onu hangi kulenin durdurduğunu söyler."
      }
     },
     {
@@ -228,6 +241,7 @@ footer p{margin:0 0 8px}
 footer .links{display:flex;flex-wrap:wrap;gap:4px 18px}
 @media (min-width:760px){.hero{grid-template-columns:1.25fr 1fr}.facts{grid-template-columns:1fr 1fr}.shots{max-width:560px}}
 ul.plain{margin:0 0 20px;padding-inline-start:22px}ul.plain li{margin-bottom:8px}
+.shots img:only-child{grid-column:1/-1;justify-self:center;max-width:280px}
 </style>
 </head>
 <body>
@@ -248,23 +262,26 @@ ul.plain{margin:0 0 20px;padding-inline-start:22px}ul.plain li{margin-bottom:8px
 <section class="hero">
 <div>
 <h1>Şansın değil stratejinin kazandığı Android kule savunma oyunu</h1>
-<p class="lede">Düşmanlar kıvrımlı bir yoldan kalene yürür. Yolun kenarına kuleler kur, onları yükselt, kahramanını sahaya sür ve on dalga boyunca hattı tut; her haritanın sonunda bir ejderha boss&#x27;u bekler. Gizli zar yok: aynı savunma her seferinde aynı sonucu verir.</p>
+<p class="lede">Düşmanlar kıvrımlı bir yoldan kalene yürür. Yolun kenarına kuleler kur, onları yükselt, kahramanını sahaya sür ve haritanın sonundaki boss&#x27;a kadar dalga dalga hattı tut. Gizli zar yok: aynı savunma her seferinde aynı sonucu verir.</p>
 <a class="badge" href="https://play.google.com/store/apps/details?id=com.bumustudios.fortify&amp;hl=tr&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=landing&amp;utm_content=tr"><img src="/assets/play-badge/badge-tr.png" width="646" height="250" alt="Google Play&#x27;den alın"></a>
 <p class="note">Android 7.0 ve üstü için Google Play&#x27;de ücretsiz. Oyunda reklam var; tek seferlik bir satın alma hepsini kaldırır.</p>
 </div>
-<img class="phone" src="/fortify/assets/tr-01-battle.webp" width="540" height="960" alt="Kor Çukuru&#x27;nda 8. dalga: kuleler kırmızı bir Güçlü ve altın rengi bir Elit düşmana ateş ediyor" fetchpriority="high" decoding="async">
+<img class="phone" src="/fortify/assets/v160-tr-01.webp" width="540" height="960" alt="Kuleler ve Ateş kahramanı çölde yolu tutuyor: bir ateş çemberi, yıldırımlar ve kalabalık bir düşman sürüsü, üstünde Kuleleri kur. Yolu tut. yazısı" fetchpriority="high" decoding="async">
 </section>
 
 <section aria-labelledby="facts">
 <h2 id="facts">Neler var</h2>
 <ul class="facts">
-<li><b>Dört kule, üç seviye</b><span>Volt, Pierce, Ravager ve Glacier; her biri iki kez yükseltilir. Her kuleyi harcadığının %70&#x27;ine satabilirsin.</span></li>
-<li><b>Dört kahraman</b><span>Fire, Ice, Nature ve Rock: ücretsizdir, ölmez ve her birinin savaşta iki kez kullanılan büyük bir yeteneği var.</span></li>
-<li><b>Beş bölümde 30 harita</b><span>Her haritada on dalga, kendi yolu ve doğası, sonunda bir ejderha boss&#x27;u ve en fazla üç yıldız.</span></li>
+<li><b>Dört kule, sekiz son biçim</b><span>Volt, Pierce, Ravager ve Glacier; her biri iki kez yükseltilir, ikinci yükseltmede iki yoldan birini seçersin. Her kuleyi harcadığının %70&#x27;ine satabilirsin.</span></li>
+<li><b>Dört kahraman</b><span>Ateş, Buz, Doğa ve Kaya: ücretsizdir, ölmez ve her birinin savaşta 3 kez kullanılan büyük bir yeteneği var.</span></li>
+<li><b>On bir bölümde 90 harita</b><span>On beş dünyanın içinden geçen tek bir yol. Her haritanın kendi kıvrımlı yolu, sonunda bir boss&#x27;u ve en fazla üç yıldızı var.</span></li>
+<li><b>13 düşman türü, dört boss</b><span>Balçıklardan ve iskeletlerden yalnız yakından görünen Gölge&#x27;ye. En sonda ejderha, Hidra, Dev Heykel ya da Anka gelir.</span></li>
+<li><b>Sırada kim var, gör</b><span>Sonraki dalga, dalgayı başlatan düğmenin yanında durur; en büyük tehdide iyi gelen kule kartının köşesi altın olur.</span></li>
 <li><b>Cephanelik</b><span>Kazandığın yıldızları kalıcı güçlendirmelere harca: daha güçlü kuleler, daha çok başlangıç altını, daha çok kazandıran öldürmeler, daha sert kale mancınığı ve daha güçlü kahraman yeteneği.</span></li>
-<li><b>Başarımlar ve liderlik tabloları</b><span>İsteğe bağlı Google Play Games: 17 başarım ve iki liderlik tablosu, Sefer Yıldızları ile Yenilen Düşmanlar.</span></li>
+<li><b>Destansı</b><span>Kazandığın her haritada çok daha dayanıklı düşmanlara karşı bir taç için yeniden savaş.</span></li>
+<li><b>Başarımlar ve liderlik tabloları</b><span>İsteğe bağlı Google Play Games: 28 başarım ve iki liderlik tablosu, Sefer Yıldızları ile Yenilen Düşmanlar.</span></li>
 <li><b>Şans değil strateji</b><span>Rastgele kritik vuruş yok, gizli zar yok: her savaş tamamen belirlenimci.</span></li>
-<li><b>İnternetsiz oynanır</b><span>30 haritanın hepsi internet bağlantısı olmadan oynanır.</span></li>
+<li><b>İnternetsiz oynanır</b><span>90 haritanın hepsi internet bağlantısı olmadan oynanır.</span></li>
 <li><b>Enerji yok, ganimet kutusu yok</b><span>İstediğin kadar savaş oyna; hesap da gerekmez.</span></li>
 <li><b>Abonelik yok</b><span>Reklamlarla ücretsiz. İsteğe bağlı tek seferlik bir satın alma bütün reklamları kalıcı olarak kaldırır.</span></li>
 </ul>
@@ -274,39 +291,64 @@ ul.plain{margin:0 0 20px;padding-inline-start:22px}ul.plain li{margin-bottom:8px
 <h2 id="how">Fortify nasıl oynanır</h2>
 <ol class="steps">
 <li>Sıradaki haritan için <b>Savaşa</b> düğmesine dokun ya da <b>Haritalar</b> ekranından açtığın bir haritayı seç, sonra kahramanını seç. Düşmanlar yol boyunca kalene yürüyecek.</li>
-<li>Alttaki çubuktan bir kule seç, sonra yolun kenarındaki boş bir kareye dokun ya da sürükle.</li>
-<li>Kahramanını kartıyla yerleştir; sonra taşımak için ona dokun. Hazır olunca <b>Dalgayı başlat</b> düğmesine dokun.</li>
-<li>Her öldürme altın kazandırır. Yükseltmek ya da satmak için kuleye dokun, kahramanın yeteneğini dalga sırasında kullan (savaşta iki kez, 40 saniye arayla), bonus altın için <b>Sonraki dalga</b> ile dalgayı erken çağır.</li>
-<li>Kazanmak için 10 dalganın hepsini atlat. Kalenin 6 canı var: geçen bir düşman 1, golem ya da dev 2, ejderha 4 can götürür. 3 yıldız için en az 4 can koru.</li>
+<li>Alttaki çubuktan bir kule seç, sonra yolun kenarındaki boş bir kareye dokun ya da sürükle. <b>Dalgayı başlat</b> düğmesinin yanındaki küçük resimler sırada kimin olduğunu gösterir: ona göre kur.</li>
+<li>Kahramanını kartıyla yerleştir; sonra taşımak için ona dokun. Hazır olunca dalgayı başlat.</li>
+<li>Her öldürme altın kazandırır. Yükseltmek ya da satmak için kuleye dokun, kahramanın yeteneğini dalga sırasında kullan (savaşta 3 kez, 30 saniye arayla), bonus altın için <b>Sonraki dalga</b> ile dalgayı erken çağır.</li>
+<li>Kazanmak için bütün dalgaları atlat: ilk haritada altı, diğerlerinde on. Kalenin 10 canı var: geçen sıradan bir düşman 1, golem ya da dev 2, ejderha 4 can götürür. Üç yıldız için en az 8 can koru.</li>
 </ol>
-<div class="shots"><img src="/fortify/assets/tr-02-hero-skill.webp" width="540" height="960" alt="Fire kahramanının Ateş Fırtınası yeteneği: savaşta iki kez, 40 saniye arayla" loading="lazy" decoding="async"><img src="/fortify/assets/tr-03-towers.webp" width="540" height="960" alt="Dört kule, Volt&#x27;un üç seviyesi ve bir kulenin Yükselt ve Sat düğmeleri" loading="lazy" decoding="async"></div>
+<div class="shots"><img src="/fortify/assets/v160-tr-07.webp" width="540" height="960" alt="8. dalgayı başlat düğmesinin yanında sonraki dalga: 8 balçık, bir ruh, 3 ork ve 6 iskelet, önce ruhu düşürme ipucuyla" loading="lazy" decoding="async"><img src="/fortify/assets/v160-tr-05.webp" width="540" height="960" alt="Volt&#x27;un ikinci yükseltmesi: 2 düşmana daha sıçrayan Fırtına ile 33 hasarlı, en hızlı atışlı Aşırı Yük arasında seçim" loading="lazy" decoding="async"></div>
 </section>
 
-<section aria-labelledby="game">
-<h2 id="game">Kuleler, kahramanlar ve düşmanlar</h2>
+<section aria-labelledby="towers">
+<h2 id="towers">Kuleler ve kahramanlar</h2>
 <ul class="plain">
-<li><b>Kuleler.</b> Volt kısa menzilde çok hızlı atar ama zırh onu köreltir. Pierce zırhı delen ağır, uzun menzilli oklar fırlatır. Ravager yolun bir bölümünü patlatır. Glacier vurduğu her şeyi yavaşlatır.</li>
-<li><b>Kahramanlar.</b> Fire yakar, Ice yavaşlatır, Nature hızlı vurur, Rock sert vurur. Yetenekleri Ateş Fırtınası, Derin Donma, Diken Dalgası ve Yer Sarsıntısı.</li>
-<li><b>Düşmanlar.</b> Balçıklar, iskeletler, yarasalar, goblinler, kulelerini yavaşlatan örümcekler, zırhlı orklar ve golemler; 7. haritadan itibaren de yaralanınca saldırıya geçen Dev, düşünce iki Kıvılcım'a bölünen Cin ve çevresindeki düşmanları iyileştiren Ruh. 3. dalgadan itibaren bazıları kırmızı ve Güçlü gelir, üçte bir daha dayanıklı; 6. dalgadan itibaren altın rengi Elitler katılır, iki kat dayanıklı. İkisi de daha çok altın verir. Ejderha onuncu dalganın boss'udur ve kendi can çubuğuyla gelir.</li>
-<li><b>Haritalar.</b> Beş bölümde 30 harita: Eski Krallık, Vahşi Sınır, Derin Diyarlar, Ejderhanın Toprakları ve Son Direniş. Doğaları çayırdan, kardan ve çölden sonbahar ormanına, bataklığa, kızıl kanyona, buzula, kristal mağaraya ve yanardağa uzanır. 7. haritadan itibaren düşman ordularını gönderir: Sürü, Zırhlı Kol, Gökten Gelenler ve hepsini birden getiren Lejyon. Her galibiyet sonraki haritayı açar.</li>
-<li><b>Tempo.</b> Üç hız (1x, 1.5x, 2x) ve duraklatma. Savaştan çıkarsan ana ekrandaki <b>Devam et</b> ile kaldığın yerden sürdür.</li>
+<li><b>Kuleler.</b> Volt kısa menzilde çok hızlı atar ve koşanları yakalar ama zırh onu köreltir. Pierce zırhı delen ağır, uzun menzilli oklar fırlatır. Ravager yolun bir bölümünü patlatır. Glacier vurduğunu yavaşlatır ve üşütür; öteki kulelerin ona %15 ila %25 daha sert vurur.</li>
+<li><b>Zirveye iki yol.</b> İkinci yükseltmede seçim senin ve seçim, kuleyi satana kadar kalır. Volt ya atışı başka düşmanlara sıçrayan Fırtına ya da tek hedefe ağır ve hızlı vuran Aşırı Yük olur. Pierce Kuşatma Oku ya da Nişancı, Ravager Havan ya da Yangın, Glacier Buz Çağı ya da Kırılma olur.</li>
+<li><b>Kahramanlar.</b> Her savaş için birini seçersin. Altın harcatmaz, ölmez, nereye gönderirsen oraya gider ve her dalgada bir seviye atlar. Ateş yakar, Buz yavaşlatır, Doğa hızlı vurur, Kaya sert vurur.</li>
+<li><b>Yetenekler.</b> Ateş Fırtınası, Derin Donma, Diken Dalgası ve Yer Sarsıntısı; her kahramanın bir tane. Yetenek düğmesini basılı tut: menzilini ve içinde kaç düşman olduğunu gör.</li>
+<li><b>Kale.</b> Kendi mancınığı var ve içeri girmeye en yakın düşmanı vurur. Kaçakları bitirir ama bir dalgayı tek başına durduramaz.</li>
 </ul>
-<div class="shots"><img src="/fortify/assets/tr-04-heroes.webp" width="540" height="960" alt="Kahraman seçimi: yetenekleriyle Fire, Ice, Nature ve Rock" loading="lazy" decoding="async"><img src="/fortify/assets/tr-06-maps.webp" width="540" height="960" alt="Harita listesinin üstünde Kor Çukuru ve Donmuş Geçit, her haritanın yıldızlarıyla" loading="lazy" decoding="async"></div>
+<div class="shots"><img src="/fortify/assets/v160-tr-04.webp" width="540" height="960" alt="Dört kahraman, Ateş, Buz, Doğa ve Kaya, her biri kendi yeteneğiyle bir savaşta" loading="lazy" decoding="async"><img src="/fortify/assets/v160-tr-02.webp" width="540" height="960" alt="Buz kahramanının Derin Donma yeteneği karlı yolu buzla kaplıyor, goblinler ve orklar kulelerin yanından geçiyor" loading="lazy" decoding="async"></div>
+</section>
+
+<section aria-labelledby="enemies">
+<h2 id="enemies">Düşmanlar ve boss&#x27;lar</h2>
+<ul class="plain">
+<li><b>İlk ordular.</b> Balçıklar, iskeletler, yarasalar, goblinler, kulelerini yavaşlatan örümcekler, zırhlı orklar ve golemler. 7. haritadan itibaren yaralanınca saldırıya geçen Dev, düşünce iki Kıvılcım'a bölünen Cin ve çevresindeki düşmanları iyileştiren Ruh da gelir.</li>
+<li><b>Daha sonra.</b> Kabuklu yavaşlatıldığı sürece zırhının hiçbir hükmü kalmaz. Gölge'yi yalnız iki kare yakınındaki kuleler ve kahramanlar görür.</li>
+<li><b>Güçlü ve Elit.</b> 3. dalgadan itibaren bazı düşmanlar kırmızı ve Güçlü gelir, üçte bir daha dayanıklı. 6. dalgadan itibaren altın rengi Elitler katılır, iki kat dayanıklı. İkisi de daha çok altın verir.</li>
+<li><b>Boss'lar.</b> Ejderha en sonda ve tek başına, kendi can çubuğuyla gelir. Son bölümde yerini bir bey alır: Hidra geride koşmaya devam eden üç baş bırakır, Dev Heykel yavaşlatılamaz, Anka küllerinden bir kez doğar.</li>
+</ul>
+<div class="shots"><img src="/fortify/assets/v160-tr-03.webp" width="540" height="960" alt="Yanardağ haritasında kulelerin vurduğu ejderha, yolun kenarında 10. seviye Ateş kahramanı" loading="lazy" decoding="async"></div>
+</section>
+
+<section aria-labelledby="maps">
+<h2 id="maps">Haritalar, yıldızlar ve Destansı</h2>
+<ul class="plain">
+<li><b>Sefer.</b> 90 harita on beş dünyanın içinden geçen tek bir yolda dizilir: çayır, kar ve yanardağdan kıyıya, fundalığa ve harabelere; gündüz, şafak, akşam, gece ve fırtınada. Her zafer sıradaki haritayı açar.</li>
+<li><b>Ordular.</b> 7. haritadan itibaren düşman Sürü'yü (hızlı, hafif kalabalıklar), Zırhlı Kol'u, Gökten Gelenler'i (uçan sürüler) ve hepsini birden getiren Lejyon'u gönderir.</li>
+<li><b>Sınır Boyları.</b> 31. haritadan itibaren arazi de değişir: iki kapı, dar arazi, savaşın ortasında açılan kestirmeler, yalnız kahramanının fenerinin aydınlattığı sis ve kesişen yollar.</li>
+<li><b>Yıldızlar.</b> 10 canının en az 8'iyle kazanırsan üç yıldız alırsın; sonraki bazı haritalar daha fazlasını ister, kartında yazar. Yıldızlar Cephanelik'te seviye alır ve hiç kaybolmaz: istediğin zaman geri al, başka bir plan dene.</li>
+<li><b>Destansı.</b> Dalgalar ve altın aynı, düşmanlar çok daha dayanıklı. Bir haritadaki ilk Destansı zaferin bir taç ve Cephanelik için bir yıldız daha getirir.</li>
+<li><b>Tempo.</b> Üç hız (1x, 1.5x, 2x) ve duraklatma. Savaştan çıkarsan ana ekrandaki <b>Devam et</b> ile son dalgasından sürdür.</li>
+</ul>
+<div class="shots"><img src="/fortify/assets/v160-tr-06.webp" width="540" height="960" alt="Çayır, kar ve çölden yanardağa ve kristal mağaraya birçok haritadan savaşlar yan yana, üstünde 90 harita, on beş dünya yazısı" loading="lazy" decoding="async"><img src="/fortify/assets/v160-tr-08.webp" width="540" height="960" alt="Üç yıldızlı ve 10 canın hepsi korunmuş zafer kartı, Destansı dene düğmesi ve Destansı düğmesiyle 29. harita, Prizma Kapısı" loading="lazy" decoding="async"></div>
 </section>
 
 <section aria-labelledby="faq">
 <h2 id="faq">Sık sorulan sorular</h2>
 <div class="faq">
-<div><h3>Fortify nasıl oynanır?</h3><p>Düşmanların kalene yürüdüğü yolun kenarına kuleler kur, kazandığın altınla onları yükselt ve yanlarında savaşması için bir kahraman yerleştir. Bir haritayı kazanmak için on dalganın hepsini atlat. Kuralların tamamı ana ekrandaki Nasıl oynanır bölümünde.</p></div>
-<div><h3>Fortify ücretsiz mi?</h3><p>Evet. Oyun ücretsizdir ve reklamlarla finanse edilir: ana ekranda ve zafer ile yenilgi kartlarında bir banner, biten bir savaştan kartın düğmelerinden biriyle çıkarken de bir tam ekran reklam (45 saniye içinde asla iki tane değil). Bu düğmeler kart açıldıktan sonraki ilk anda dokunuşa tepki vermez; savaşa yönelik bir dokunuş reklam başlatmaz. Oynarken savaş alanında hiçbir zaman reklam gösterilmez, oyuna geri döndüğünde de reklam çıkmaz.</p></div>
+<div><h3>Fortify nasıl oynanır?</h3><p>Düşmanların kalene yürüdüğü yolun kenarına kuleler kur, kazandığın altınla onları yükselt ve yanlarında savaşması için bir kahraman yerleştir. Bir haritayı kazanmak için bütün dalgalarını atlat: ilk haritada altı, diğerlerinde on. Kuralların tamamı ana ekrandaki Nasıl oynanır bölümünde.</p></div>
+<div><h3>Fortify ücretsiz mi?</h3><p>Evet. Oyun ücretsizdir ve reklamlarla finanse edilir: ana ekranda ve zafer ile yenilgi kartlarının altında bir banner, kazandığın bir savaştan çıkarken de bir tam ekran reklam (45 saniye içinde asla iki tane değil). Kaybedilen savaştan sonra tam ekran reklam çıkmaz. Kartın düğmeleri, kart açıldıktan sonraki ilk anda dokunuşa tepki vermez; savaşa yönelik bir dokunuş reklam başlatmaz. Oynarken savaş alanında hiçbir zaman reklam gösterilmez, oyuna geri döndüğünde de reklam çıkmaz.</p></div>
 <div><h3>Reklamları nasıl kaldırırım?</h3><p>Ayarlar&#x27;da Reklamları kaldır seçeneği var: bütün reklamları kalıcı olarak kaldıran, isteğe bağlı tek seferlik bir satın alma. Abonelik yoktur. Satın alma Google Play&#x27;de kayıtlı kalır; aynı Google hesabıyla yeniden kurarsan geri gelir.</p></div>
-<div><h3>Fortify internetsiz oynanır mı?</h3><p>Evet. 30 haritanın hepsi internet bağlantısı olmadan oynanabilir. İnternet yalnızca reklamlar, Google Play (satın almalar, güncellemeler ve isteğe bağlı Play Games), bir de Google Firebase&#x27;e giden kullanım istatistikleri ve çökme raporları için kullanılır.</p></div>
-<div><h3>İlerlemem kaydediliyor mu?</h3><p>Evet, kendiliğinden ve telefonunda: açılan haritalar, yıldızlar ve en iyi skorlar. Bulut kaydı yoktur: ilerleme Android yedeklerine dahil edilmez, bu yüzden yeni telefona taşınmaz ve oyunu kaldırırsan silinir.</p></div>
+<div><h3>Fortify internetsiz oynanır mı?</h3><p>Evet. 90 haritanın hepsi internet bağlantısı olmadan oynanabilir. İnternet yalnızca reklamlar, Google Play (satın almalar, güncellemeler ve isteğe bağlı Play Games), bir de Google Firebase&#x27;e giden kullanım istatistikleri ve çökme raporları için kullanılır.</p></div>
+<div><h3>1.6.0 sürümünde neler yeni?</h3><p>Kahramanlar, bütün düşmanlar ve kuleler baştan çizildi; kahraman yetenekleri, kule atışları ve her düşmanın düşüşü için yeni efektler ve sesler geldi. Yeni seçme ekranı, seçtiğin kahramanı yeteneği ve değerleriyle yakından gösteriyor. Sefer haritaları artık dünyaların içinden geçen tek bir yolda diziliyor, yetenek düğmesi de basılı tutulurken menzilini gösteriyor. Önceki sürümlerden haritaların, yıldızların, taçların ve Cephanelik seviyelerin olduğu gibi kalır.</p></div>
+<div><h3>İlerlemem kaydediliyor mu?</h3><p>Evet, kendiliğinden ve telefonunda: açılan haritalar, yıldızlar, taçlar ve Cephanelik seviyeleri. Bulut kaydı yoktur: ilerleme Android yedeklerine dahil edilmez, bu yüzden yeni telefona taşınmaz ve oyunu kaldırırsan silinir.</p></div>
 <div><h3>Hesap gerekiyor mu? Hangi veriler toplanıyor?</h3><p>Hesap gerekmez. Tek giriş, başarımlar ve liderlik tabloları için isteğe bağlı Google Play Games girişidir; oyundaki başka hiçbir şey bunu gerektirmez. Savaşların ve ilerlemen telefondan çıkmaz; yalnızca Play Games&#x27;e giriş yaparsan başarımların ve iki liderlik tablosu skorun (sefer yıldızları ve yenilen düşmanlar) Google&#x27;a gider. Reklamlar ile Firebase kullanım istatistikleri ve çökme raporları, reklam kimliği ve IP adresinden çıkarılan yaklaşık konum gibi bazı cihaz verilerini toplar; gizlilik politikası hepsini listeler.</p></div>
 <div><h3>Para verip kazanılan bir oyun mu? Enerji sınırı ya da ganimet kutusu var mı?</h3><p>Hayır. Enerji sistemi yok, ganimet kutusu yok, reklam kaldırma dışında satın alınacak bir şey yok. Savaşta rastgelelik olmadığı için aynı savunma hep aynı sonucu verir: kazanmanın tek yolu daha iyi bir plan.</p></div>
-<div><h3>Bir haritada 3 yıldızı nasıl alırım?</h3><p>Kalenin 6 canından en az 4&#x27;ü kalmışken kazan. 3 canla kazanmak 2 yıldız, diğer her galibiyet 1 yıldız verir. Her galibiyet sonraki haritayı açar; yıldızlar için sonra geri dönebilirsin.</p></div>
-<div><h3>Fortify&#x27;da kaç harita var?</h3><p>Beş bölümde 30 sefer haritası: Eski Krallık, Vahşi Sınır, Derin Diyarlar, Ejderhanın Toprakları (1.1.4) ve 1.2.0 sürümüyle gelen, en zorlu bölüm olan Son Direniş. Her haritada on dalga, kendi yolu ve doğası, sonunda bir ejderha boss&#x27;u ve en fazla üç yıldız var: toplam 90 yıldız. 7. haritadan itibaren düşman ordularını getirir: Sürü, Zırhlı Kol, Gökten Gelenler ve Lejyon. Her galibiyet sonraki haritayı açar.</p></div>
-<div><h3>Zor bir dalga için ipucu var mı?</h3><p>Pierce zırhı deler; orklar, golemler ve ejderha için o var. Glacier kalabalığı yavaşlatır, diğer kuleler de vurur; Ravager yolun bir bölümünü birden vurur. Çevresindeki düşmanları iyileştirdiği için önce Ruh&#x27;u öldür. Kahramanını yolun sıkıştığı yere taşı, yeteneğini büyük bir dalgaya sakla, sonraki dalgayı ise yalnızca savunman öndeyken erken çağır.</p></div>
+<div><h3>Bir haritada üç yıldızı nasıl alırım?</h3><p>Kalenin 10 canından en az 8&#x27;i kalmışken kazan. 5 ila 7 canla kazanmak iki yıldız, diğer her galibiyet bir yıldız verir. Sonraki bazı haritalar daha katıdır: 51 ile 60 arasındaki haritalarda en fazla bir can kaybedebilirsin, 61. haritadan itibaren hiç kaybetmemen gerekir. Bunu haritanın kartı söyler. Her galibiyet sonraki haritayı açar; yıldızlar için sonra geri dönebilirsin.</p></div>
+<div><h3>Fortify&#x27;da kaç harita var?</h3><p>On bir bölümde 90 sefer haritası: Eski Krallık, Vahşi Sınır, Derin Diyarlar, Ejderhanın Toprakları, Son Direniş, İkiz Kapılar, Dar Toprak, Kestirme, Sis, Kavşaklar ve Kuşatma Beyleri. İlk haritada altı, diğerlerinde on dalga var. Her birinin kendi yolu, sonunda bir boss&#x27;u ve en fazla üç yıldızı var, toplam 270 yıldız; kazandığın her haritada Destansı modda bir taç için yeniden savaşabilirsin.</p></div>
+<div><h3>Zor bir dalga için ipucu var mı?</h3><p>Önce sonraki dalganın resimlerine bak. Pierce zırhı deler; orklar, golemler ve ejderha için o var. Volt ve Glacier hızlı düşmanları yakalar, Ravager kalabalığı birden vurur. Çevresindeki düşmanları iyileştirdiği için önce Ruh&#x27;u düşür. Kahramanını yolun sıkıştığı yere taşı, yeteneğini büyük bir dalgaya sakla, sonraki dalgayı ise yalnızca savunman öndeyken erken çağır. Kalen düşerse oyun sana neyin geçtiğini ve onu hangi kulenin durdurduğunu söyler.</p></div>
 <div><h3>Oyun hangi dillerde?</h3><p>Oyun Türkçe ve İngilizce. Telefonunun dilini izler; Ayarlar&#x27;dan değiştirebilirsin.</p></div>
 <div><h3>Hangi cihazlarda çalışır? iPhone sürümü var mı?</h3><p>Android 7.0 ve üstü, telefonda ve tablette, her zaman dikey. Fortify yalnızca bir Android oyunu; iPhone ya da web sürümü yok.</p></div>
 </div>
@@ -318,8 +360,8 @@ ul.plain{margin:0 0 20px;padding-inline-start:22px}ul.plain li{margin-bottom:8px
 </div>
 </main>
 <footer>
-<p class="links"><a href="/fortify/privacy/tr/">Gizlilik politikası</a><a href="https://creativecommons.org/licenses/by/4.0/">Düşman modelleri Meshy (meshy.ai) ile üretildi, CC BY 4.0, değiştirildi</a><a href="/">BumuStudios uygulamaları</a><a href="mailto:bumustudios@gmail.com">İletişim: bumustudios@gmail.com</a></p>
-<p>© 2026 BumuStudios · <time datetime="2026-11-18">2026-11-18</time></p>
+<p class="links"><a href="/fortify/privacy/tr/">Gizlilik politikası</a><a href="/">BumuStudios uygulamaları</a><a href="mailto:bumustudios@gmail.com">İletişim: bumustudios@gmail.com</a></p>
+<p>© 2026 BumuStudios · <time datetime="2026-12-27">2026-12-27</time></p>
 <p>Google Play ve Google Play logosu, Google LLC&#x27;nin ticari markalarıdır.</p>
 </footer>
 </body>

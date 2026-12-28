@@ -137,6 +137,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/audara/privacy/"/>
   </url>
   <url>
+    <loc>https://bumustudios.github.io/batchphoto/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/batchphoto/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/batchphoto/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/batchphoto/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/batchphoto/tr/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/batchphoto/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/batchphoto/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/batchphoto/"/>
+  </url>
+  <url>
     <loc>https://bumustudios.github.io/batchphoto/privacy/</loc>
     <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/batchphoto/privacy/"/>

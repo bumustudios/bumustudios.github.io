@@ -82,6 +82,27 @@ Pages:
 - Same page in [Türkçe](https://bumustudios.github.io/paperlite/tr/), [Español](https://bumustudios.github.io/paperlite/es/), [Português](https://bumustudios.github.io/paperlite/pt/), [हिन्दी](https://bumustudios.github.io/paperlite/hi/), [العربية](https://bumustudios.github.io/paperlite/ar/), [Deutsch](https://bumustudios.github.io/paperlite/de/), [Français](https://bumustudios.github.io/paperlite/fr/), [日本語](https://bumustudios.github.io/paperlite/ja/), [한국어](https://bumustudios.github.io/paperlite/ko/)
 - [PaperLite privacy policy](https://bumustudios.github.io/paperlite/privacy/)
 
+## Batch Photo (Android)
+
+Batch Photo (Batch Photo Resizer & Renamer) is a bulk photo resizer, image compressor, converter and batch renamer in one Android app.
+
+- Resizes many photos in one batch by the longest side, by percent or to fit a box; proportions are kept.
+- Compresses by quality or to a maximum size per photo in KB; converts to JPG, PNG or WebP.
+- Renames with numbers, the date taken (EXIF) or both; continues the numbering of the last batch. Custom patterns, find and replace, letter case and date formats are in Premium.
+- Shows every new name and size before anything is written. Makes new copies and never overwrites a file; the originals of a folder can be renamed in place if the user chooses it.
+- Undo for a whole batch, Retry for the photos that failed, and a history. Large batches run in the background and continue after an interruption.
+- Can remove the location or all photo info (EXIF) from the new copies.
+- Photos are processed on the phone and never uploaded. No account. The internet is used for ads, the purchase, updates, usage statistics and crash reports.
+- Free with ads for up to 50 photos per batch (one optional ad lifts the limit for one batch) and three profiles. Premium is a one-time purchase: batches of any size (the app takes up to 10,000 photos in one), no ads. No subscription.
+- Requires Android 7.0 or newer. Android only. English and Turkish.
+- Google Play: https://play.google.com/store/apps/details?id=com.bumustudios.batchphoto
+
+Pages:
+
+- [Batch Photo: how it works and FAQ (English)](https://bumustudios.github.io/batchphoto/)
+- Same page in [Türkçe](https://bumustudios.github.io/batchphoto/tr/)
+- [Batch Photo privacy policy](https://bumustudios.github.io/batchphoto/privacy/)
+
 ## Tabula Domino (Android)
 
 Tabula Domino is an online multiplayer dominoes game for Android (classic draw dominoes with a double-six set), by BumuStudios.

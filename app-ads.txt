@@ -177,6 +177,7 @@ zmaticoo.com, 5135195, RESELLER
 
 # Liftoff Monetize (vungle.com) — downloaded from the Liftoff dashboard (Account → Advanced), 2026-11-02
 vungle.com, 6ae83a2e93f426c33e7a1d31, DIRECT, c107d686becd2d77
+liftoff.ai, 6ae83a2e93f426c33e7a1d31, DIRECT, c107d686becd2d77
 33across.com, 001Pg0000197KcKIAU, RESELLER, bbea06d9c4d2853c
 contextweb.com, 562852, RESELLER, 89ff185a4c4e857c
 media.net, 8CU12AQ1Y, RESELLER

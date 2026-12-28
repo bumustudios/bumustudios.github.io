@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Batch Photo: toplu fotoğraf küçültme ve adlandırma</title>
+<meta name="description" content="Batch Photo, Android için toplu fotoğraf küçültme, sıkıştırma, dönüştürme ve yeniden adlandırma uygulaması. Önce önizle; orijinaller değişmez, işlem geri alınır.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://bumustudios.github.io/batchphoto/tr/">
+<link rel="alternate" hreflang="en" href="https://bumustudios.github.io/batchphoto/">
+<link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/batchphoto/tr/">
+<link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/batchphoto/">
+<link rel="icon" type="image/png" href="/batchphoto/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/batchphoto/assets/icon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BumuStudios">
+<meta property="og:title" content="Batch Photo: toplu fotoğraf küçültme ve adlandırma">
+<meta property="og:description" content="Batch Photo, Android için toplu fotoğraf küçültme, sıkıştırma, dönüştürme ve yeniden adlandırma uygulaması. Önce önizle; orijinaller değişmez, işlem geri alınır.">
+<meta property="og:url" content="https://bumustudios.github.io/batchphoto/tr/">
+<meta property="og:image" content="https://bumustudios.github.io/batchphoto/assets/feature-graphic-tr.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="google-play-app" content="app-id=com.bumustudios.batchphoto">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://bumustudios.github.io/batchphoto/#app",
+   "name": "Batch Photo",
+   "alternateName": "Batch Photo Resizer & Renamer",
+   "description": "Batch Photo, Android için toplu fotoğraf küçültme, sıkıştırma, dönüştürme ve yeniden adlandırma uygulaması. Önce önizle; orijinaller değişmez, işlem geri alınır.",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Android 7.0 or later",
+   "url": "https://bumustudios.github.io/batchphoto/tr/",
+   "image": "https://bumustudios.github.io/batchphoto/assets/icon-512.png",
+   "screenshot": [
+    "https://bumustudios.github.io/batchphoto/assets/tr-01-preview.webp",
+    "https://bumustudios.github.io/batchphoto/assets/tr-02-rename.webp",
+    "https://bumustudios.github.io/batchphoto/assets/tr-03-resize.webp",
+    "https://bumustudios.github.io/batchphoto/assets/tr-04-background.webp",
+    "https://bumustudios.github.io/batchphoto/assets/tr-05-undo.webp",
+    "https://bumustudios.github.io/batchphoto/assets/tr-06-sources.webp"
+   ],
+   "inLanguage": "tr",
+   "isAccessibleForFree": true,
+   "featureList": [
+    "Toplu boyutlandırma: Uzun kenara göre, yüzdeyle ya da bir kutuya sığdırarak. Oran korunur, sen istemedikçe küçük fotoğraflar büyütülmez.",
+    "KB hedefiyle sıkıştırma: Kaliteyi ayarla ya da fotoğraf başına en büyük boyutu yaz; fotoğraf sığana kadar kalite adım adım düşürülür.",
+    "Dönüştürme: Bütün işlem için JPG, PNG ya da WebP; istersen her fotoğraf kendi biçiminde kalır.",
+    "Toplu yeniden adlandırma: Photo_001 gibi numaralar, çekim tarihi ya da ikisi birden. İlk numarayı ve basamak sayısını seç ya da son işlemden devam et.",
+    "Önce önizleme: Hiçbir şey yazılmadan her yeni ad ve boyut ekranda. Hiçbir dosyanın üzerine yazılmaz.",
+    "Geri al ve Yeniden dene: Geri al, işlemin kopyalarını siler ya da eski adları geri verir. Yeniden dene yalnızca yapılamayan fotoğrafları yapar.",
+    "Konum gitsin, bilgi kalsın: Fotoğraf bilgilerini (EXIF) koru, hepsini kaldır ya da yalnızca çekildiği yeri kaldır.",
+    "Gizli: Fotoğraflar telefonunda işlenir, hiçbir yere yüklenmez. Hesap yok."
+   ],
+   "publisher": {
+    "@type": "Organization",
+    "name": "BumuStudios",
+    "url": "https://bumustudios.github.io/",
+    "email": "bumustudios@gmail.com"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://bumustudios.github.io/batchphoto/tr/#faq",
+   "inLanguage": "tr",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Android'de birden fazla fotoğraf nasıl küçültülür?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Batch Photo'da Fotoğraf seç ya da Klasör seç düğmesine dokun, Boyutlandır anahtarını aç, uzun kenarı, yüzdeyi ya da kutuyu belirle, Önizle'ye dokun ve başlat. İşlemdeki bütün fotoğraflar tek seferde boyutlandırılır ve yeni kopya olarak kaydedilir."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Fotoğraf boyutu KB olarak nasıl düşürülür?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sıkıştır ve dönüştür anahtarını aç, Dosya boyutu hedefle seçeneğinde fotoğraf başına en büyük boyutu KB olarak yaz. Fotoğraf sığana kadar kalite adım adım düşürülür. Çok küçük hedeflerde Boyutlandır'ı da kullan. PNG kayıpsızdır, kalite ayarı yoktur; bu iş için JPG ya da WebP seç."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Toplu fotoğraf adı nasıl değiştirilir?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Bir klasör ya da dosyaları seç, Yeniden adlandır anahtarını aç; numara, çekim tarihi ya da ikisini birden seç. Önizleme bütün eski ve yeni adları gösterir. Klasörde orijinallerin adını kopya yapmadan da değiştirebilirsin."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Orijinal fotoğraflarım değişir mi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. Uygulama yeni kopyalar yapar, hiçbir dosyanın üzerine yazmaz. Tek istisna senin seçimindir: Orijinallerin adını değiştir, bir klasördeki fotoğrafların adını değiştirir; Geri al eski adları geri verir."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Fotoğraflarım bir yere yüklenir mi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. Her şey telefonunda yapılır. Uygulamanın kendi sunucusu ve hesabı yoktur. İnternet; reklam, Premium satın alma, güncelleme, kullanım istatistiği ve çökme raporu için kullanılır, fotoğrafların ve adları bunların içinde yer almaz."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Tek işlemde kaç fotoğraf yapabilirim?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ücretsiz sürümde 50. Daha büyük bir işlem için reklam izleyip o seferlik hepsini yapabilirsin. Premium'da bu sınır yoktur; uygulama tek işlemde en çok 10.000 fotoğraf alır."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Premium abonelik mi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır, Google Play üzerinden tek ödemedir. Fiyat uygulamadaki düğmede yazar. Her boyutta işlem, özel ad kalıpları, bul ve değiştir, harf büyüklüğü, tarih biçimleri ve sınırsız profil açılır, reklamlar kalkar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Yeni fotoğraflar nerede?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pictures/BatchPhoto içinde, her işlem için ayrı bir albümde; galeride görünürler. Telefonda ya da SD kartta başka bir klasör de seçebilirsin."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Fotoğraftan konum bilgisi silinir mi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Evet. Kayıt yeri altında Konumu kaldır anahtarını aç ya da bütün bilgileri çıkarmak için Fotoğraf bilgilerini koru (EXIF) anahtarını kapat. Değişiklik yeni kopyalarda yapılır."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Fotoğraf adları neden sayı görünüyor?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Android'in kendi fotoğraf seçicisi, fotoğrafı uygulamaya dosya adı yerine bir sayıyla verebilir. Orijinal ad önemliyse Klasör seç ya da Dosya seç kullan."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Hangi dillerde?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Türkçe ve İngilizce."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+:root{--bg:#f6f6fb;--surface:#fff;--ink:#17172b;--ink-2:#53566c;--line:#e2e2ee;--accent:#0b6b4f;--accent-soft:#e6f4ee;--ok:#0f7a55}
+@media (prefers-color-scheme:dark){:root{--bg:#0f0f1a;--surface:#191928;--ink:#ececf6;--ink-2:#a7a9c1;--line:#2b2b42;--accent:#57d3a4;--accent-soft:#172a23;--ok:#5fd3a5}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;padding:0 16px 64px;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Noto Sans Arabic",sans-serif;-webkit-font-smoothing:antialiased}
+main,.top,footer{max-width:760px;margin:0 auto}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;padding:16px 0 8px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:var(--ink);text-decoration:none}
+.brand img{width:36px;height:36px;border-radius:9px}
+.langs{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:2px 12px;font-size:14px}
+.langs a{text-decoration:none;color:var(--ink-2)}.langs a:hover{text-decoration:underline}
+.langs [aria-current]{color:var(--ink);font-weight:700}
+.hero{display:grid;gap:24px;padding:24px 0 8px;align-items:center}
+h1{font-size:clamp(28px,6.4vw,42px);line-height:1.15;letter-spacing:-.02em;margin:0 0 14px}
+.lede{font-size:18px;color:var(--ink-2);margin:0 0 20px}
+.badge{display:inline-block;line-height:0}.badge img{height:72px;width:auto;margin-inline-start:-10px}
+.note{font-size:14px;color:var(--ink-2);margin:6px 0 0}
+.phone{justify-self:center;width:min(280px,72vw);height:auto;border-radius:22px;box-shadow:0 12px 40px rgba(11,107,79,.22)}
+h2{font-size:clamp(22px,4.6vw,28px);line-height:1.25;letter-spacing:-.01em;margin:48px 0 16px}
+.facts{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.facts li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.facts b{display:block;font-size:17px;margin-bottom:2px}
+.facts b::before{content:"\2713";color:var(--ok);margin-inline-end:8px}
+.facts span{color:var(--ink-2);font-size:15.5px}
+ol.steps{counter-reset:s;list-style:none;margin:0 0 20px;padding:0}
+ol.steps li{counter-increment:s;position:relative;padding-inline-start:44px;margin-bottom:14px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:700;display:grid;place-items:center;font-size:15px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0 0}
+.shots img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:var(--surface)}
+.faq{border-top:1px solid var(--line)}
+.faq div{border-bottom:1px solid var(--line);padding:4px 0 6px}
+.faq h3{font-size:17.5px;line-height:1.35;margin:14px 0 6px}
+.faq p{margin:0 0 10px;color:var(--ink-2)}
+.cta{margin-top:40px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 20px 16px;text-align:center}
+.cta p{margin:0 0 8px;font-weight:600}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-2)}
+footer p{margin:0 0 8px}
+footer .links{display:flex;flex-wrap:wrap;gap:4px 18px}
+@media (min-width:760px){.hero{grid-template-columns:1.25fr 1fr}.facts{grid-template-columns:1fr 1fr}.shots{max-width:560px}}
+.soon{display:inline-block;margin:0;padding:10px 16px;border-radius:12px;background:var(--accent-soft);color:var(--ink);font-weight:600}
+ul.plain{margin:0 0 20px;padding-inline-start:22px}ul.plain li{margin-bottom:8px}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Dil">
+<a class="brand" href="/batchphoto/tr/"><img src="/batchphoto/assets/icon-192.png" width="36" height="36" alt="">Batch Photo</a>
+<ul class="langs">
+<li><a href="/batchphoto/" hreflang="en" lang="en">English</a></li>
+<li><a href="/batchphoto/tr/" hreflang="tr" lang="tr" aria-current="page">Türkçe</a></li>
+</ul>
+</nav>
+<main id="main">
+<section class="hero">
+<div>
+<h1>Yüzlerce fotoğrafı tek seferde küçült, sıkıştır, dönüştür, adlandır</h1>
+<p class="lede">Batch Photo; toplu fotoğraf boyutlandırma, fotoğraf sıkıştırma ve toplu yeniden adlandırmayı tek Android uygulamasında birleştirir. Fotoğraflarını ya da bütün bir klasörü seç, ne yapılacağını belirle, her yeni adı ve boyutu önizlemede gör ve başlat. Orijinallerin olduğu gibi kalır, biten işlem geri alınabilir.</p>
+<p class="soon">Yakında Google Play&#x27;de</p>
+<p class="note">Batch Photo, Android 7.0 ve üzeri telefonlar için Google Play&#x27;e geliyor. İşlem başına 50 fotoğrafa kadar ücretsizdir ve reklamlıdır. Premium tek ödemedir, abonelik değildir.</p>
+</div>
+<img class="phone" src="/batchphoto/assets/tr-01-preview.webp" width="540" height="960" alt="248 fotoğrafın eski adı, yeni adı ve yeni boyutuyla önizlemesi" fetchpriority="high" decoding="async">
+</section>
+
+<section aria-labelledby="facts">
+<h2 id="facts">Neler var?</h2>
+<ul class="facts">
+<li><b>Toplu boyutlandırma</b><span>Uzun kenara göre, yüzdeyle ya da bir kutuya sığdırarak. Oran korunur, sen istemedikçe küçük fotoğraflar büyütülmez.</span></li>
+<li><b>KB hedefiyle sıkıştırma</b><span>Kaliteyi ayarla ya da fotoğraf başına en büyük boyutu yaz; fotoğraf sığana kadar kalite adım adım düşürülür.</span></li>
+<li><b>Dönüştürme</b><span>Bütün işlem için JPG, PNG ya da WebP; istersen her fotoğraf kendi biçiminde kalır.</span></li>
+<li><b>Toplu yeniden adlandırma</b><span>Photo_001 gibi numaralar, çekim tarihi ya da ikisi birden. İlk numarayı ve basamak sayısını seç ya da son işlemden devam et.</span></li>
+<li><b>Önce önizleme</b><span>Hiçbir şey yazılmadan her yeni ad ve boyut ekranda. Hiçbir dosyanın üzerine yazılmaz.</span></li>
+<li><b>Geri al ve Yeniden dene</b><span>Geri al, işlemin kopyalarını siler ya da eski adları geri verir. Yeniden dene yalnızca yapılamayan fotoğrafları yapar.</span></li>
+<li><b>Konum gitsin, bilgi kalsın</b><span>Fotoğraf bilgilerini (EXIF) koru, hepsini kaldır ya da yalnızca çekildiği yeri kaldır.</span></li>
+<li><b>Gizli</b><span>Fotoğraflar telefonunda işlenir, hiçbir yere yüklenmez. Hesap yok.</span></li>
+</ul>
+</section>
+
+<section aria-labelledby="resize">
+<h2 id="resize">Çok sayıda fotoğrafı küçült ve sıkıştır</h2>
+<ol class="steps">
+<li><b>Fotoğraf seç</b>, <b>Klasör seç</b> ya da <b>Dosya seç</b> düğmesine dokun.</li>
+<li><b>Boyutlandır</b> anahtarını aç; <b>Uzun kenar</b>, <b>Yüzde</b> ya da <b>Kutuya sığdır</b> seç.</li>
+<li><b>Sıkıştır ve dönüştür</b> anahtarını aç. Kaliteyi ayarla ya da <b>Dosya boyutu hedefle</b> seçip en büyük boyutu KB olarak yaz.</li>
+<li><b>Önizle</b> düğmesine dokun, yeni adlara ve boyutlara bak, başlat. Kopyalar Pictures/BatchPhoto içinde kendi albümüne kaydedilir.</li>
+</ol>
+<div class="shots"><img src="/batchphoto/assets/tr-06-sources.webp" width="540" height="960" alt="Fotoğraf seç, Klasör seç ve Dosya seç düğmeleriyle ana ekran" loading="lazy" decoding="async"><img src="/batchphoto/assets/tr-03-resize.webp" width="540" height="960" alt="Koyu temada önizleme: fotoğraflar 4032×3024 boyutundan 1600×1200 boyutuna iniyor" loading="lazy" decoding="async"></div>
+</section>
+
+<section aria-labelledby="rename">
+<h2 id="rename">Çok sayıda fotoğrafı yeniden adlandır</h2>
+<ol class="steps">
+<li>Uygulama gerçek dosya adlarını görsün diye <b>Klasör seç</b> ya da <b>Dosya seç</b> düğmesine dokun.</li>
+<li><b>Yeniden adlandır</b> anahtarını aç; orijinal ad, numara, çekim tarihi ya da tarih ve numara seç. İstersen addan önce bir metin ekle.</li>
+<li><b>Başlangıç</b> ve <b>Basamak</b> değerlerini gir ya da <b>Son numaradan devam et</b> anahtarını aç.</li>
+<li>Klasör seçtiysen <b>Kayıt yeri</b> altında <b>Orijinallerin adını değiştir</b> seçilebilir: yalnızca adlar değişir, kopya yapılmaz.</li>
+<li><b>Önizle</b> düğmesine dokun, listeyi kontrol et, başlat.</li>
+</ol>
+<div class="shots"><img src="/batchphoto/assets/tr-02-rename.webp" width="540" height="960" alt="Adlandırma seçenekleri: numara, çekim tarihi, addan önceki metin, başlangıç ve basamak" loading="lazy" decoding="async"><img src="/batchphoto/assets/tr-01-preview.webp" width="540" height="960" alt="248 fotoğrafın eski adı, yeni adı ve yeni boyutuyla önizlemesi" loading="lazy" decoding="async"></div>
+</section>
+
+<section aria-labelledby="batch">
+<h2 id="batch">Çalışırken ve bitince</h2>
+<ul class="plain">
+<li>Uygulamadan çıkabilirsin. Büyük işlem arka planda sürer, telefon kesintiye uğratırsa kaldığı yerden devam eder.</li>
+<li>Bitince önceki ve sonraki boyutu görürsün; yapılamayan fotoğraf varsa <b>Yeniden dene</b> ile birlikte listelenir.</li>
+<li><b>Geri al</b> işlemin hemen sonunda da, sonra <b>Geçmiş</b> ekranında da durur.</li>
+<li>Ayarlarını profil olarak kaydet, tek dokunuşla yeniden kullan. Ücretsiz sürüm üç profil saklar.</li>
+</ul>
+<div class="shots"><img src="/batchphoto/assets/tr-04-background.webp" width="540" height="960" alt="Süren işlem: 248 fotoğrafın 143&#x27;ü bitti" loading="lazy" decoding="async"><img src="/batchphoto/assets/tr-05-undo.webp" width="540" height="960" alt="Biten işlem, önceki ve sonraki boyutla" loading="lazy" decoding="async"></div>
+</section>
+
+<section aria-labelledby="faq">
+<h2 id="faq">Sorular ve cevaplar</h2>
+<div class="faq">
+<div><h3>Android&#x27;de birden fazla fotoğraf nasıl küçültülür?</h3><p>Batch Photo&#x27;da Fotoğraf seç ya da Klasör seç düğmesine dokun, Boyutlandır anahtarını aç, uzun kenarı, yüzdeyi ya da kutuyu belirle, Önizle&#x27;ye dokun ve başlat. İşlemdeki bütün fotoğraflar tek seferde boyutlandırılır ve yeni kopya olarak kaydedilir.</p></div>
+<div><h3>Fotoğraf boyutu KB olarak nasıl düşürülür?</h3><p>Sıkıştır ve dönüştür anahtarını aç, Dosya boyutu hedefle seçeneğinde fotoğraf başına en büyük boyutu KB olarak yaz. Fotoğraf sığana kadar kalite adım adım düşürülür. Çok küçük hedeflerde Boyutlandır&#x27;ı da kullan. PNG kayıpsızdır, kalite ayarı yoktur; bu iş için JPG ya da WebP seç.</p></div>
+<div><h3>Toplu fotoğraf adı nasıl değiştirilir?</h3><p>Bir klasör ya da dosyaları seç, Yeniden adlandır anahtarını aç; numara, çekim tarihi ya da ikisini birden seç. Önizleme bütün eski ve yeni adları gösterir. Klasörde orijinallerin adını kopya yapmadan da değiştirebilirsin.</p></div>
+<div><h3>Orijinal fotoğraflarım değişir mi?</h3><p>Hayır. Uygulama yeni kopyalar yapar, hiçbir dosyanın üzerine yazmaz. Tek istisna senin seçimindir: Orijinallerin adını değiştir, bir klasördeki fotoğrafların adını değiştirir; Geri al eski adları geri verir.</p></div>
+<div><h3>Fotoğraflarım bir yere yüklenir mi?</h3><p>Hayır. Her şey telefonunda yapılır. Uygulamanın kendi sunucusu ve hesabı yoktur. İnternet; reklam, Premium satın alma, güncelleme, kullanım istatistiği ve çökme raporu için kullanılır, fotoğrafların ve adları bunların içinde yer almaz.</p></div>
+<div><h3>Tek işlemde kaç fotoğraf yapabilirim?</h3><p>Ücretsiz sürümde 50. Daha büyük bir işlem için reklam izleyip o seferlik hepsini yapabilirsin. Premium&#x27;da bu sınır yoktur; uygulama tek işlemde en çok 10.000 fotoğraf alır.</p></div>
+<div><h3>Premium abonelik mi?</h3><p>Hayır, Google Play üzerinden tek ödemedir. Fiyat uygulamadaki düğmede yazar. Her boyutta işlem, özel ad kalıpları, bul ve değiştir, harf büyüklüğü, tarih biçimleri ve sınırsız profil açılır, reklamlar kalkar.</p></div>
+<div><h3>Yeni fotoğraflar nerede?</h3><p>Pictures/BatchPhoto içinde, her işlem için ayrı bir albümde; galeride görünürler. Telefonda ya da SD kartta başka bir klasör de seçebilirsin.</p></div>
+<div><h3>Fotoğraftan konum bilgisi silinir mi?</h3><p>Evet. Kayıt yeri altında Konumu kaldır anahtarını aç ya da bütün bilgileri çıkarmak için Fotoğraf bilgilerini koru (EXIF) anahtarını kapat. Değişiklik yeni kopyalarda yapılır.</p></div>
+<div><h3>Fotoğraf adları neden sayı görünüyor?</h3><p>Android&#x27;in kendi fotoğraf seçicisi, fotoğrafı uygulamaya dosya adı yerine bir sayıyla verebilir. Orijinal ad önemliyse Klasör seç ya da Dosya seç kullan.</p></div>
+<div><h3>Hangi dillerde?</h3><p>Türkçe ve İngilizce.</p></div>
+</div>
+</section>
+
+<div class="cta">
+<p>Batch Photo</p>
+<p class="soon">Yakında Google Play&#x27;de</p>
+</div>
+</main>
+<footer>
+<p class="links"><a href="/batchphoto/privacy/tr/">Gizlilik politikası</a><a href="/">BumuStudios uygulamaları</a><a href="mailto:bumustudios@gmail.com">İletişim: bumustudios@gmail.com</a></p>
+<p>© 2026 BumuStudios · <time datetime="2026-12-28">2026-12-28</time></p>
+<p>Google Play ve Google Play logosu, Google LLC&#x27;nin ticari markalarıdır.</p>
+</footer>
+</body>
+</html>

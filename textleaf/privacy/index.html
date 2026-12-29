@@ -107,7 +107,7 @@
 <header>
   <h1>Privacy Policy: TextLeaf</h1>
   <p class="lede">Android app, package <code>com.bumustudios.textleaf</code></p>
-  <p class="dates"><span>Effective date: 23 November 2026.</span> <span>Last updated: 4 December 2026.</span></p>
+  <p class="dates"><span>Effective date: 23 November 2026.</span> <span>Last updated: 29 December 2026.</span></p>
 <p class="dates">Controller: Burak Gökgöz (BumuStudios), Türkiye · <a href="mailto:bumustudios@gmail.com">bumustudios@gmail.com</a></p>
 </header>
 
@@ -177,7 +177,7 @@ its services; AdMob and third-party advertising). Unity: Game Player and App Use
 <h2>Usage statistics and crash reports: Google Firebase</h2>
 <p>To see how the app is used and to find and fix crashes, the developer has built in Google Analytics for Firebase and Firebase Crashlytics.
 Google provides them as the developer&#39;s data processor. They are active only in the version distributed through Google Play. Besides what they
-collect automatically, the app logs four events of its own. They carry only counts and reason codes, never a file name, a path or any text from
+collect automatically, the app logs seven events of its own. They carry only counts and reason codes, never a file name, a path or any text from
 a document; the app sets no user ID, user properties, custom keys or log messages:</p>
 <table>
 <thead>
@@ -191,8 +191,12 @@ a document; the app sets no user ID, user properties, custom keys or log message
 <td>the number of pages as a range (1, 2-5, 6-20, 21-100, 100+)</td>
 </tr>
 <tr>
+<td><code>edit_text_ok</code></td>
+<td>that a text edit was applied: its kind (changed, restyled, added or deleted) and whether another font had to stand in; never the text</td>
+</tr>
+<tr>
 <td><code>export_ok</code></td>
-<td>the number of pages</td>
+<td>the number of edits, and the number of pages as a range</td>
 </tr>
 <tr>
 <td><code>export_fail</code></td>
@@ -201,6 +205,10 @@ a document; the app sets no user ID, user properties, custom keys or log message
 <tr>
 <td><code>draft_restore</code></td>
 <td>nothing</td>
+</tr>
+<tr>
+<td><code>ad_free_offer_view</code>, <code>ad_free_granted</code></td>
+<td>where the hour-without-ads offer was shown or used</td>
 </tr>
 </tbody></table>
 <p>Automatically collected: a random app-instance ID; the advertising ID (only as far as your consent allows); approximate location (country or

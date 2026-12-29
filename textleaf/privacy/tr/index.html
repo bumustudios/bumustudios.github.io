@@ -107,7 +107,7 @@
 <header>
   <h1>Gizlilik Politikası: TextLeaf</h1>
   <p class="lede">Android uygulaması, paket adı <code>com.bumustudios.textleaf</code></p>
-  <p class="dates"><span>Yürürlük tarihi: 23 Kasım 2026.</span> <span>Son güncelleme: 4 Aralık 2026.</span></p>
+  <p class="dates"><span>Yürürlük tarihi: 23 Kasım 2026.</span> <span>Son güncelleme: 29 Aralık 2026.</span></p>
 <p class="dates">Veri sorumlusu: Burak Gökgöz (BumuStudios), Türkiye · <a href="mailto:bumustudios@gmail.com">bumustudios@gmail.com</a></p>
 </header>
 
@@ -178,7 +178,7 @@ Player and App User Privacy Policy. Liftoff: Privacy Policy.</p>
 <h2>Kullanım istatistikleri ve çökme raporları: Google Firebase</h2>
 <p>Uygulamanın nasıl kullanıldığını görmek ve çökmeleri bulup gidermek için geliştirici Google Analytics for Firebase ve Firebase Crashlytics&#39;i
 ekledi. Google bunları geliştiricinin veri işleyeni olarak sunar. Yalnızca Google Play&#39;den dağıtılan sürümde etkindirler. Kendiliğinden
-topladıklarına ek olarak uygulama dört olay kaydeder. Yalnızca sayı ve neden kodu taşırlar; asla dosya adı, yol ya da belgeden metin taşımazlar;
+topladıklarına ek olarak uygulama yedi olay kaydeder. Yalnızca sayı ve neden kodu taşırlar; asla dosya adı, yol ya da belgeden metin taşımazlar;
 uygulama kullanıcı kimliği, kullanıcı özelliği, özel anahtar ya da günlük iletisi ayarlamaz:</p>
 <table>
 <thead>
@@ -192,8 +192,12 @@ uygulama kullanıcı kimliği, kullanıcı özelliği, özel anahtar ya da günl
 <td>sayfa sayısı bir aralık olarak (1, 2-5, 6-20, 21-100, 100+)</td>
 </tr>
 <tr>
+<td><code>edit_text_ok</code></td>
+<td>bir yazı düzenlemesinin uygulandığı: türü (değiştirildi, biçimi değişti, eklendi ya da silindi) ve yerine başka bir yazı tipi kullanılıp kullanılmadığı; asla yazının kendisi</td>
+</tr>
+<tr>
 <td><code>export_ok</code></td>
-<td>sayfa sayısı</td>
+<td>düzenleme sayısı ve bir aralık olarak sayfa sayısı</td>
 </tr>
 <tr>
 <td><code>export_fail</code></td>
@@ -202,6 +206,10 @@ uygulama kullanıcı kimliği, kullanıcı özelliği, özel anahtar ya da günl
 <tr>
 <td><code>draft_restore</code></td>
 <td>hiçbir şey</td>
+</tr>
+<tr>
+<td><code>ad_free_offer_view</code>, <code>ad_free_granted</code></td>
+<td>bir saat reklamsız kullanım teklifinin nerede gösterildiği ya da kullanıldığı</td>
 </tr>
 </tbody></table>
 <p>Kendiliğinden toplananlar: rastgele bir uygulama örneği kimliği; reklam kimliği (yalnızca rızanızın izin verdiği ölçüde); yaklaşık konum

@@ -720,7 +720,7 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/docleaf/es/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://bumustudios.github.io/docleaf/ar/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/es/"/>
@@ -730,7 +730,7 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/docleaf/pt/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://bumustudios.github.io/docleaf/ar/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/es/"/>
@@ -740,7 +740,7 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/docleaf/tr/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://bumustudios.github.io/docleaf/ar/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/es/"/>
@@ -750,27 +750,219 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/docleaf/guides/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/guides/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/guides/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/guides/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/guides/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/docleaf/guides/es/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/guides/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/guides/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/guides/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/guides/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/docleaf/guides/pt/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/guides/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/guides/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/guides/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/guides/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/docleaf/guides/tr/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/guides/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/guides/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/guides/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/guides/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/docleaf/guides/convert-confidential-pdf-to-word/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/guides/convert-confidential-pdf-to-word/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/guides/convert-confidential-pdf-to-word/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/guides/convert-confidential-pdf-to-word/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/guides/convert-confidential-pdf-to-word/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/guides/convert-confidential-pdf-to-word/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/docleaf/guides/convert-confidential-pdf-to-word/es/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/guides/convert-confidential-pdf-to-word/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/guides/convert-confidential-pdf-to-word/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/guides/convert-confidential-pdf-to-word/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/guides/convert-confidential-pdf-to-word/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/guides/convert-confidential-pdf-to-word/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/docleaf/guides/convert-confidential-pdf-to-word/pt/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/guides/convert-confidential-pdf-to-word/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/guides/convert-confidential-pdf-to-word/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/guides/convert-confidential-pdf-to-word/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/guides/convert-confidential-pdf-to-word/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/guides/convert-confidential-pdf-to-word/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/docleaf/guides/convert-confidential-pdf-to-word/tr/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/guides/convert-confidential-pdf-to-word/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/guides/convert-confidential-pdf-to-word/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/guides/convert-confidential-pdf-to-word/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/guides/convert-confidential-pdf-to-word/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/guides/convert-confidential-pdf-to-word/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/docleaf/guides/convert-pdf-to-word-offline/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/guides/convert-pdf-to-word-offline/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/guides/convert-pdf-to-word-offline/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/guides/convert-pdf-to-word-offline/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/guides/convert-pdf-to-word-offline/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/guides/convert-pdf-to-word-offline/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/docleaf/guides/convert-pdf-to-word-offline/es/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/guides/convert-pdf-to-word-offline/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/guides/convert-pdf-to-word-offline/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/guides/convert-pdf-to-word-offline/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/guides/convert-pdf-to-word-offline/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/guides/convert-pdf-to-word-offline/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/docleaf/guides/convert-pdf-to-word-offline/pt/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/guides/convert-pdf-to-word-offline/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/guides/convert-pdf-to-word-offline/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/guides/convert-pdf-to-word-offline/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/guides/convert-pdf-to-word-offline/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/guides/convert-pdf-to-word-offline/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/docleaf/guides/convert-pdf-to-word-offline/tr/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/guides/convert-pdf-to-word-offline/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/guides/convert-pdf-to-word-offline/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/guides/convert-pdf-to-word-offline/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/guides/convert-pdf-to-word-offline/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/guides/convert-pdf-to-word-offline/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/docleaf/guides/convert-scanned-pdf-to-word/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/guides/convert-scanned-pdf-to-word/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/guides/convert-scanned-pdf-to-word/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/guides/convert-scanned-pdf-to-word/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/guides/convert-scanned-pdf-to-word/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/guides/convert-scanned-pdf-to-word/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/docleaf/guides/convert-scanned-pdf-to-word/es/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/guides/convert-scanned-pdf-to-word/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/guides/convert-scanned-pdf-to-word/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/guides/convert-scanned-pdf-to-word/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/guides/convert-scanned-pdf-to-word/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/guides/convert-scanned-pdf-to-word/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/docleaf/guides/convert-scanned-pdf-to-word/pt/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/guides/convert-scanned-pdf-to-word/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/guides/convert-scanned-pdf-to-word/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/guides/convert-scanned-pdf-to-word/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/guides/convert-scanned-pdf-to-word/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/guides/convert-scanned-pdf-to-word/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/docleaf/guides/convert-scanned-pdf-to-word/tr/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/guides/convert-scanned-pdf-to-word/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/guides/convert-scanned-pdf-to-word/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/guides/convert-scanned-pdf-to-word/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/guides/convert-scanned-pdf-to-word/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/guides/convert-scanned-pdf-to-word/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/docleaf/guides/converted-word-file-looks-different/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/guides/converted-word-file-looks-different/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/guides/converted-word-file-looks-different/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/guides/converted-word-file-looks-different/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/guides/converted-word-file-looks-different/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/guides/converted-word-file-looks-different/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/docleaf/guides/converted-word-file-looks-different/es/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/guides/converted-word-file-looks-different/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/guides/converted-word-file-looks-different/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/guides/converted-word-file-looks-different/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/guides/converted-word-file-looks-different/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/guides/converted-word-file-looks-different/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/docleaf/guides/converted-word-file-looks-different/pt/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/guides/converted-word-file-looks-different/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/guides/converted-word-file-looks-different/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/guides/converted-word-file-looks-different/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/guides/converted-word-file-looks-different/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/guides/converted-word-file-looks-different/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/docleaf/guides/converted-word-file-looks-different/tr/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/guides/converted-word-file-looks-different/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/guides/converted-word-file-looks-different/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/guides/converted-word-file-looks-different/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/guides/converted-word-file-looks-different/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/guides/converted-word-file-looks-different/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/docleaf/guides/pdf-table-to-word/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/guides/pdf-table-to-word/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/guides/pdf-table-to-word/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/guides/pdf-table-to-word/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/guides/pdf-table-to-word/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/guides/pdf-table-to-word/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/docleaf/guides/pdf-table-to-word/es/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/guides/pdf-table-to-word/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/guides/pdf-table-to-word/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/guides/pdf-table-to-word/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/guides/pdf-table-to-word/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/guides/pdf-table-to-word/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/docleaf/guides/pdf-table-to-word/pt/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/guides/pdf-table-to-word/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/guides/pdf-table-to-word/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/guides/pdf-table-to-word/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/guides/pdf-table-to-word/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/guides/pdf-table-to-word/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/docleaf/guides/pdf-table-to-word/tr/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/docleaf/guides/pdf-table-to-word/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/docleaf/guides/pdf-table-to-word/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/docleaf/guides/pdf-table-to-word/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/docleaf/guides/pdf-table-to-word/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/docleaf/guides/pdf-table-to-word/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/docleaf/privacy/</loc>
@@ -1109,7 +1301,7 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/guides/es/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/guides/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/guides/pt/"/>
@@ -1118,7 +1310,7 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/guides/pt/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/guides/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/guides/pt/"/>
@@ -1127,7 +1319,7 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/guides/tr/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/guides/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/guides/pt/"/>

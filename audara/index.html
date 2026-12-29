@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audara: an audio ball game for blind and sighted players</title>
+<meta name="description" content="Audara is an audio game for Android that you play by listening: hear the ball, block it, throw it back. Full TalkBack support, works offline, no ads.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://bumustudios.github.io/audara/">
+<link rel="alternate" hreflang="en" href="https://bumustudios.github.io/audara/">
+<link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/audara/tr/">
+<link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/audara/">
+<link rel="icon" type="image/png" href="/audara/assets/icon-192.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "VideoGame", "name": "Audara", "alternateName": "Audara: Audio Ball Game", "applicationCategory": "GameApplication", "operatingSystem": "Android", "installUrl": "https://play.google.com/store/apps/details?id=com.bumustudios.audara", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Audara is an audio game for Android that you play by listening: hear the ball, block it, throw it back. Full TalkBack support, works offline, no ads.", "publisher": {"@type": "Organization", "name": "BumuStudios"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I play Audara without seeing the screen?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The ball's lane, speed and timing are in the sound, the menus are spoken, and TalkBack is fully supported."}}, {"@type": "Question", "name": "Do I need headphones?", "acceptedAnswer": {"@type": "Answer", "text": "No. The game works with headphones or with the phone speaker."}}, {"@type": "Question", "name": "Is Audara free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. There are no ads, and there is nothing to buy in this version."}}, {"@type": "Question", "name": "Can I play against other people?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. Online matches are not open. You play against 15 computer rivals."}}, {"@type": "Question", "name": "Does it work without internet?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Lessons, exercises and matches against the computer work offline."}}, {"@type": "Question", "name": "Which languages does the game speak?", "acceptedAnswer": {"@type": "Answer", "text": "English and Turkish. Speech, sound, vibration and pace can be adjusted."}}]}]}</script>
+<style>
+:root{--bg:#f6f6fb;--surface:#fff;--ink:#17172b;--ink-2:#53566c;--line:#e2e2ee;--accent:#7a4a00;--accent-soft:#fdebcf;--ok:#0f7a55}
+@media (prefers-color-scheme:dark){:root{--bg:#0f0f1a;--surface:#191928;--ink:#ececf6;--ink-2:#a7a9c1;--line:#2b2b42;--accent:#ffc56b;--accent-soft:#3a2a10;--ok:#5fd3a5}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;padding:0 16px 64px;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Noto Sans Arabic",sans-serif;-webkit-font-smoothing:antialiased}
+main,.top,footer{max-width:760px;margin:0 auto}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;padding:16px 0 8px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:var(--ink);text-decoration:none}
+.brand img{width:36px;height:36px;border-radius:9px}
+.langs{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:2px 12px;font-size:14px}
+.langs a{text-decoration:none;color:var(--ink-2)}.langs a:hover{text-decoration:underline}
+.langs [aria-current]{color:var(--ink);font-weight:700}
+.hero{display:grid;gap:24px;padding:24px 0 8px;align-items:center}
+h1{font-size:clamp(28px,6.4vw,42px);line-height:1.15;letter-spacing:-.02em;margin:0 0 14px}
+.lede{font-size:18px;color:var(--ink-2);margin:0 0 20px}
+.badge{display:inline-block;line-height:0}.badge img{height:72px;width:auto;margin-inline-start:-10px}
+.note{font-size:14px;color:var(--ink-2);margin:6px 0 0}
+.phone{justify-self:center;width:min(280px,72vw);height:auto;border-radius:22px;box-shadow:0 12px 40px rgba(14,107,103,.20)}
+h2{font-size:clamp(22px,4.6vw,28px);line-height:1.25;letter-spacing:-.01em;margin:48px 0 16px}
+.facts{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.facts li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.facts b{display:block;font-size:17px;margin-bottom:2px}
+.facts b::before{content:"\2713";color:var(--ok);margin-inline-end:8px}
+.facts span{color:var(--ink-2);font-size:15.5px}
+ol.steps{counter-reset:s;list-style:none;margin:0 0 20px;padding:0}
+ol.steps li{counter-increment:s;position:relative;padding-inline-start:44px;margin-bottom:14px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:700;display:grid;place-items:center;font-size:15px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0 0}
+.shots img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:var(--surface)}
+.faq{border-top:1px solid var(--line)}
+.faq div{border-bottom:1px solid var(--line);padding:4px 0 6px}
+.faq h3{font-size:17.5px;line-height:1.35;margin:14px 0 6px}
+.faq p{margin:0 0 10px;color:var(--ink-2)}
+.cta{margin-top:40px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 20px 16px;text-align:center}
+.cta p{margin:0 0 8px;font-weight:600}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-2)}
+footer p{margin:0 0 8px}
+footer .links{display:flex;flex-wrap:wrap;gap:4px 18px}
+@media (min-width:760px){.hero{grid-template-columns:1.25fr 1fr}.facts{grid-template-columns:1fr 1fr}.shots{max-width:560px}}
+.shots img:only-child{grid-column:1/-1;justify-self:center;max-width:280px}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Language"><a class="brand" href="/audara/"><img src="/audara/assets/icon-192.png" width="36" height="36" alt="">Audara</a>
+<ul class="langs"><li><a href="/audara/" hreflang="en" lang="en" aria-current="page">English</a></li><li><a href="/audara/tr/" hreflang="tr" lang="tr">Türkçe</a></li></ul></nav>
+<main id="main">
+<section class="hero"><div><h1>An audio ball game you play by listening</h1><p class="lede">In Audara a ringing ball comes toward your goal, and its lane, speed and timing are all in the sound. Stand in its way, block it, then throw it back at your rival. You never need to see the screen. It is made for blind and low-vision players first, and it is the same fair game for everyone else.</p>
+<a class="badge" href="https://play.google.com/store/apps/details?id=com.bumustudios.audara&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=landing&amp;utm_content=en"><img src="/assets/play-badge/badge-en.png" width="646" height="250" alt="Google Play"></a>
+<p class="note">Free on Google Play for Android. No ads, and nothing to buy in this version. The game speaks English and Turkish.</p></div></section>
+<section aria-labelledby="facts"><h2 id="facts">What is inside</h2><ul class="facts"><li><b>Play by ear</b><span>Touch a lane to stand there, touch again to throw. Everything you need is in the sound.</span></li><li><b>A lesson you play</b><span>The first lesson is played, not read. A guide lets you hear every sound of the game and what it means.</span></li><li><b>TalkBack and spoken menus</b><span>Full TalkBack support, and menus in the game's own voice.</span></li><li><b>Low vision</b><span>A plain, high contrast court can be switched on in Settings.</span></li><li><b>Courts and rivals</b><span>Five courts, each with its own sound, and 15 computer rivals with habits you can learn by ear.</span></li><li><b>Daily play</b><span>The Daily Ten, medals, a monthly season and three exercises that train your hearing for direction.</span></li><li><b>Offline</b><span>Play against the computer without an internet connection. Offline play sends no data anywhere.</span></li></ul></section>
+<section aria-labelledby="faq"><h2 id="faq">Questions</h2><details><summary>Can I play Audara without seeing the screen?</summary><p>Yes. The ball's lane, speed and timing are in the sound, the menus are spoken, and TalkBack is fully supported.</p></details><details><summary>Do I need headphones?</summary><p>No. The game works with headphones or with the phone speaker.</p></details><details><summary>Is Audara free?</summary><p>Yes. There are no ads, and there is nothing to buy in this version.</p></details><details><summary>Can I play against other people?</summary><p>Not yet. Online matches are not open. You play against 15 computer rivals.</p></details><details><summary>Does it work without internet?</summary><p>Yes. Lessons, exercises and matches against the computer work offline.</p></details><details><summary>Which languages does the game speak?</summary><p>English and Turkish. Speech, sound, vibration and pace can be adjusted.</p></details></section>
+<footer><p><a href="/audara/privacy/">Privacy policy</a> · BumuStudios · bumustudios@gmail.com</p>
+<p>Tell us how the game feels to you: every message is read.</p></footer>
+</main>
+</body>
+</html>

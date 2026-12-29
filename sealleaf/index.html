@@ -1,123 +1,73 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SealLeaf: PDF Password Protect for Android and iPhone</title>
-<meta name="description" content="Add a password to PDF files with AES-256 on your phone, remove it with the password you know, and check how any PDF is protected. No upload, no account.">
+<title>Password protect a PDF on your phone, no upload: SealLeaf</title>
+<meta name="description" content="SealLeaf adds a password to PDF files with AES-256 on your Android phone, removes it with the password you know, and shows how any PDF is protected. Nothing is uploaded.">
 <meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://bumustudios.github.io/sealleaf/">
+<link rel="alternate" hreflang="en" href="https://bumustudios.github.io/sealleaf/">
+<link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/sealleaf/tr/">
+<link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/sealleaf/">
+<link rel="icon" type="image/png" href="/sealleaf/assets/icon-192.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "SealLeaf", "alternateName": "PDF Password Protect: SealLeaf", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Android", "installUrl": "https://play.google.com/store/apps/details?id=com.bumustudios.sealleaf", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "SealLeaf adds a password to PDF files with AES-256 on your Android phone, removes it with the password you know, and shows how any PDF is protected. Nothing is uploaded.", "publisher": {"@type": "Organization", "name": "BumuStudios"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is SealLeaf free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with ads. A one-time purchase removes the ads, and one short optional ad gives an hour without ads."}}, {"@type": "Question", "name": "Which encryption does SealLeaf use?", "acceptedAnswer": {"@type": "Answer", "text": "AES-256, the PDF standard's security handler revision 6. The file opens in any PDF reader that asks for the password."}}, {"@type": "Question", "name": "Can SealLeaf open a PDF whose password I forgot?", "acceptedAnswer": {"@type": "Answer", "text": "No. SealLeaf removes a password only when you type it. It has no recovery, guessing or bypass function."}}, {"@type": "Question", "name": "Are my files uploaded?", "acceptedAnswer": {"@type": "Answer", "text": "No. Files and passwords are handled on your phone. There is no account and no server."}}, {"@type": "Question", "name": "Can I stop people from printing or copying my PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Turn on Limit what readers can do, switch off printing, copying or editing, and optionally set a separate permissions password. Most PDF apps respect these settings."}}, {"@type": "Question", "name": "Does SealLeaf remember my passwords?", "acceptedAnswer": {"@type": "Answer", "text": "Only if you choose Remember. Then the password is kept in the phone's secure keystore until you forget it in Settings."}}]}]}</script>
 <style>
-  :root {
-    --bg: #ffffff;
-    --surface: #f4f6f8;
-    --surface-strong: #e9eef2;
-    --text: #14181c;
-    --muted: #55606a;
-    --rule: #d9e0e6;
-    --accent: #2944c2;
-    --accent-soft: #e6ecff;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #111417;
-      --surface: #191d21;
-      --surface-strong: #22282d;
-      --text: #e8ecef;
-      --muted: #a3adb6;
-      --rule: #2c3338;
-      --accent: #a9bbff;
-      --accent-soft: #1b2350;
-    }
-  }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-  body {
-    margin: 0;
-    padding: 1.75rem 1.15rem 4rem;
-    background: var(--bg);
-    color: var(--text);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    font-size: 17px;
-    line-height: 1.65;
-    -webkit-font-smoothing: antialiased;
-  }
-  main { max-width: 44rem; margin: 0 auto; }
-  header { border-bottom: 1px solid var(--rule); padding-bottom: 1.25rem; margin-bottom: 1.5rem; }
-  h1 { font-size: 1.85rem; line-height: 1.25; margin: 0 0 .4rem; letter-spacing: -.02em; }
-  h2 {
-    font-size: 1.2rem; line-height: 1.3; margin: 2.4rem 0 .7rem;
-    letter-spacing: -.01em; padding-top: .2rem;
-  }
-  h3 { font-size: 1rem; margin: 1.6rem 0 .4rem; }
-  p, ul, ol { margin: 0 0 1rem; }
-  ul, ol { padding-left: 1.35rem; }
-  li { margin-bottom: .45rem; }
-  a { color: var(--accent); text-overflow: ellipsis; overflow-wrap: break-word; }
-  a:hover { text-decoration: none; }
-  .lede { font-size: 1.05rem; color: var(--muted); margin-bottom: 0; }
-  .dates { font-size: .9rem; color: var(--muted); margin: .9rem 0 0; }
-  .dates span { white-space: nowrap; }
-  .callout {
-    background: var(--accent-soft);
-    border-left: 3px solid var(--accent);
-    border-radius: 0 8px 8px 0;
-    padding: 1rem 1.15rem .35rem;
-    margin: 1.5rem 0 2rem;
-  }
-  .callout p:last-child { margin-bottom: .65rem; }
-  .callout strong { font-weight: 650; }
-  .card {
-    background: var(--surface);
-    border: 1px solid var(--rule);
-    border-radius: 10px;
-    padding: 1rem 1.15rem .3rem;
-    margin: 1.1rem 0 1.4rem;
-  }
-  .card p:last-child, .card ul:last-child { margin-bottom: 1rem; }
-  code {
-    background: var(--surface-strong);
-    padding: .12em .38em;
-    border-radius: 4px;
-    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-    font-size: .88em;
-  }
-  .table-wrap { overflow-x: auto; margin: 1rem 0 1.4rem; }
-  table { border-collapse: collapse; width: 100%; min-width: 30rem; font-size: .95rem; }
-  th, td { text-align: left; padding: .6rem .7rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
-  th { font-weight: 650; background: var(--surface); }
-  .lang { font-size: .93rem; margin: 0 0 1.5rem; }
-  .lang .sep { color: var(--muted); margin: 0 .45rem; }
-  footer {
-    margin-top: 3rem; padding-top: 1.25rem;
-    border-top: 1px solid var(--rule);
-    font-size: .88rem; color: var(--muted);
-  }
-  @media (min-width: 40rem) {
-    body { padding: 3rem 2rem 5rem; font-size: 18px; }
-    h1 { font-size: 2.25rem; }
-  }
+:root{--bg:#f6f6fb;--surface:#fff;--ink:#17172b;--ink-2:#53566c;--line:#e2e2ee;--accent:#2944c2;--accent-soft:#e6ecff;--ok:#0f7a55}
+@media (prefers-color-scheme:dark){:root{--bg:#0f0f1a;--surface:#191928;--ink:#ececf6;--ink-2:#a7a9c1;--line:#2b2b42;--accent:#a9bbff;--accent-soft:#1b2350;--ok:#5fd3a5}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;padding:0 16px 64px;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Noto Sans Arabic",sans-serif;-webkit-font-smoothing:antialiased}
+main,.top,footer{max-width:760px;margin:0 auto}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;padding:16px 0 8px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:var(--ink);text-decoration:none}
+.brand img{width:36px;height:36px;border-radius:9px}
+.langs{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:2px 12px;font-size:14px}
+.langs a{text-decoration:none;color:var(--ink-2)}.langs a:hover{text-decoration:underline}
+.langs [aria-current]{color:var(--ink);font-weight:700}
+.hero{display:grid;gap:24px;padding:24px 0 8px;align-items:center}
+h1{font-size:clamp(28px,6.4vw,42px);line-height:1.15;letter-spacing:-.02em;margin:0 0 14px}
+.lede{font-size:18px;color:var(--ink-2);margin:0 0 20px}
+.badge{display:inline-block;line-height:0}.badge img{height:72px;width:auto;margin-inline-start:-10px}
+.note{font-size:14px;color:var(--ink-2);margin:6px 0 0}
+.phone{justify-self:center;width:min(280px,72vw);height:auto;border-radius:22px;box-shadow:0 12px 40px rgba(14,107,103,.20)}
+h2{font-size:clamp(22px,4.6vw,28px);line-height:1.25;letter-spacing:-.01em;margin:48px 0 16px}
+.facts{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.facts li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.facts b{display:block;font-size:17px;margin-bottom:2px}
+.facts b::before{content:"\2713";color:var(--ok);margin-inline-end:8px}
+.facts span{color:var(--ink-2);font-size:15.5px}
+ol.steps{counter-reset:s;list-style:none;margin:0 0 20px;padding:0}
+ol.steps li{counter-increment:s;position:relative;padding-inline-start:44px;margin-bottom:14px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:700;display:grid;place-items:center;font-size:15px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0 0}
+.shots img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:var(--surface)}
+.faq{border-top:1px solid var(--line)}
+.faq div{border-bottom:1px solid var(--line);padding:4px 0 6px}
+.faq h3{font-size:17.5px;line-height:1.35;margin:14px 0 6px}
+.faq p{margin:0 0 10px;color:var(--ink-2)}
+.cta{margin-top:40px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 20px 16px;text-align:center}
+.cta p{margin:0 0 8px;font-weight:600}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-2)}
+footer p{margin:0 0 8px}
+footer .links{display:flex;flex-wrap:wrap;gap:4px 18px}
+@media (min-width:760px){.hero{grid-template-columns:1.25fr 1fr}.facts{grid-template-columns:1fr 1fr}.shots{max-width:560px}}
+.shots img:only-child{grid-column:1/-1;justify-self:center;max-width:280px}
 </style>
 </head>
 <body>
-<main>
-<header>
-<p><a href="/">BumuStudios</a> · <a href="privacy/">Privacy policy</a></p>
-<h1>SealLeaf: PDF Password Protect</h1>
-<p>Add a password to PDF files with AES-256, on your phone. Remove it with the password you know. Check how any PDF is protected.</p>
-<p><a href="https://play.google.com/store/apps/details?id=com.bumustudios.sealleaf">Get it on Google Play</a> · <a href="https://apps.apple.com/app/id6846132414">Download on the App Store</a></p>
-</header>
-<h2>What it does</h2>
-<ul>
-<li><strong>Add a password</strong> to one PDF or several at once, with AES-256 encryption. A strength meter and show/hide help you type it right.</li>
-<li><strong>Limit what readers can do</strong>: switch off printing, copying or editing, with a separate permissions password.</li>
-<li><strong>Remove a password</strong> from your own file when you type it. SealLeaf cannot recover, guess or bypass a password you do not know.</li>
-<li><strong>Check a PDF</strong>: does it need a password, which encryption (AES 256-bit, AES 128-bit, RC4), what may readers do. No password needed.</li>
-<li><strong>Private</strong>: no account, no upload, no watermark. Passwords are kept only if you choose Remember, in the phone's secure keystore.</li>
-</ul>
-<h2>Questions</h2>
-<h3>Is SealLeaf free?</h3><p>Yes, with ads. On Android a one-time purchase removes the ads; on both platforms one short optional ad gives an hour without ads.</p><h3>Which encryption does SealLeaf use?</h3><p>AES-256, the PDF standard's security handler revision 6. The file opens in any PDF reader that asks for the password.</p><h3>Can SealLeaf open a PDF whose password I forgot?</h3><p>No. SealLeaf removes a password only when you type it. It has no recovery, guessing or bypass function.</p><h3>Are my files uploaded?</h3><p>No. Files and passwords are handled on your phone. There is no account and no server.</p><h3>Can I stop people from printing or copying my PDF?</h3><p>Yes. Turn on Limit what readers can do, switch off printing, copying or editing, and optionally set a separate permissions password. Most PDF apps respect these settings.</p>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "SealLeaf", "alternateName": "PDF Password Protect: SealLeaf", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Android, iOS", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "BumuStudios"}, "description": "Add a password to PDF files with AES-256 on your phone, remove it with the password you know, and check how any PDF is protected."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is SealLeaf free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with ads. On Android a one-time purchase removes the ads; on both platforms one short optional ad gives an hour without ads."}}, {"@type": "Question", "name": "Which encryption does SealLeaf use?", "acceptedAnswer": {"@type": "Answer", "text": "AES-256, the PDF standard's security handler revision 6. The file opens in any PDF reader that asks for the password."}}, {"@type": "Question", "name": "Can SealLeaf open a PDF whose password I forgot?", "acceptedAnswer": {"@type": "Answer", "text": "No. SealLeaf removes a password only when you type it. It has no recovery, guessing or bypass function."}}, {"@type": "Question", "name": "Are my files uploaded?", "acceptedAnswer": {"@type": "Answer", "text": "No. Files and passwords are handled on your phone. There is no account and no server."}}, {"@type": "Question", "name": "Can I stop people from printing or copying my PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Turn on Limit what readers can do, switch off printing, copying or editing, and optionally set a separate permissions password. Most PDF apps respect these settings."}}]}]}</script>
-<footer><p>BumuStudios · <a href="mailto:bumustudios@gmail.com">bumustudios@gmail.com</a> · <a href="https://bumustudios.github.io/">bumustudios.github.io</a></p></footer>
+<nav class="top" aria-label="Language"><a class="brand" href="/sealleaf/"><img src="/sealleaf/assets/icon-192.png" width="36" height="36" alt="">SealLeaf</a>
+<ul class="langs"><li><a href="/sealleaf/" hreflang="en" lang="en" aria-current="page">English</a></li><li><a href="/sealleaf/tr/" hreflang="tr" lang="tr">Türkçe</a></li></ul></nav>
+<main id="main">
+<section class="hero"><div><h1>Put a password on a PDF, on your phone</h1><p class="lede">SealLeaf encrypts PDF files with AES-256, one at a time or several at once. It removes a password when you type it, and it shows how any PDF is protected. Everything happens on your phone: the file and the password are never uploaded, and no account is needed.</p>
+<a class="badge" href="https://play.google.com/store/apps/details?id=com.bumustudios.sealleaf&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=landing&amp;utm_content=en"><img src="/assets/play-badge/badge-en.png" width="646" height="250" alt="Google Play"></a>
+<p class="note">Free on Google Play for Android 7.0 or newer. The app shows ads; a one-time purchase removes them. No subscription. The iPhone version is not in the App Store yet.</p></div></section>
+<section aria-labelledby="facts"><h2 id="facts">What it does</h2><ul class="facts"><li><b>Add a password</b><span>Protect one PDF or several at once with the same password, with AES-256 encryption.</span></li><li><b>Works in other readers</b><span>The file opens in any PDF reader that asks for the password.</span></li><li><b>Limit what readers can do</b><span>Switch off printing, copying or editing, with a separate permissions password.</span></li><li><b>Remove a password</b><span>Type the current password and save a copy without it.</span></li><li><b>Check a PDF</b><span>See whether it needs a password, which encryption it uses and what readers may do.</span></li><li><b>Your original stays</b><span>The protected copy is a new PDF in Documents/SealLeaf.</span></li><li><b>Nothing is uploaded</b><span>The PDF and the password stay on your phone. No account, no watermark.</span></li></ul></section>
+<section aria-labelledby="faq"><h2 id="faq">Questions</h2><details><summary>Is SealLeaf free?</summary><p>Yes, with ads. A one-time purchase removes the ads, and one short optional ad gives an hour without ads.</p></details><details><summary>Which encryption does SealLeaf use?</summary><p>AES-256, the PDF standard's security handler revision 6. The file opens in any PDF reader that asks for the password.</p></details><details><summary>Can SealLeaf open a PDF whose password I forgot?</summary><p>No. SealLeaf removes a password only when you type it. It has no recovery, guessing or bypass function.</p></details><details><summary>Are my files uploaded?</summary><p>No. Files and passwords are handled on your phone. There is no account and no server.</p></details><details><summary>Can I stop people from printing or copying my PDF?</summary><p>Yes. Turn on Limit what readers can do, switch off printing, copying or editing, and optionally set a separate permissions password. Most PDF apps respect these settings.</p></details><details><summary>Does SealLeaf remember my passwords?</summary><p>Only if you choose Remember. Then the password is kept in the phone's secure keystore until you forget it in Settings.</p></details></section>
+<footer><p><a href="/sealleaf/privacy/">Privacy policy</a> · BumuStudios · bumustudios@gmail.com</p>
+<p>A lost password cannot be recovered. Keep a copy of the original file.</p></footer>
 </main>
 </body>
 </html>

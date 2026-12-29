@@ -104,6 +104,26 @@ Pages:
 - Same page in [Türkçe](https://bumustudios.github.io/cellleaf/tr/)
 - [CellLeaf privacy policy](https://bumustudios.github.io/cellleaf/privacy/)
 
+## SealLeaf (Android)
+
+SealLeaf (PDF Password Protect: SealLeaf) adds a password to PDF files on the phone, removes a password the user knows, and shows how a PDF is protected.
+
+- Adds an open password with AES-256 (PDF security handler revision 6), to one PDF or several at once.
+- Can switch off printing, copying or editing, with a separate permissions password.
+- Removes a password only when the user types it; it cannot recover, guess or bypass an unknown password.
+- Checks a PDF without a password: is one needed, which encryption (AES-256, AES-128, RC4), what readers may do.
+- The original file is not changed; the protected copy is saved in Documents/SealLeaf and opens in other PDF readers.
+- PDFs and passwords stay on the phone. No account, no watermark. The internet is used for ads, the purchase, updates, usage statistics and crash reports.
+- Free with ads; a one-time purchase removes them. No subscription.
+- Requires Android 7.0 or newer.
+- Google Play: https://play.google.com/store/apps/details?id=com.bumustudios.sealleaf
+
+Pages:
+
+- [SealLeaf: how it works and FAQ (English)](https://bumustudios.github.io/sealleaf/)
+- Same page in [Türkçe](https://bumustudios.github.io/sealleaf/tr/)
+- [SealLeaf privacy policy](https://bumustudios.github.io/sealleaf/privacy/)
+
 ## Batch Photo (Android)
 
 Batch Photo (Batch Photo Resizer & Renamer) is a bulk photo resizer, image compressor, converter and batch renamer in one Android app.
@@ -124,6 +144,24 @@ Pages:
 - [Batch Photo: how it works and FAQ (English)](https://bumustudios.github.io/batchphoto/)
 - Same page in [Türkçe](https://bumustudios.github.io/batchphoto/tr/)
 - [Batch Photo privacy policy](https://bumustudios.github.io/batchphoto/privacy/)
+
+## Audara (Android)
+
+Audara (Audara: Audio Ball Game) is an audio game for blind, low-vision and sighted players. A ringing ball comes toward the player's goal; its lane, speed and timing are in the sound. The player blocks it and throws it back.
+
+- Playable without seeing the screen: full TalkBack support and spoken menus.
+- A plain high contrast court for low vision can be switched on in Settings.
+- Five courts, 15 computer rivals, the Daily Ten, medals, a monthly season and three exercises for hearing direction.
+- Works with headphones or the phone speaker; speech, sound, vibration and pace can be adjusted.
+- Works offline. No ads, and nothing to buy in this version. Online matches against other people are not open yet.
+- Game languages: English and Turkish.
+- Google Play: https://play.google.com/store/apps/details?id=com.bumustudios.audara
+
+Pages:
+
+- [Audara: how to play and FAQ (English)](https://bumustudios.github.io/audara/)
+- Same page in [Türkçe](https://bumustudios.github.io/audara/tr/)
+- [Audara privacy policy](https://bumustudios.github.io/audara/privacy/)
 
 ## Tabula Domino (Android)
 

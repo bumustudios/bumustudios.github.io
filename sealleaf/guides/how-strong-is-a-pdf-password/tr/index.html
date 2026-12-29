@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDF şifresi kırılır mı? AES-256 ve kısa şifre</title>
+<meta name="description" content="Doğum tarihi ya da 1234 ile şifrelenmiş bir PDF, AES-256 olsa da güvenli değildir. Kaç karakter gerekir, dosyanın şifrelemesi Android&#x27;de nasıl görülür?">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://bumustudios.github.io/sealleaf/guides/how-strong-is-a-pdf-password/tr/">
+<link rel="alternate" hreflang="en" href="https://bumustudios.github.io/sealleaf/guides/how-strong-is-a-pdf-password/">
+<link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/sealleaf/guides/how-strong-is-a-pdf-password/tr/">
+<link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/sealleaf/guides/how-strong-is-a-pdf-password/">
+<link rel="icon" type="image/png" href="/sealleaf/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/sealleaf/assets/icon-192.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="BumuStudios">
+<meta property="og:title" content="PDF şifresi kırılır mı? AES-256 ve kısa şifre">
+<meta property="og:description" content="Doğum tarihi ya da 1234 ile şifrelenmiş bir PDF, AES-256 olsa da güvenli değildir. Kaç karakter gerekir, dosyanın şifrelemesi Android&#x27;de nasıl görülür?">
+<meta property="og:url" content="https://bumustudios.github.io/sealleaf/guides/how-strong-is-a-pdf-password/tr/">
+<meta property="og:image" content="https://bumustudios.github.io/sealleaf/assets/icon-512.png">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="google-play-app" content="app-id=com.bumustudios.sealleaf">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "HowTo",
+   "@id": "https://bumustudios.github.io/sealleaf/guides/how-strong-is-a-pdf-password/tr/#howto",
+   "name": "PDF şifresi kırılabilir mi, ne kadar uzun olmalı?",
+   "description": "Kısa ya da tahmin edilebilir bir şifre kırılabilir, AES-256 da bunu değiştirmez: dosyayı ele geçiren kişi bilgisayarda sınırsız deneme yapar. Birbiriyle ilgisiz birkaç kelime ya da en az 15 karakter kullanın. Android'de SealLeaf, Şifre ekle ekranında şifrenin gücünü yazarken gösterir; PDF'i incele ise bir dosyanın hangi şifrelemeyi kullandığını söyler.",
+   "inLanguage": "tr",
+   "dateModified": "2026-12-29",
+   "tool": {
+    "@type": "HowToTool",
+    "name": "SealLeaf"
+   },
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "text": "Sizinle ve birbiriyle ilgisi olmayan altı kelime seçin. Türkçe harf içermesinler: kiraz tabela motor yelken bulut kemer gibi. Bu örneği kullanmayın, kendinizinkini bulun."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "text": "SealLeaf'te Şifre ekle'ye dokunup PDF'i seçin ve kelimeleri aralarında boşlukla yazın."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "text": "Güç satırı güçlü diyene kadar devam edin."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "text": "PDF'i koru'ya dokunun, kelimeleri şifre yöneticinize kaydedin."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "text": "Eski bir dosya için PDF'i incele'yi açıp Şifreleme satırına bakın. RC4 eski ve zayıftır; SealLeaf AES 256 bit yazar."
+    }
+   ],
+   "totalTime": "PT2M"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://bumustudios.github.io/sealleaf/guides/how-strong-is-a-pdf-password/tr/#faq",
+   "inLanguage": "tr",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Altı haneli PIN yeterli mi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. Banka kartı birkaç yanlış denemede kapanır, dosya kapanmaz. Bir bilgisayar bir milyon olasılığın hepsini deneyebilir."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Şifre olarak TC kimlik numarası kullanılır mı?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Kullanmayın. Numaranızı bilen çok kurum ve kişi var, üstelik yalnızca rakamlardan oluşuyor."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "RC4 128 bit yazıyor, ne yapmalıyım?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Bu eski bir yöntem. Şifreyi biliyorsanız SealLeaf'te kaldırıp yeniden ekleyin; yeni kopya AES 256 bit olur."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Uzun ve rastgele bir şifre de kırılır mı?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Bugün bilinen yöntemlerle hayır. Geriye şifrenin başka yoldan ele geçmesi kalır, örneğin aynı e-postada gönderilmesi."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "BumuStudios",
+     "item": "https://bumustudios.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "SealLeaf",
+     "item": "https://bumustudios.github.io/sealleaf/tr/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Rehberler",
+     "item": "https://bumustudios.github.io/sealleaf/guides/tr/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "PDF şifresi kırılabilir mi, ne kadar uzun olmalı?",
+     "item": "https://bumustudios.github.io/sealleaf/guides/how-strong-is-a-pdf-password/tr/"
+    }
+   ]
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://bumustudios.github.io/sealleaf/#app",
+   "name": "SealLeaf",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Android 7.0 or later",
+   "url": "https://bumustudios.github.io/sealleaf/tr/",
+   "installUrl": "https://play.google.com/store/apps/details?id=com.bumustudios.sealleaf",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "BumuStudios",
+    "url": "https://bumustudios.github.io/"
+   }
+  }
+ ]
+}
+</script>
+<style>
+:root{--bg:#f6f6fb;--surface:#fff;--ink:#17172b;--ink-2:#53566c;--line:#e2e2ee;--accent:#2944c2;--accent-soft:#e6ecff;--ok:#0f7a55}
+@media (prefers-color-scheme:dark){:root{--bg:#0f0f1a;--surface:#191928;--ink:#ececf6;--ink-2:#a7a9c1;--line:#2b2b42;--accent:#a9bbff;--accent-soft:#1b2350;--ok:#5fd3a5}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;padding:0 16px 64px;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Noto Sans Arabic",sans-serif;-webkit-font-smoothing:antialiased}
+main,.top,footer{max-width:760px;margin:0 auto}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;padding:16px 0 8px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:var(--ink);text-decoration:none}
+.brand img{width:36px;height:36px;border-radius:9px}
+.langs{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:2px 12px;font-size:14px}
+.langs a{text-decoration:none;color:var(--ink-2)}.langs a:hover{text-decoration:underline}
+.langs [aria-current]{color:var(--ink);font-weight:700}
+.hero{display:grid;gap:24px;padding:24px 0 8px;align-items:center}
+h1{font-size:clamp(28px,6.4vw,42px);line-height:1.15;letter-spacing:-.02em;margin:0 0 14px}
+.lede{font-size:18px;color:var(--ink-2);margin:0 0 20px}
+.badge{display:inline-block;line-height:0}.badge img{height:72px;width:auto;margin-inline-start:-10px}
+.note{font-size:14px;color:var(--ink-2);margin:6px 0 0}
+.phone{justify-self:center;width:min(280px,72vw);height:auto;border-radius:22px;box-shadow:0 12px 40px rgba(30,50,140,.2)}
+h2{font-size:clamp(22px,4.6vw,28px);line-height:1.25;letter-spacing:-.01em;margin:48px 0 16px}
+.facts{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.facts li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.facts b{display:block;font-size:17px;margin-bottom:2px}
+.facts b::before{content:"\2713";color:var(--ok);margin-inline-end:8px}
+.facts span{color:var(--ink-2);font-size:15.5px}
+ol.steps{counter-reset:s;list-style:none;margin:0 0 20px;padding:0}
+ol.steps li{counter-increment:s;position:relative;padding-inline-start:44px;margin-bottom:14px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:700;display:grid;place-items:center;font-size:15px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0 0}
+.shots img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:var(--surface)}
+.faq{border-top:1px solid var(--line)}
+.faq div{border-bottom:1px solid var(--line);padding:4px 0 6px}
+.faq h3{font-size:17.5px;line-height:1.35;margin:14px 0 6px}
+.faq p{margin:0 0 10px;color:var(--ink-2)}
+.cta{margin-top:40px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 20px 16px;text-align:center}
+.cta p{margin:0 0 8px;font-weight:600}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-2)}
+footer p{margin:0 0 8px}
+footer .links{display:flex;flex-wrap:wrap;gap:4px 18px}
+@media (min-width:760px){.hero{grid-template-columns:1.25fr 1fr}.facts{grid-template-columns:1fr 1fr}.shots{max-width:560px}}
+
+.crumbs{font-size:14px;color:var(--ink-2);margin:8px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:2px 6px}
+.crumbs li:not(:last-child)::after{content:"\203A";margin-inline-start:6px}
+.crumbs a{color:var(--ink-2)}
+.answer{background:var(--surface);border:1px solid var(--line);border-inline-start:4px solid var(--accent);border-radius:12px;padding:14px 18px;margin:0 0 8px}
+.answer h2{font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-2);margin:0 0 6px}
+.answer p{margin:0}
+ul.plain{margin:0 0 12px;padding-inline-start:22px}ul.plain li{margin-bottom:8px}
+.glance{background:var(--accent-soft);border-radius:14px;padding:16px 18px;margin-top:40px}
+.glance h2{margin:0 0 8px;font-size:20px}
+.glance ul{margin:0 0 6px;padding-inline-start:20px}
+.glance p{margin:4px 0 0;font-size:15px}
+.related ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.related li a{display:block;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 14px;text-decoration:none}
+.related li a:hover{text-decoration:underline}
+.shotnote{font-size:14px;color:var(--ink-2);margin:6px 0 0}
+.lede{margin-bottom:12px}
+.applist h2{font-size:22px;margin:36px 0 10px}
+.applist p{margin:0 0 8px;color:var(--ink-2)}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Dil">
+<a class="brand" href="/sealleaf/tr/"><img src="/sealleaf/assets/icon-192.png" width="36" height="36" alt="">SealLeaf</a>
+<ul class="langs">
+<li><a href="/sealleaf/guides/how-strong-is-a-pdf-password/" hreflang="en" lang="en">English</a></li>
+<li><a href="/sealleaf/guides/how-strong-is-a-pdf-password/tr/" hreflang="tr" lang="tr" aria-current="page">Türkçe</a></li>
+</ul>
+</nav>
+<main id="main">
+<ol class="crumbs"><li><a href="/">BumuStudios</a></li><li><a href="/sealleaf/tr/">SealLeaf</a></li><li><a href="/sealleaf/guides/tr/">Rehberler</a></li></ol>
+<h1 style="margin-top:14px">PDF şifresi kırılabilir mi, ne kadar uzun olmalı?</h1>
+<section class="answer" aria-labelledby="answer">
+<h2 id="answer">Kısa cevap</h2>
+<p>Kısa ya da tahmin edilebilir bir şifre kırılabilir, AES-256 da bunu değiştirmez: dosyayı ele geçiren kişi bilgisayarda sınırsız deneme yapar. Birbiriyle ilgisiz birkaç kelime ya da en az 15 karakter kullanın. Android'de SealLeaf, <b>Şifre ekle</b> ekranında şifrenin gücünü yazarken gösterir; <b>PDF'i incele</b> ise bir dosyanın hangi şifrelemeyi kullandığını söyler.</p>
+</section>
+<a class="badge" href="https://play.google.com/store/apps/details?id=com.bumustudios.sealleaf&amp;hl=tr&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=how-strong-is-a-pdf-password&amp;utm_content=tr&amp;referrer=utm_source%3Dbumustudios_site%26utm_medium%3Dweb%26utm_campaign%3Dhow-strong-is-a-pdf-password%26utm_content%3Dtr"><img src="/assets/play-badge/badge-tr.png" width="646" height="250" alt="Google Play&#x27;den alın"></a>
+<p class="note">Android 7.0 ve üzeri için Google Play&#x27;de ücretsiz. Uygulama reklam gösterir; tek seferlik satın alma reklamları kaldırır. Abonelik yok.</p>
+
+<section aria-labelledby="steps">
+<h2 id="steps">Adım adım</h2>
+<ol class="steps">
+<li>Sizinle ve birbiriyle ilgisi olmayan altı kelime seçin. Türkçe harf içermesinler: kiraz tabela motor yelken bulut kemer gibi. Bu örneği kullanmayın, kendinizinkini bulun.</li>
+<li>SealLeaf'te <b>Şifre ekle</b>'ye dokunup PDF'i seçin ve kelimeleri aralarında boşlukla yazın.</li>
+<li><b>Güç</b> satırı <b>güçlü</b> diyene kadar devam edin.</li>
+<li><b>PDF'i koru</b>'ya dokunun, kelimeleri şifre yöneticinize kaydedin.</li>
+<li>Eski bir dosya için <b>PDF'i incele</b>'yi açıp <b>Şifreleme</b> satırına bakın. RC4 eski ve zayıftır; SealLeaf AES 256 bit yazar.</li>
+</ol>
+
+
+</section>
+<section aria-labelledby="numbers">
+<h2 id="numbers">Denenecek kaç şifre var?</h2>
+<ul class="plain">
+<li>4 rakam: 10.000</li>
+<li>100 yıldaki bütün doğum tarihleri: yaklaşık 36.500</li>
+<li>6 rakam: 1.000.000</li>
+<li>Rastgele 8 küçük harf (İngiliz alfabesi): yaklaşık 209 milyar</li>
+<li>7.776 kelimelik listeden rastgele 4 kelime: yaklaşık 3,7 katrilyon</li>
+<li>Aynı listeden 6 kelime: 2'nin yanında 23 basamak daha olan bir sayı</li>
+</ul>
+</section>
+<section aria-labelledby="sources">
+<h2 id="sources">Kontrol edildi</h2>
+<p>SealLeaf 1.0.2 (Android) ile 29 Aralık 2026'da karşılaştırıldı.</p>
+<ul class="plain">
+<li><a href="https://pages.nist.gov/800-63-4/sp800-63b/passwords/">NIST SP 800-63B: şifrede en önemli etken uzunluktur (İngilizce)</a></li>
+<li><a href="https://pikepdf.readthedocs.io/en/stable/topics/security.html">pikepdf kılavuzu: dosyada sınırsız deneme yapılabilir (İngilizce)</a></li>
+<li><a href="https://qpdf.readthedocs.io/en/stable/encryption.html">qpdf kılavuzu: 40 bit şifreleme neden güvenli değil (İngilizce)</a></li>
+<li><a href="https://www.eff.org/dice">EFF: zarla rastgele parola, en az altı kelime (İngilizce)</a></li>
+</ul>
+</section>
+<section aria-labelledby="tips">
+<h2 id="tips">Bilmekte fayda var</h2>
+<ul class="plain">
+<li>Kelimeleri zar ya da şifre yöneticisi seçsin. İnsanın aklına ilk gelen kelimeler daha kolay tahmin edilir.</li>
+<li>Harf yerine simge koymak (s1fre, p@rola) az şey katar, uzatmak çok şey katar.</li>
+<li>ABD standart kurumu NIST, bir hesabı yalnızca şifre koruyorsa en az 15 karakter ister. PDF'te de şifreden başka koruma yoktur.</li>
+</ul>
+</section>
+
+<section aria-labelledby="limits">
+<h2 id="limits">Uygulamanın yapamadıkları</h2>
+<ul class="plain">
+<li>Güç göstergesi uzunluğa ve karakter türlerine bakar, sizi tanımaz: 12.05.1990 için iyi der, oysa doğum tarihi çabuk bulunur.</li>
+<li>SealLeaf 4 karakterden itibaren her şifreyi kabul eder; uyarır ama engellemez.</li>
+<li>Yanlış denemeden sonra kilitlenme olmaz. PDF bir dosyadır, denemeleri sayamaz.</li>
+</ul>
+</section>
+
+<section aria-labelledby="faq">
+<h2 id="faq">Sorular</h2>
+<div class="faq">
+<div><h3>Altı haneli PIN yeterli mi?</h3><p>Hayır. Banka kartı birkaç yanlış denemede kapanır, dosya kapanmaz. Bir bilgisayar bir milyon olasılığın hepsini deneyebilir.</p></div>
+<div><h3>Şifre olarak TC kimlik numarası kullanılır mı?</h3><p>Kullanmayın. Numaranızı bilen çok kurum ve kişi var, üstelik yalnızca rakamlardan oluşuyor.</p></div>
+<div><h3>RC4 128 bit yazıyor, ne yapmalıyım?</h3><p>Bu eski bir yöntem. Şifreyi biliyorsanız SealLeaf&#x27;te kaldırıp yeniden ekleyin; yeni kopya AES 256 bit olur.</p></div>
+<div><h3>Uzun ve rastgele bir şifre de kırılır mı?</h3><p>Bugün bilinen yöntemlerle hayır. Geriye şifrenin başka yoldan ele geçmesi kalır, örneğin aynı e-postada gönderilmesi.</p></div>
+</div>
+</section>
+
+<section class="glance" aria-labelledby="about">
+<h2 id="about">SealLeaf hakkında</h2>
+<ul>
+<li>Android 7.0 ve üzeri, telefon ve tablet.</li>
+<li>Reklamlarla ücretsiz; tek seferlik satın alma reklamları kaldırır. Hesap, abonelik ve filigran yok.</li>
+<li>PDF de şifre de telefonda kalır. Uygulama açılış ve ekran sayılarını ve çökme raporlarını gönderir; dosya adı, içerik ve şifre bunların içinde hiç yer almaz.</li>
+<li>Bilmediğiniz bir şifreyi bulamaz, tahmin edemez, atlatamaz.</li>
+</ul>
+<p><a href="/sealleaf/tr/">SealLeaf: özellikler ve SSS</a></p>
+</section>
+
+<section class="related" aria-labelledby="related">
+<h2 id="related">İlgili rehberler</h2>
+<ul>
+<li><a href="/sealleaf/guides/password-protect-pdf-android/tr/">Android telefonda PDF&#x27;e nasıl şifre konur?</a></li>
+<li><a href="/sealleaf/guides/pdf-permissions-password/tr/">PDF&#x27;in yazdırılmasını ve kopyalanmasını engellemek mümkün mü?</a></li>
+<li><a href="/sealleaf/guides/send-password-protected-pdf/tr/">Şifreli PDF nasıl gönderilir, şifre nasıl iletilir?</a></li>
+</ul>
+</section>
+<div class="cta">
+<p>SealLeaf</p>
+<a class="badge" href="https://play.google.com/store/apps/details?id=com.bumustudios.sealleaf&amp;hl=tr&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=how-strong-is-a-pdf-password&amp;utm_content=tr&amp;referrer=utm_source%3Dbumustudios_site%26utm_medium%3Dweb%26utm_campaign%3Dhow-strong-is-a-pdf-password%26utm_content%3Dtr"><img src="/assets/play-badge/badge-tr.png" width="646" height="250" alt="Google Play&#x27;den alın"></a>
+</div>
+</main>
+<footer>
+<p class="links"><a href="/sealleaf/tr/">SealLeaf: özellikler ve SSS</a><a href="/sealleaf/privacy/tr/">Gizlilik politikası</a><a href="/guides/tr/">Tüm rehberler</a><a href="/">BumuStudios uygulamaları</a><a href="mailto:bumustudios@gmail.com">İletişim: bumustudios@gmail.com</a></p>
+<p>© 2026 BumuStudios · Güncellendi <time datetime="2026-12-29">2026-12-29</time></p>
+<p>Google Play ve Google Play logosu, Google LLC&#x27;nin ticari markalarıdır.</p>
+<p>Adobe ve Acrobat, Adobe&#x27;nin ticari markalarıdır; SealLeaf&#x27;in Adobe ile bağlantısı yoktur.</p>
+</footer>
+</body>
+</html>

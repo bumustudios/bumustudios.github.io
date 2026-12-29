@@ -82,6 +82,28 @@ Pages:
 - Same page in [Türkçe](https://bumustudios.github.io/paperlite/tr/), [Español](https://bumustudios.github.io/paperlite/es/), [Português](https://bumustudios.github.io/paperlite/pt/), [हिन्दी](https://bumustudios.github.io/paperlite/hi/), [العربية](https://bumustudios.github.io/paperlite/ar/), [Deutsch](https://bumustudios.github.io/paperlite/de/), [Français](https://bumustudios.github.io/paperlite/fr/), [日本語](https://bumustudios.github.io/paperlite/ja/), [한국어](https://bumustudios.github.io/paperlite/ko/)
 - [PaperLite privacy policy](https://bumustudios.github.io/paperlite/privacy/)
 
+## CellLeaf (Android)
+
+CellLeaf (PDF to Excel & CSV: CellLeaf) converts the tables in a PDF, such as bank statements and invoices, into an Excel spreadsheet (.xlsx) or a CSV file on the phone.
+
+- Finds tables drawn with lines and tables that only line up in columns.
+- Reads the date, description, paid out, paid in and balance columns of bank and card statements; a description that wraps onto a second line is folded back into its row.
+- A table that goes on over several pages becomes one table; the repeated header row is dropped.
+- Amounts such as 1,234.56 or 1.234,56 become real numbers and dates become real dates; codes with leading zeros stay text.
+- Scanned pages are read with on-device text recognition (Google ML Kit) in Latin script, Chinese, Japanese, Korean and Devanagari. It needs Google Play services.
+- Shows every table as a grid before saving; one sheet per table or all tables on one sheet.
+- The PDF is read on the phone and never uploaded. No account, no watermark. The internet is used for ads, the purchase, updates, usage statistics and crash reports.
+- Free with ads; a one-time purchase removes them. No subscription.
+- Not for password-protected PDFs or for scans in Arabic, Hebrew, Cyrillic, Greek or Thai script; charts do not become tables.
+- Requires Android 7.0 or newer.
+- Google Play: https://play.google.com/store/apps/details?id=com.bumustudios.cellleaf
+
+Pages:
+
+- [CellLeaf: how it works and FAQ (English)](https://bumustudios.github.io/cellleaf/)
+- Same page in [Türkçe](https://bumustudios.github.io/cellleaf/tr/)
+- [CellLeaf privacy policy](https://bumustudios.github.io/cellleaf/privacy/)
+
 ## Batch Photo (Android)
 
 Batch Photo (Batch Photo Resizer & Renamer) is a bulk photo resizer, image compressor, converter and batch renamer in one Android app.

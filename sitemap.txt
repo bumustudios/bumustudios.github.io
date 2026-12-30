@@ -400,6 +400,16 @@ https://bumustudios.github.io/sealleaf/privacy/
 https://bumustudios.github.io/sealleaf/privacy/tr/
 https://bumustudios.github.io/speakleaf/
 https://bumustudios.github.io/speakleaf/tr/
+https://bumustudios.github.io/speakleaf/guides/
+https://bumustudios.github.io/speakleaf/guides/tr/
+https://bumustudios.github.io/speakleaf/guides/change-pdf-reading-voice/
+https://bumustudios.github.io/speakleaf/guides/change-pdf-reading-voice/tr/
+https://bumustudios.github.io/speakleaf/guides/listen-to-pdf-offline/
+https://bumustudios.github.io/speakleaf/guides/listen-to-pdf-offline/tr/
+https://bumustudios.github.io/speakleaf/guides/pdf-read-aloud-page-numbers/
+https://bumustudios.github.io/speakleaf/guides/pdf-read-aloud-page-numbers/tr/
+https://bumustudios.github.io/speakleaf/guides/read-scanned-pdf-aloud/
+https://bumustudios.github.io/speakleaf/guides/read-scanned-pdf-aloud/tr/
 https://bumustudios.github.io/speakleaf/privacy/
 https://bumustudios.github.io/speakleaf/privacy/tr/
 https://bumustudios.github.io/streetbound/

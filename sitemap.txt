@@ -129,6 +129,16 @@ https://bumustudios.github.io/duovue/privacy/
 https://bumustudios.github.io/duovue/privacy/tr/
 https://bumustudios.github.io/formleaf/
 https://bumustudios.github.io/formleaf/tr/
+https://bumustudios.github.io/formleaf/guides/
+https://bumustudios.github.io/formleaf/guides/tr/
+https://bumustudios.github.io/formleaf/guides/autofill-pdf-forms/
+https://bumustudios.github.io/formleaf/guides/autofill-pdf-forms/tr/
+https://bumustudios.github.io/formleaf/guides/cannot-type-in-pdf-form/
+https://bumustudios.github.io/formleaf/guides/cannot-type-in-pdf-form/tr/
+https://bumustudios.github.io/formleaf/guides/fill-in-and-sign-pdf-form/
+https://bumustudios.github.io/formleaf/guides/fill-in-and-sign-pdf-form/tr/
+https://bumustudios.github.io/formleaf/guides/filled-pdf-form-looks-empty/
+https://bumustudios.github.io/formleaf/guides/filled-pdf-form-looks-empty/tr/
 https://bumustudios.github.io/formleaf/privacy/
 https://bumustudios.github.io/formleaf/privacy/tr/
 https://bumustudios.github.io/fortify/

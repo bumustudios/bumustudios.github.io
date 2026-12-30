@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://bumustudios.github.io/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://bumustudios.github.io/arrowrush/</loc>
@@ -1028,17 +1028,87 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/formleaf/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/formleaf/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/formleaf/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/formleaf/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/formleaf/tr/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/formleaf/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/formleaf/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/formleaf/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/formleaf/guides/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/formleaf/guides/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/formleaf/guides/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/formleaf/guides/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/formleaf/guides/tr/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/formleaf/guides/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/formleaf/guides/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/formleaf/guides/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/formleaf/guides/autofill-pdf-forms/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/formleaf/guides/autofill-pdf-forms/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/formleaf/guides/autofill-pdf-forms/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/formleaf/guides/autofill-pdf-forms/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/formleaf/guides/autofill-pdf-forms/tr/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/formleaf/guides/autofill-pdf-forms/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/formleaf/guides/autofill-pdf-forms/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/formleaf/guides/autofill-pdf-forms/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/formleaf/guides/cannot-type-in-pdf-form/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/formleaf/guides/cannot-type-in-pdf-form/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/formleaf/guides/cannot-type-in-pdf-form/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/formleaf/guides/cannot-type-in-pdf-form/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/formleaf/guides/cannot-type-in-pdf-form/tr/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/formleaf/guides/cannot-type-in-pdf-form/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/formleaf/guides/cannot-type-in-pdf-form/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/formleaf/guides/cannot-type-in-pdf-form/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/formleaf/guides/fill-in-and-sign-pdf-form/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/formleaf/guides/fill-in-and-sign-pdf-form/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/formleaf/guides/fill-in-and-sign-pdf-form/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/formleaf/guides/fill-in-and-sign-pdf-form/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/formleaf/guides/fill-in-and-sign-pdf-form/tr/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/formleaf/guides/fill-in-and-sign-pdf-form/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/formleaf/guides/fill-in-and-sign-pdf-form/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/formleaf/guides/fill-in-and-sign-pdf-form/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/formleaf/guides/filled-pdf-form-looks-empty/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/formleaf/guides/filled-pdf-form-looks-empty/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/formleaf/guides/filled-pdf-form-looks-empty/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/formleaf/guides/filled-pdf-form-looks-empty/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/formleaf/guides/filled-pdf-form-looks-empty/tr/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/formleaf/guides/filled-pdf-form-looks-empty/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/formleaf/guides/filled-pdf-form-looks-empty/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/formleaf/guides/filled-pdf-form-looks-empty/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/formleaf/privacy/</loc>
@@ -1292,7 +1362,7 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/guides/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/guides/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/guides/pt/"/>
@@ -1319,7 +1389,7 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/guides/tr/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/guides/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/guides/pt/"/>

@@ -104,6 +104,27 @@ Pages:
 - Same page in [Türkçe](https://bumustudios.github.io/cellleaf/tr/)
 - [CellLeaf privacy policy](https://bumustudios.github.io/cellleaf/privacy/)
 
+## FormLeaf (Android)
+
+FormLeaf (Fill & Sign PDF Form: FormLeaf) fills in PDF forms on the phone, with or without form fields.
+
+- Real form fields (text, date, checkbox, radio button, dropdown, list) are answered one at a time; required fields are marked.
+- On scanned or flat forms the user taps the page to place text, a tick, a cross, a dot, a date, initials or a signature.
+- Signatures are drawn, typed or cut out of a photo. They are pictures, not certified digital signatures.
+- My details: name, address, email and phone are typed once and fill matching fields.
+- Saves an editable copy or a flattened one; the original file is not changed.
+- Cannot fill dynamic Adobe XFA forms; it tells the user and lets them write on top of the page.
+- Forms, details and signatures stay on the phone. No account, no watermark. The internet is used for ads, the purchase, updates, usage statistics and crash reports.
+- Free with ads; a one-time purchase removes them. No subscription.
+- Requires Android 7.0 or newer.
+- Google Play: https://play.google.com/store/apps/details?id=com.bumustudios.formleaf
+
+Pages:
+
+- [FormLeaf: how it works and FAQ (English)](https://bumustudios.github.io/formleaf/)
+- Same page in [Türkçe](https://bumustudios.github.io/formleaf/tr/)
+- [FormLeaf privacy policy](https://bumustudios.github.io/formleaf/privacy/)
+
 ## SealLeaf (Android)
 
 SealLeaf (PDF Password Protect: SealLeaf) adds a password to PDF files on the phone, removes a password the user knows, and shows how a PDF is protected.
@@ -474,6 +495,15 @@ TextLeaf (Android): edits the real text of a PDF (original font where the file a
 - [How do I delete text from a PDF, and is it really gone?](https://bumustudios.github.io/textleaf/guides/delete-text-from-pdf/): In TextLeaf tap the text and then the bin, and save a copy. The letters are taken out of the page itself, so in the copy they can no longer be selected, searched or copied. That is different from a black or white box drawn over the words: the text under a box stays in the file, and anyone can select it. Your original file still has the text, so send only the copy.
 - [How to edit a password-protected PDF on your phone](https://bumustudios.github.io/textleaf/guides/edit-password-protected-pdf/): You need the password. Open the PDF in TextLeaf, type the password once and edit the document like any other. Copies you save from there have no password; the original keeps its own. If the password only opens the file and the author does not allow changes, TextLeaf shows the pages but does not edit them.
 - [How to change a header or footer on all pages of a PDF](https://bumustudios.github.io/textleaf/guides/edit-pdf-header-on-all-pages/): It depends on how the PDF was made. Some programs store the header once and show it on every page; others write it again on each page. In TextLeaf tap the header and change it. If it is stored once, the app says it is shared by several pages and asks Only this page or All pages. If it does not ask, the header is written page by page and you change it on each page.
+
+### FormLeaf
+
+FormLeaf (Android): fills in PDF forms on the phone. Real form fields are answered one by one; on scanned or flat forms you tap the page to place text, a tick, a date or a signature. Saves an editable or a flattened copy. Nothing uploaded; free with ads. The signature is a drawn picture, not a certified e-signature; dynamic Adobe XFA forms cannot be filled.
+
+- [Why can't I type in this PDF form on my phone, and how do I fill it in?](https://bumustudios.github.io/formleaf/guides/cannot-type-in-pdf-form/): Most likely the PDF has no fields: it is a scan, or a page that was made for printing, so there is nothing to tap into. Open it in FormLeaf for Android, choose Text at the bottom, tap the line on the page, type and tap Place. Tick, Cross and Date work the same way. If the form does have fields, the app shows Start filling instead. (also in [Türkçe](https://bumustudios.github.io/formleaf/guides/cannot-type-in-pdf-form/tr/))
+- [How do I sign a PDF form on my phone, and does the signature count?](https://bumustudios.github.io/formleaf/guides/fill-in-and-sign-pdf-form/): Open the form in FormLeaf for Android. If it has a signature box, tap the box; on a plain line, use Add to page, Signature and tap the line. Draw your name with a finger, type it, or use a photo of your signature on paper. The result is a picture of your signature, not a certified e-signature, so ask the receiver whether that is enough. (also in [Türkçe](https://bumustudios.github.io/formleaf/guides/fill-in-and-sign-pdf-form/tr/))
+- [Why does my filled PDF form look empty when somebody else opens it?](https://bumustudios.github.io/formleaf/guides/filled-pdf-form-looks-empty/): A form field stores the answer and, separately, a drawing of it. If an app writes only the answer, some readers show a blank field. Make the answers part of the page before you send the file: in FormLeaf for Android tap Save, choose Flatten and then Share. Also check that you attached the filled copy and not the blank original. (also in [Türkçe](https://bumustudios.github.io/formleaf/guides/filled-pdf-form-looks-empty/tr/))
+- [How to stop typing the same name and address into every PDF form](https://bumustudios.github.io/formleaf/guides/autofill-pdf-forms/): In FormLeaf for Android tap My details on the home screen and type your name, address, phone and email once. Then open a PDF form with fields and tap Fill from My details: every empty field whose name fits gets its answer. The details are stored only on the phone, are not uploaded and are not part of its backups. (also in [Türkçe](https://bumustudios.github.io/formleaf/guides/autofill-pdf-forms/tr/))
 
 ### CDL Test
 

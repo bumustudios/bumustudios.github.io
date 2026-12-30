@@ -104,6 +104,27 @@ Pages:
 - Same page in [Türkçe](https://bumustudios.github.io/cellleaf/tr/)
 - [CellLeaf privacy policy](https://bumustudios.github.io/cellleaf/privacy/)
 
+## SpeakLeaf (Android)
+
+SpeakLeaf (PDF Reader Aloud: SpeakLeaf) reads PDF files aloud with the phone's own offline voices.
+
+- Skips page numbers and headers or footers that repeat, joins hyphenated words, reads two-column pages column by column.
+- Highlights the sentence being read. Speed 0.5x to 3x, pitch, reading language and voice can be chosen.
+- Keeps reading with the screen off or in another app; lock screen and headphone controls; sleep timer.
+- Reads scanned pages with on-device text recognition (Latin, Chinese, Japanese, Korean and Devanagari scripts).
+- Remembers the position in the last 40 PDFs.
+- Does not export MP3 or other audio files and brings no voices of its own.
+- PDFs stay on the phone. No account. The internet is used for ads, the purchase, updates, usage statistics and crash reports.
+- Free with ads; a one-time purchase removes them. No subscription.
+- Requires Android 7.0 or newer.
+- Google Play: https://play.google.com/store/apps/details?id=com.bumustudios.speakleaf
+
+Pages:
+
+- [SpeakLeaf: how it works and FAQ (English)](https://bumustudios.github.io/speakleaf/)
+- Same page in [Türkçe](https://bumustudios.github.io/speakleaf/tr/)
+- [SpeakLeaf privacy policy](https://bumustudios.github.io/speakleaf/privacy/)
+
 ## FormLeaf (Android)
 
 FormLeaf (Fill & Sign PDF Form: FormLeaf) fills in PDF forms on the phone, with or without form fields.
@@ -504,6 +525,15 @@ FormLeaf (Android): fills in PDF forms on the phone. Real form fields are answer
 - [How do I sign a PDF form on my phone, and does the signature count?](https://bumustudios.github.io/formleaf/guides/fill-in-and-sign-pdf-form/): Open the form in FormLeaf for Android. If it has a signature box, tap the box; on a plain line, use Add to page, Signature and tap the line. Draw your name with a finger, type it, or use a photo of your signature on paper. The result is a picture of your signature, not a certified e-signature, so ask the receiver whether that is enough. (also in [Türkçe](https://bumustudios.github.io/formleaf/guides/fill-in-and-sign-pdf-form/tr/))
 - [Why does my filled PDF form look empty when somebody else opens it?](https://bumustudios.github.io/formleaf/guides/filled-pdf-form-looks-empty/): A form field stores the answer and, separately, a drawing of it. If an app writes only the answer, some readers show a blank field. Make the answers part of the page before you send the file: in FormLeaf for Android tap Save, choose Flatten and then Share. Also check that you attached the filled copy and not the blank original. (also in [Türkçe](https://bumustudios.github.io/formleaf/guides/filled-pdf-form-looks-empty/tr/))
 - [How to stop typing the same name and address into every PDF form](https://bumustudios.github.io/formleaf/guides/autofill-pdf-forms/): In FormLeaf for Android tap My details on the home screen and type your name, address, phone and email once. Then open a PDF form with fields and tap Fill from My details: every empty field whose name fits gets its answer. The details are stored only on the phone, are not uploaded and are not part of its backups. (also in [Türkçe](https://bumustudios.github.io/formleaf/guides/autofill-pdf-forms/tr/))
+
+### SpeakLeaf
+
+SpeakLeaf (Android): reads PDFs aloud with the phone's own offline voices, also with the screen off. Skips page numbers and repeated headers, follows columns, reads scanned pages with on-device text recognition (Latin, Chinese, Japanese, Korean and Devanagari scripts), remembers the position. Nothing uploaded; free with ads. No audio file export.
+
+- [How to listen to a PDF offline on an Android phone](https://bumustudios.github.io/speakleaf/guides/listen-to-pdf-offline/): In SpeakLeaf for Android tap Open a PDF, choose the file and tap play. The phone's own voice reads the text, so no internet is needed once a voice for your language is on the phone. Reading goes on with the screen off or in another app, and the lock screen shows the controls. The PDF is not uploaded. (also in [Türkçe](https://bumustudios.github.io/speakleaf/guides/listen-to-pdf-offline/tr/))
+- [Can a scanned PDF be read aloud on Android?](https://bumustudios.github.io/speakleaf/guides/read-scanned-pdf-aloud/): Yes, if the app recognises the letters in the picture first. SpeakLeaf for Android does that by itself: tap Open a PDF, choose the scan and wait while it shows Recognising text on scanned page, then tap play. The recognition runs on the phone. Clear print gives the fewest mistakes; blurred pages and handwriting give many. (also in [Türkçe](https://bumustudios.github.io/speakleaf/guides/read-scanned-pdf-aloud/tr/))
+- [How do I change the voice, language and speed when a PDF is read aloud?](https://bumustudios.github.io/speakleaf/guides/change-pdf-reading-voice/): In SpeakLeaf for Android open the PDF and tap Voice under the play button. Set Speed from 0.5 to 3 times, tap Change to pick the reading language, then tap a voice to hear it. If your language is missing, tap Add voices, download it in the phone's speech settings and come back. The change applies at once. (also in [Türkçe](https://bumustudios.github.io/speakleaf/guides/change-pdf-reading-voice/tr/))
+- [How to stop a PDF reader from reading page numbers and jumping between columns](https://bumustudios.github.io/speakleaf/guides/pdf-read-aloud-page-numbers/): Use a reader that tidies up the text before it speaks. SpeakLeaf for Android leaves out page numbers and the headers and footers that repeat, reads two-column pages one column after the other and joins words split by a hyphen. You do not have to set anything: tap Open a PDF, choose the file and tap play. (also in [Türkçe](https://bumustudios.github.io/speakleaf/guides/pdf-read-aloud-page-numbers/tr/))
 
 ### CDL Test
 

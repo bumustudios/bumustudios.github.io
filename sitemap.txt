@@ -223,6 +223,8 @@ https://bumustudios.github.io/linguasnap/privacy/
 https://bumustudios.github.io/linguasnap/privacy/tr/
 https://bumustudios.github.io/oakleaf/privacy/
 https://bumustudios.github.io/oakleaf/privacy/tr/
+https://bumustudios.github.io/ourbaby/
+https://bumustudios.github.io/ourbaby/tr/
 https://bumustudios.github.io/ourbaby/privacy/
 https://bumustudios.github.io/ourbaby/privacy/tr/
 https://bumustudios.github.io/ourbaby/terms/

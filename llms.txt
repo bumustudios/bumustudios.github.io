@@ -429,7 +429,8 @@ Our Baby (Our Baby: Pregnancy Tracker) is a pregnancy tracker and baby tracker i
 - Two phones cannot be linked in this version; several people can write on the same phone.
 - Not a medical device; general information only.
 - Requires Android 8.0 or newer. English, Turkish, Spanish, Portuguese, German, French, Japanese, Korean, Russian, Hindi.
-- Google Play: in closed testing, not publicly listed yet (package com.bumustudios.ourbaby).
+- Google Play: https://play.google.com/store/apps/details?id=com.bumustudios.ourbaby
+- Android only for now; not in the App Store yet.
 
 Pages:
 

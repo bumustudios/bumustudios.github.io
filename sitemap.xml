@@ -1931,6 +1931,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/oakleaf/privacy/"/>
   </url>
   <url>
+    <loc>https://bumustudios.github.io/ourbaby/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/ourbaby/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/ourbaby/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/ourbaby/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/ourbaby/tr/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/ourbaby/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/ourbaby/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/ourbaby/"/>
+  </url>
+  <url>
     <loc>https://bumustudios.github.io/ourbaby/privacy/</loc>
     <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/ourbaby/privacy/"/>
@@ -3993,20 +4007,6 @@
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
-    <loc>https://bumustudios.github.io/ourbaby/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/ourbaby/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/ourbaby/tr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/ourbaby/"/>
-  </url>
-  <url>
-    <loc>https://bumustudios.github.io/ourbaby/tr/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/ourbaby/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/ourbaby/tr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/ourbaby/"/>
-  </url>
-  <url>
     <loc>https://bumustudios.github.io/teyel/privacy/</loc>
     <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/teyel/privacy/"/>
@@ -4022,14 +4022,14 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/tiyo/privacy/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tiyo/privacy/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tiyo/privacy/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tiyo/privacy/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/tiyo/privacy/tr/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tiyo/privacy/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tiyo/privacy/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tiyo/privacy/"/>

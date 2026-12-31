@@ -1,0 +1,592 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Charades Generator: 300 Charades Words, Timer, Two Teams</title>
+<meta name="description" content="Charades generator for a phone on the table: 300 charades words, easy and harder, a 60 or 90 second timer, points for two teams, and word cards to print.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://bumustudios.github.io/tiyo/charades-generator/">
+<link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tiyo/charades-generator/">
+<link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tiyo/charades-generator/tr/">
+<link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tiyo/charades-generator/">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b6b4f'/%3E%3Crect x='9' y='6' width='14' height='20' rx='2.5' fill='%23fff'/%3E%3Ccircle cx='16' cy='16' r='3.5' fill='%230b6b4f'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BumuStudios">
+<meta property="og:title" content="Charades Generator: 300 Charades Words, Timer, Two Teams">
+<meta property="og:description" content="Charades generator for a phone on the table: 300 charades words, easy and harder, a 60 or 90 second timer, points for two teams, and word cards to print.">
+<meta property="og:url" content="https://bumustudios.github.io/tiyo/charades-generator/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/tiyo/charades-generator/assets/charades.css?v=94001716">
+<script src="/tiyo/charades-generator/assets/charades.js?v=86bd1d93"></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "@id": "https://bumustudios.github.io/tiyo/charades-generator/#tool",
+   "name": "Charades generator",
+   "description": "Charades generator for a phone on the table: 300 charades words, easy and harder, a 60 or 90 second timer, points for two teams, and word cards to print.",
+   "url": "https://bumustudios.github.io/tiyo/charades-generator/",
+   "applicationCategory": "GameApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "Requires JavaScript",
+   "inLanguage": "en",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "featureList": [
+    "300 words in ten groups",
+    "Easy and harder words",
+    "Timer of 60 or 90 seconds",
+    "Score for two teams",
+    "Own words",
+    "Printable word cards"
+   ],
+   "dateModified": "2027-01-01",
+   "publisher": {
+    "@type": "Organization",
+    "name": "BumuStudios",
+    "url": "https://bumustudios.github.io/",
+    "email": "bumustudios@gmail.com"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "BumuStudios",
+     "item": "https://bumustudios.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Charades generator",
+     "item": "https://bumustudios.github.io/tiyo/charades-generator/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://bumustudios.github.io/tiyo/charades-generator/#faq",
+   "inLanguage": "en",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How many people do you need for charades?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Four are enough for two teams of two. With two or three people, one acts and the others guess, and you count how many words you get in one round."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are there film titles in the list?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The list has things, animals, jobs, places, actions and sayings. If you want films, open \"Add your own words or film titles\", type one title on each line and tap \"Use these words\". To play only with them, tap \"No group\" and then \"My words\"."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does a word come up twice?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not before you have seen every word of the groups you chose. After that they start again in a new order. Skipped words count as seen. If you reload the page, all words are new again."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long should a round be?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Start with 60 seconds for easy words. Take 90 seconds with children, with the harder words, or if the team is still learning the hand signs."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it work without a connection?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You need a connection to open the page. After that it loads nothing more, so a round goes on if the connection drops. Do not reload the page while you are offline."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<nav class="top" aria-label="Language">
+<a class="brand" href="/">BumuStudios</a>
+<ul class="langs">
+<li><a href="/tiyo/charades-generator/" hreflang="en" lang="en" aria-current="page">English</a></li>
+<li><a href="/tiyo/charades-generator/tr/" hreflang="tr" lang="tr">Türkçe</a></li>
+</ul>
+</nav>
+<main id="main">
+<h1>Charades generator</h1>
+<p class="lede">Look at the word, hide it, act it. No talking, no mouthing.</p>
+<noscript><p><b>The cards and the timer need JavaScript. The word lists below work without it: read a word from them, or print the page and cut out the cards.</b></p></noscript>
+<form id="tool" autocomplete="off" aria-label="Charades generator">
+<div class="line"><span id="time" role="timer">1:00</span><span id="left"></span></div>
+<button type="button" id="card"><span id="word"></span><span id="hint"></span></button>
+<div class="acts" id="free"><button type="button" class="big" id="next">Next word</button><button type="button" class="big fill" id="start">Start round: Team 1</button>
+<button type="button" class="low" id="zero">Set the score to 0</button></div>
+<div class="acts" id="round" hidden><button type="button" class="big fill" id="got">Got it</button><button type="button" class="big" id="skip">Skip</button>
+<button type="button" class="low" id="pause">Pause</button><button type="button" class="low" id="stop">End the round</button></div>
+<p id="say" role="status"></p><p class="sr" id="live" aria-live="polite"></p>
+<div id="sum" tabindex="-1" hidden></div>
+<ul class="teams" aria-label="Score"><li id="t0"><b>Team 1</b><div><button type="button" id="m0" aria-label="Team 1: one point less">−</button><output id="s0" aria-label="Team 1">0</output><button type="button" id="p0" aria-label="Team 1: one point more">+</button></div></li><li id="t1"><b>Team 2</b><div><button type="button" id="m1" aria-label="Team 2: one point less">−</button><output id="s1" aria-label="Team 2">0</output><button type="button" id="p1" aria-label="Team 2: one point more">+</button></div></li></ul>
+<fieldset id="set">
+<fieldset><legend>Time for a round</legend><div class="pills"><label><input type="radio" name="sec" value="60" checked>60 seconds</label><label><input type="radio" name="sec" value="90">90 seconds</label></div></fieldset>
+<fieldset><legend>Words</legend><div class="pills"><label><input type="radio" name="lv" value="all" checked>All</label><label><input type="radio" name="lv" value="easy">Easy</label><label><input type="radio" name="lv" value="hard">Harder</label></div></fieldset>
+<fieldset><legend>Groups</legend><div class="pills" id="gr"><label><input type="checkbox" name="g" value="do" id="c-do" checked>Actions</label><label><input type="checkbox" name="g" value="animal" id="c-animal" checked>Animals</label><label><input type="checkbox" name="g" value="job" id="c-job" checked>Jobs and people</label><label><input type="checkbox" name="g" value="thing" id="c-thing" checked>Things at home</label><label><input type="checkbox" name="g" value="food" id="c-food" checked>Food and kitchen</label><label><input type="checkbox" name="g" value="sport" id="c-sport" checked>Sports and games</label><label><input type="checkbox" name="g" value="place" id="c-place" checked>Places, travel, weather</label><label><input type="checkbox" name="g" value="day" id="c-day" checked>Everyday situations</label><label><input type="checkbox" name="g" value="stage" id="c-stage" checked>Music and stage</label><label><input type="checkbox" name="g" value="mood" id="c-mood" checked>Feelings and sayings</label><label id="l-own" hidden><input type="checkbox" name="g" value="own" id="c-own">My words</label></div>
+<div class="two"><button type="button" id="every">All groups</button><button type="button" id="nogrp">No group</button></div></fieldset>
+</fieldset>
+<div class="ticks"><label class="tick"><input type="checkbox" id="cover" checked><span>In a round, every new word starts hidden, so that only the actor sees it</span></label>
+<label class="tick"><input type="checkbox" id="snd" checked><span>Sounds: a tick in the last five seconds and a soft tone at the end</span></label></div>
+<details><summary>Add your own words or film titles</summary>
+<label class="f"><span>One on each line</span><textarea id="own" rows="5" aria-describedby="own-n"></textarea></label>
+<p class="note" id="own-n">They stay on this page until you close it. Nothing is sent or saved.</p>
+<button type="button" id="add">Use these words</button> <span id="ownsay" role="status"></span></details>
+</form>
+
+<section aria-labelledby="how"><h2 id="how">How to play charades</h2>
+<ol class="steps">
+<li>Make two teams. Choose 60 or 90 seconds and put the phone where the actor can reach it.</li>
+<li>The actor taps &quot;Start round&quot;, taps the card to read the word alone, and taps it again to hide it.</li>
+<li>The actor holds up fingers: one for each word of the answer.</li>
+<li>Then only hands, face and body. No sound, no mouthing, no pointing at the thing itself if it is in the room.</li>
+<li>The team calls out guesses all the time. The actor nods at the close ones and waves the wrong ones away.</li>
+<li>Guessed? Tap &quot;Got it&quot; and act the next word. When the tone sounds, the phone goes to the other team.</li>
+</ol>
+<h3>Usual hand signs</h3>
+<dl class="signs">
+<dt>Number of words</dt><dd>Hold up that many fingers.</dd>
+<dt>Which word now</dt><dd>Hold up fingers again: two for the second word.</dd>
+<dt>Syllables</dt><dd>Lay that many fingers on your forearm.</dd>
+<dt>Sounds like</dt><dd>Pull your earlobe, then act a word that rhymes.</dd>
+<dt>Short word</dt><dd>Thumb and finger close together, for &quot;a&quot;, &quot;of&quot; or &quot;the&quot;.</dd>
+<dt>Film title</dt><dd>Turn the crank of an old film camera.</dd>
+<dt>In the past</dt><dd>Wave a hand back over your shoulder.</dd>
+<dt>That is it</dt><dd>One finger on your nose, the other hand points at the person who said it.</dd>
+</dl></section>
+<section class="idea" aria-labelledby="ideas"><h2 id="ideas">Ideas for your group</h2>
+<h3>With children</h3><p>Choose &quot;Easy&quot; and keep only Animals, Actions and Food. Whisper the word to a child who cannot read yet, or let two children act it together. Leave the points out: whoever guesses acts the next word.</p>
+<h3>Two teams</h3><p>Take turns, and give both teams the same number of rounds. Agree first whether a skip costs a point; the counter does not take one away, you can do that with the minus key. At a draw, one actor from each team plays the same word at the same moment, and the first team to say it wins.</p>
+<h3>A big group</h3><p>Print the cards, cut them out and put them into a bowl. Each team stands in its own corner and sends one person to the bowl for a card. When it is guessed, the next person runs. All teams play at once, so nobody waits.</p>
+</section>
+<section id="words" aria-labelledby="words-h"><h2 id="words-h">Charades words by group</h2>
+<p>These are the words of the cards above. If you want to guess too, do not read on.</p>
+<div class="js-only"><button type="button" id="print">Print these words as cards</button><p class="note">Prints the groups and the level chosen above, 33 cards on a full page, with lines to cut along.</p></div>
+<div id="wl">
+<div class="grp" id="g-do" data-g="do"><h3>Actions</h3>
+<h4>Easy</h4>
+<ul class="w" data-l="easy">
+<li>yawn</li>
+<li>sneeze</li>
+<li>snore</li>
+<li>whistle</li>
+<li>clap</li>
+<li>jump</li>
+<li>dance</li>
+<li>crawl</li>
+<li>dig</li>
+<li>hug</li>
+<li>sweep</li>
+<li>knock</li>
+<li>peel</li>
+<li>tiptoe</li>
+<li>stretch</li>
+<li>shiver</li>
+<li>tickle</li>
+<li>wink</li>
+</ul>
+<h4>Harder</h4>
+<ul class="w" data-l="hard">
+<li>juggle</li>
+<li>hitchhike</li>
+<li>sneak</li>
+<li>knit</li>
+<li>sew</li>
+<li>gargle</li>
+<li>curtsy</li>
+<li>gallop</li>
+<li>stomp</li>
+<li>wobble</li>
+<li>squint</li>
+<li>tap dance</li>
+</ul>
+</div>
+<div class="grp" id="g-animal" data-g="animal"><h3>Animals</h3>
+<h4>Easy</h4>
+<ul class="w" data-l="easy">
+<li>kangaroo</li>
+<li>penguin</li>
+<li>elephant</li>
+<li>monkey</li>
+<li>frog</li>
+<li>rabbit</li>
+<li>crocodile</li>
+<li>giraffe</li>
+<li>snake</li>
+<li>owl</li>
+<li>butterfly</li>
+<li>bee</li>
+<li>duck</li>
+<li>horse</li>
+<li>spider</li>
+<li>turtle</li>
+<li>lion</li>
+<li>snail</li>
+</ul>
+<h4>Harder</h4>
+<ul class="w" data-l="hard">
+<li>octopus</li>
+<li>flamingo</li>
+<li>peacock</li>
+<li>gorilla</li>
+<li>woodpecker</li>
+<li>sloth</li>
+<li>walrus</li>
+<li>hedgehog</li>
+<li>ostrich</li>
+<li>jellyfish</li>
+<li>scorpion</li>
+<li>camel</li>
+</ul>
+</div>
+<div class="grp" id="g-job" data-g="job"><h3>Jobs and people</h3>
+<h4>Easy</h4>
+<ul class="w" data-l="easy">
+<li>dentist</li>
+<li>firefighter</li>
+<li>astronaut</li>
+<li>magician</li>
+<li>pirate</li>
+<li>cowboy</li>
+<li>clown</li>
+<li>chef</li>
+<li>teacher</li>
+<li>painter</li>
+<li>hairdresser</li>
+<li>photographer</li>
+<li>waiter</li>
+<li>baby</li>
+<li>superhero</li>
+<li>king</li>
+<li>ballerina</li>
+<li>window cleaner</li>
+</ul>
+<h4>Harder</h4>
+<ul class="w" data-l="hard">
+<li>referee</li>
+<li>lifeguard</li>
+<li>detective</li>
+<li>beekeeper</li>
+<li>tightrope walker</li>
+<li>conductor</li>
+<li>weather forecaster</li>
+<li>lumberjack</li>
+<li>optician</li>
+<li>tailor</li>
+<li>sleepwalker</li>
+<li>mountaineer</li>
+</ul>
+</div>
+<div class="grp" id="g-thing" data-g="thing"><h3>Things at home</h3>
+<h4>Easy</h4>
+<ul class="w" data-l="easy">
+<li>toothbrush</li>
+<li>umbrella</li>
+<li>hammer</li>
+<li>ladder</li>
+<li>broom</li>
+<li>mirror</li>
+<li>vacuum cleaner</li>
+<li>candle</li>
+<li>scissors</li>
+<li>telephone</li>
+<li>hairdryer</li>
+<li>shower</li>
+<li>key</li>
+<li>trampoline</li>
+<li>swing</li>
+<li>glasses</li>
+<li>balloon</li>
+<li>kite</li>
+</ul>
+<h4>Harder</h4>
+<ul class="w" data-l="hard">
+<li>hammock</li>
+<li>rolling pin</li>
+<li>lawnmower</li>
+<li>zipper</li>
+<li>can opener</li>
+<li>rocking chair</li>
+<li>contact lens</li>
+<li>typewriter</li>
+<li>binoculars</li>
+<li>wheelbarrow</li>
+<li>paint roller</li>
+<li>tape measure</li>
+</ul>
+</div>
+<div class="grp" id="g-food" data-g="food"><h3>Food and kitchen</h3>
+<h4>Easy</h4>
+<ul class="w" data-l="easy">
+<li>spaghetti</li>
+<li>ice cream</li>
+<li>banana</li>
+<li>popcorn</li>
+<li>egg</li>
+<li>lemon</li>
+<li>sandwich</li>
+<li>soup</li>
+<li>pizza</li>
+<li>watermelon</li>
+<li>chewing gum</li>
+<li>cotton candy</li>
+<li>birthday cake</li>
+<li>onion</li>
+<li>tea</li>
+<li>pancake</li>
+<li>corn</li>
+<li>lollipop</li>
+</ul>
+<h4>Harder</h4>
+<ul class="w" data-l="hard">
+<li>chopsticks</li>
+<li>brain freeze</li>
+<li>midnight snack</li>
+<li>food fight</li>
+<li>burn toast</li>
+<li>toothpick</li>
+<li>chili pepper</li>
+<li>blow on soup</li>
+<li>coconut</li>
+<li>dough</li>
+<li>pass the salt</li>
+<li>lick the plate</li>
+</ul>
+</div>
+<div class="grp" id="g-sport" data-g="sport"><h3>Sports and games</h3>
+<h4>Easy</h4>
+<ul class="w" data-l="easy">
+<li>tennis</li>
+<li>golf</li>
+<li>basketball</li>
+<li>swimming</li>
+<li>bowling</li>
+<li>karate</li>
+<li>goalkeeper</li>
+<li>surfing</li>
+<li>skateboard</li>
+<li>jump rope</li>
+<li>hide and seek</li>
+<li>leapfrog</li>
+<li>push-up</li>
+<li>baseball</li>
+<li>volleyball</li>
+<li>cycling</li>
+<li>ice skating</li>
+<li>snowball fight</li>
+</ul>
+<h4>Harder</h4>
+<ul class="w" data-l="hard">
+<li>fencing</li>
+<li>archery</li>
+<li>weightlifting</li>
+<li>curling</li>
+<li>rowing</li>
+<li>long jump</li>
+<li>parachute</li>
+<li>balance beam</li>
+<li>staring contest</li>
+<li>musical chairs</li>
+<li>snorkeling</li>
+<li>pole vault</li>
+</ul>
+</div>
+<div class="grp" id="g-place" data-g="place"><h3>Places, travel, weather</h3>
+<h4>Easy</h4>
+<ul class="w" data-l="easy">
+<li>beach</li>
+<li>airplane</li>
+<li>bus</li>
+<li>train</li>
+<li>swimming pool</li>
+<li>helicopter</li>
+<li>motorcycle</li>
+<li>rain</li>
+<li>wind</li>
+<li>snowman</li>
+<li>library</li>
+<li>tent</li>
+<li>escalator</li>
+<li>car wash</li>
+<li>roller coaster</li>
+<li>gym</li>
+<li>campfire</li>
+<li>farm</li>
+</ul>
+<h4>Harder</h4>
+<ul class="w" data-l="hard">
+<li>traffic jam</li>
+<li>revolving door</li>
+<li>desert</li>
+<li>jungle</li>
+<li>cave</li>
+<li>lighthouse</li>
+<li>hot air balloon</li>
+<li>flat tire</li>
+<li>parallel parking</li>
+<li>turbulence</li>
+<li>outer space</li>
+<li>safari</li>
+</ul>
+</div>
+<div class="grp" id="g-day" data-g="day"><h3>Everyday situations</h3>
+<h4>Easy</h4>
+<ul class="w" data-l="easy">
+<li>blow out candles</li>
+<li>tie your shoes</li>
+<li>walk the dog</li>
+<li>make the bed</li>
+<li>do the dishes</li>
+<li>fasten your seatbelt</li>
+<li>open presents</li>
+<li>answer the phone</li>
+<li>wait in line</li>
+<li>get dressed</li>
+<li>wake up</li>
+<li>water the plants</li>
+<li>set the table</li>
+<li>open an umbrella</li>
+<li>count money</li>
+<li>clean your glasses</li>
+<li>pick flowers</li>
+<li>wave goodbye</li>
+</ul>
+<h4>Harder</h4>
+<ul class="w" data-l="hard">
+<li>lose your keys</li>
+<li>burn your tongue</li>
+<li>hit snooze</li>
+<li>stub your toe</li>
+<li>change a lightbulb</li>
+<li>thread a needle</li>
+<li>job interview</li>
+<li>driving test</li>
+<li>get a haircut</li>
+<li>open a jar</li>
+<li>step in gum</li>
+<li>wrong number</li>
+</ul>
+</div>
+<div class="grp" id="g-stage" data-g="stage"><h3>Music and stage</h3>
+<h4>Easy</h4>
+<ul class="w" data-l="easy">
+<li>guitar</li>
+<li>piano</li>
+<li>drums</li>
+<li>violin</li>
+<li>trumpet</li>
+<li>ballet</li>
+<li>concert</li>
+<li>karaoke</li>
+<li>dragon</li>
+<li>puppet</li>
+<li>microphone</li>
+<li>circus</li>
+<li>birthday song</li>
+<li>slow dance</li>
+<li>family photo</li>
+<li>unicorn</li>
+<li>robot</li>
+<li>selfie</li>
+</ul>
+<h4>Harder</h4>
+<ul class="w" data-l="hard">
+<li>air guitar</li>
+<li>stage fright</li>
+<li>opera</li>
+<li>accordion</li>
+<li>tango</li>
+<li>breakdance</li>
+<li>standing ovation</li>
+<li>ventriloquist</li>
+<li>silent film</li>
+<li>red carpet</li>
+<li>shadow puppets</li>
+<li>magic carpet</li>
+</ul>
+</div>
+<div class="grp" id="g-mood" data-g="mood"><h3>Feelings and sayings</h3>
+<h4>Easy</h4>
+<ul class="w" data-l="easy">
+<li>happy</li>
+<li>sad</li>
+<li>angry</li>
+<li>scared</li>
+<li>tired</li>
+<li>hungry</li>
+<li>thirsty</li>
+<li>shy</li>
+<li>bored</li>
+<li>surprise</li>
+<li>proud</li>
+<li>excited</li>
+<li>stomachache</li>
+<li>all ears</li>
+<li>thumbs up</li>
+<li>good night</li>
+<li>say cheese</li>
+<li>sleep like a log</li>
+</ul>
+<h4>Harder</h4>
+<ul class="w" data-l="hard">
+<li>embarrassed</li>
+<li>dizzy</li>
+<li>clumsy</li>
+<li>confused</li>
+<li>piece of cake</li>
+<li>fish out of water</li>
+<li>walking on eggshells</li>
+<li>butterflies in your stomach</li>
+<li>couch potato</li>
+<li>night owl</li>
+<li>when pigs fly</li>
+<li>two left feet</li>
+</ul>
+</div>
+<div class="grp" id="g-own" data-g="own" hidden><h3>My words</h3>
+<ul class="w"></ul></div>
+</div></section>
+<section aria-labelledby="faq"><h2 id="faq">Questions</h2>
+<div class="faq">
+<div><h3>How many people do you need for charades?</h3><p>Four are enough for two teams of two. With two or three people, one acts and the others guess, and you count how many words you get in one round.</p></div>
+<div><h3>Are there film titles in the list?</h3><p>No. The list has things, animals, jobs, places, actions and sayings. If you want films, open &quot;Add your own words or film titles&quot;, type one title on each line and tap &quot;Use these words&quot;. To play only with them, tap &quot;No group&quot; and then &quot;My words&quot;.</p></div>
+<div><h3>Does a word come up twice?</h3><p>Not before you have seen every word of the groups you chose. After that they start again in a new order. Skipped words count as seen. If you reload the page, all words are new again.</p></div>
+<div><h3>How long should a round be?</h3><p>Start with 60 seconds for easy words. Take 90 seconds with children, with the harder words, or if the team is still learning the hand signs.</p></div>
+<div><h3>Does it work without a connection?</h3><p>You need a connection to open the page. After that it loads nothing more, so a round goes on if the connection drops. Do not reload the page while you are offline.</p></div>
+</div></section>
+<section><h2>Where the words come from</h2><p>BumuStudios wrote these words for Tiyo, a party game for Android phones with many more cards and more ways to play. It is in testing now.</p></section>
+</main>
+<footer>
+<p class="links"><a href="/">All apps</a><a href="mailto:bumustudios@gmail.com">Contact: bumustudios@gmail.com</a></p>
+<p>© 2027 BumuStudios · Updated <time datetime="2027-01-01">2027-01-01</time></p>
+</footer>
+<script type="application/json" id="tool-text">{"teams": ["Team 1", "Team 2"], "start": "Start round: {t}", "left": "{k} of {n} words left", "hidden": "The word is hidden", "look": "Only the actor looks: tap to see it", "hide": "Tap the card to hide the word", "again": "You have seen all {n} words. They start again in a new order.", "none": "Choose at least one group", "pause": "Pause", "go": "Go on", "paused": "Paused", "over": "Round over", "after": "Now it is the turn of {t}", "sum": "{t}: {g} guessed, {s} skipped", "got": "Guessed", "skipped": "Skipped", "open": "Not finished: {w}", "ten": "10 seconds left", "own": "Your own words in the cards: {n}"}</script>
+</body>
+</html>

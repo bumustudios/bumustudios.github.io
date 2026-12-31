@@ -450,6 +450,7 @@ They run in the page itself: the file is not uploaded. No account.
 - [Resize an image in pixels, percent, cm, mm or inches, with an optional KB limit](https://bumustudios.github.io/tools/resize-image/)
 - [Compress a PDF to 100 KB, 200 KB, 500 KB, 1 MB or your own limit](https://bumustudios.github.io/tools/compress-pdf-to-kb/): the text stays text where the limit allows it.
 - [Remove the location (GPS) and camera data from a JPG without changing the picture](https://bumustudios.github.io/tools/remove-photo-location/)
+- [Charades generator: 300 words to act out, a timer and the score of two teams](https://bumustudios.github.io/tiyo/charades-generator/), also in [Türkçe: sessiz sinema kelimeleri](https://bumustudios.github.io/tiyo/charades-generator/tr/)
 
 ## How-to guides
 

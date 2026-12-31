@@ -489,6 +489,8 @@ https://bumustudios.github.io/teyel/oyna/
 https://bumustudios.github.io/teyel/play/
 https://bumustudios.github.io/teyel/privacy/
 https://bumustudios.github.io/teyel/privacy/tr/
+https://bumustudios.github.io/tiyo/charades-generator/
+https://bumustudios.github.io/tiyo/charades-generator/tr/
 https://bumustudios.github.io/tiyo/privacy/
 https://bumustudios.github.io/tiyo/privacy/tr/
 https://bumustudios.github.io/tomatofocus/privacy/

@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="id" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; form-action 'none'; base-uri 'none'">
+<title>Kompres PDF ke 100 KB, 200 KB, atau ukuran lain tanpa unggah</title>
+<meta name="description" content="Perkecil PDF ke 100, 200, 500 KB, 1 MB, atau batas yang Anda ketik. Berjalan di browser, tidak ada yang diunggah, dan teks sebisa mungkin tetap berupa teks.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://bumustudios.github.io/tools/compress-pdf-to-kb/id/">
+<link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/compress-pdf-to-kb/">
+<link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/compress-pdf-to-kb/es/">
+<link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/compress-pdf-to-kb/hi/">
+<link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/compress-pdf-to-kb/id/">
+<link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/compress-pdf-to-kb/pt/">
+<link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/compress-pdf-to-kb/tr/">
+<link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/compress-pdf-to-kb/">
+<link rel="icon" type="image/png" href="/pdfshrink/assets/icon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BumuStudios">
+<meta property="og:title" content="Kompres PDF ke 100 KB, 200 KB, atau ukuran lain tanpa unggah">
+<meta property="og:description" content="Perkecil PDF ke 100, 200, 500 KB, 1 MB, atau batas yang Anda ketik. Berjalan di browser, tidak ada yang diunggah, dan teks sebisa mungkin tetap berupa teks.">
+<meta property="og:url" content="https://bumustudios.github.io/tools/compress-pdf-to-kb/id/">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/tools/assets/pdf/pdf.css?v=15ed36f8">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "@id": "https://bumustudios.github.io/tools/compress-pdf-to-kb/id/#tool",
+   "name": "Kompres PDF ke KB",
+   "description": "Perkecil PDF ke 100, 200, 500 KB, 1 MB, atau batas yang Anda ketik. Berjalan di browser, tidak ada yang diunggah, dan teks sebisa mungkin tetap berupa teks.",
+   "url": "https://bumustudios.github.io/tools/compress-pdf-to-kb/id/",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "Requires JavaScript",
+   "inLanguage": "id",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "featureList": [
+    "Batas 100 KB, 200 KB, 500 KB, 1 MB, atau angka sendiri",
+    "Gambar diperkecil lebih dulu, teks tetap bisa dipilih",
+    "Ukuran sebelum dan sesudah, dengan pratinjau halaman pertama",
+    "Berjalan di browser, tanpa unggah"
+   ],
+   "dateModified": "2027-01-01",
+   "publisher": {
+    "@type": "Organization",
+    "name": "BumuStudios",
+    "url": "https://bumustudios.github.io/",
+    "email": "bumustudios@gmail.com"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "BumuStudios",
+     "item": "https://bumustudios.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Alat",
+     "item": "https://bumustudios.github.io/tools/id/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Kompres PDF ke KB",
+     "item": "https://bumustudios.github.io/tools/compress-pdf-to-kb/id/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://bumustudios.github.io/tools/compress-pdf-to-kb/id/#faq",
+   "inLanguage": "id",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Bagaimana cara kompres PDF ke 200 KB tanpa mengurangi kualitas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Kualitas teks tetap utuh. Foto dan hasil pindaian memang kehilangan sedikit detail, karena di situlah ukuran file berada. Alat ini mulai dari setelan paling ringan dan hanya melangkah sejauh yang diperlukan, jadi pilih angka dari formulir, bukan yang lebih kecil."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Mengapa PDF saya tidak bisa di bawah 100 KB?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Biasanya halamannya banyak, atau font dan gambar garisnya saja sudah melebihi batas. Alat ini memberi tahu penyebabnya dan seberapa kecil hasilnya. Batas yang lebih tinggi, halaman lebih sedikit, atau menjadikan halaman gambar bisa membantu."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Apakah PDF saya dikirim ke server?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tidak. Halaman ini memuat programnya dari situs ini, lalu browser Anda mengerjakannya di perangkat Anda sendiri. File Anda tidak dikirim ke mana pun."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Apakah teksnya masih bisa dipilih?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ya, jika file asli berisi teks sungguhan dan Anda tidak menjadikan halamannya gambar. Hasil pindaian sejak awal adalah gambar, jadi tidak ada teks yang bisa dipilih."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "200 KB itu 200.000 atau 204.800 byte?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Situs web memakai kedua cara. Alat ini memakai angka yang lebih kecil, 200.000 byte, sehingga hasilnya lolos di keduanya."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<nav class="top" aria-label="Bahasa">
+<a class="brand" href="/">BumuStudios</a>
+<ul class="langs">
+<li><a href="/tools/compress-pdf-to-kb/" hreflang="en" lang="en">English</a></li>
+<li><a href="/tools/compress-pdf-to-kb/es/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/tools/compress-pdf-to-kb/hi/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/tools/compress-pdf-to-kb/id/" hreflang="id" lang="id" aria-current="page">Bahasa Indonesia</a></li>
+<li><a href="/tools/compress-pdf-to-kb/pt/" hreflang="pt" lang="pt">Português</a></li>
+<li><a href="/tools/compress-pdf-to-kb/tr/" hreflang="tr" lang="tr">Türkçe</a></li>
+</ul>
+</nav>
+<main id="main">
+<ol class="crumbs"><li><a href="/">BumuStudios</a></li><li><a href="/tools/id/">Alat</a></li></ol>
+<h1>Kompres PDF ke 100 KB, 200 KB, atau ukuran lain</h1>
+<p class="lede">Formulir meminta file yang lebih kecil? Pilih PDF dan batasnya. Anda mendapat salinan yang tidak melebihi angka itu, atau penjelasan jujur seberapa kecil file bisa dibuat.</p>
+<div id="tool">
+<noscript><p><b>Alat ini memerlukan JavaScript. Aktifkan untuk halaman ini.</b></p></noscript>
+<form id="form" novalidate>
+<label id="zone"><input type="file" id="files" accept="application/pdf,.pdf" aria-describedby="safe"><b>Pilih PDF</b><span>atau lepaskan di sini</span></label>
+<p id="chosen"></p>
+<fieldset><legend>Ukuran terbesar</legend><div class="pills"><label><input type="radio" name="kb" value="100">100 KB</label><label><input type="radio" name="kb" value="200" checked>200 KB</label><label><input type="radio" name="kb" value="500">500 KB</label><label><input type="radio" name="kb" value="1000">1 MB</label><span class="own"><label><input type="radio" name="kb" value="own" id="kb-own">Lainnya:</label><input type="text" inputmode="decimal" id="own" value="300" aria-label="Batas Anda sendiri dalam KB" autocomplete="off"><span aria-hidden="true">KB</span></span></div>
+<p class="note">1 KB dihitung 1.000 byte, jadi file lolos dengan kedua cara menghitung.</p></fieldset>
+<button class="main" id="go" type="submit" disabled>Kompres</button>
+</form>
+<div hidden><p id="bartext"></p><progress id="bar" max="1" value="0" aria-label="Kemajuan"></progress></div>
+<button type="button" id="stop" hidden>Berhenti</button>
+<p id="status" role="status" aria-live="polite"></p>
+<div id="out" hidden></div>
+<p class="safe" id="safe">PDF Anda tetap di perangkat ini. Tidak ada yang diunggah.</p>
+</div>
+
+<section aria-labelledby="how"><h2 id="how">Cara memperkecil PDF sampai batas KB</h2>
+<ol class="steps">
+<li>Ketuk <b>Pilih PDF</b>, atau lepaskan file di halaman ini.</li>
+<li>Pilih 100 KB, 200 KB, 500 KB, atau 1 MB, atau ketik batas dari formulir Anda.</li>
+<li>Ketuk <b>Kompres</b>. Alat ini mencari setelan paling ringan yang cukup.</li>
+<li>Bandingkan ukurannya, lihat pratinjau, lalu ketuk <b>Simpan PDF</b>. File asli Anda tidak berubah.</li>
+</ol></section>
+<section aria-labelledby="limits"><h2 id="limits">Perlu diketahui</h2>
+<ul class="plain">
+<li>Hasil pindaian dan PDF berisi foto paling banyak menyusut. PDF yang hanya berisi teks biasanya sudah kecil.</li>
+<li>Hanya gambar yang disimpan ulang, dengan piksel lebih sedikit dan kualitas lebih rendah. Teks, tautan, dan kolom formulir tetap seperti semula.</li>
+<li>Jika belum cukup, setiap halaman bisa dijadikan gambar. Alat ini bertanya dulu, karena teks lalu tidak bisa lagi dipilih atau dicari.</li>
+<li>Pindaian hitam putih, gambar dengan warna cetak (CMYK), dan beberapa jenis yang jarang dibiarkan apa adanya.</li>
+<li>PDF berkata sandi tidak bisa dibuka di sini. Tanda tangan digital menjadi tidak sah di salinan kecil, seperti pada setiap file yang diubah.</li>
+<li>File yang sangat besar memerlukan banyak memori. Di ponsel, tutup dulu tab lain.</li>
+</ul></section>
+<section aria-labelledby="faq"><h2 id="faq">Pertanyaan</h2>
+<div class="faq">
+<div><h3>Bagaimana cara kompres PDF ke 200 KB tanpa mengurangi kualitas?</h3><p>Kualitas teks tetap utuh. Foto dan hasil pindaian memang kehilangan sedikit detail, karena di situlah ukuran file berada. Alat ini mulai dari setelan paling ringan dan hanya melangkah sejauh yang diperlukan, jadi pilih angka dari formulir, bukan yang lebih kecil.</p></div>
+<div><h3>Mengapa PDF saya tidak bisa di bawah 100 KB?</h3><p>Biasanya halamannya banyak, atau font dan gambar garisnya saja sudah melebihi batas. Alat ini memberi tahu penyebabnya dan seberapa kecil hasilnya. Batas yang lebih tinggi, halaman lebih sedikit, atau menjadikan halaman gambar bisa membantu.</p></div>
+<div><h3>Apakah PDF saya dikirim ke server?</h3><p>Tidak. Halaman ini memuat programnya dari situs ini, lalu browser Anda mengerjakannya di perangkat Anda sendiri. File Anda tidak dikirim ke mana pun.</p></div>
+<div><h3>Apakah teksnya masih bisa dipilih?</h3><p>Ya, jika file asli berisi teks sungguhan dan Anda tidak menjadikan halamannya gambar. Hasil pindaian sejak awal adalah gambar, jadi tidak ada teks yang bisa dipilih.</p></div>
+<div><h3>200 KB itu 200.000 atau 204.800 byte?</h3><p>Situs web memakai kedua cara. Alat ini memakai angka yang lebih kecil, 200.000 byte, sehingga hasilnya lolos di keduanya.</p></div>
+</div></section>
+<section aria-labelledby="more"><h2 id="more">Bantuan lain</h2>
+<ul class="cards">
+<li><a href="/pdfshrink/id/"><b>Aplikasi PdfShrink untuk Android</b><span>Apa yang bisa dilakukan aplikasi ini, dan untuk batas ukuran mana.</span></a></li>
+<li><a href="/tools/compress-image-to-kb/id/"><b>Kompres gambar ke KB</b><span>Hal yang sama untuk foto JPG, PNG, dan WebP.</span></a></li>
+</ul></section>
+<aside class="app"><img src="/pdfshrink/assets/icon-192.png" width="48" height="48" alt="" loading="lazy"><p>Di ponsel Android, <a href="https://play.google.com/store/apps/details?id=com.bumustudios.pdfshrink&amp;hl=id&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=tool-compress-pdf-to-kb&amp;utm_content=id&amp;referrer=utm_source%3Dbumustudios_site%26utm_medium%3Dweb%26utm_campaign%3Dtool-compress-pdf-to-kb%26utm_content%3Did">PdfShrink</a> melakukannya tanpa internet: pilih batasnya, dan aplikasi menjaga kualitas tertinggi yang masih muat. Tanpa watermark, tanpa akun. Gratis dengan iklan.</p></aside>
+</main>
+<footer>
+<p class="links"><a href="/tools/id/">Semua alat</a><a href="/">Aplikasi BumuStudios</a><a href="mailto:bumustudios@gmail.com">Kontak: bumustudios@gmail.com</a></p>
+<p>© 2027 BumuStudios · Diperbarui <time datetime="2027-01-01">2027-01-01</time></p>
+<p>Google Play adalah merek dagang Google LLC.</p>
+</footer>
+<script type="application/json" id="tool-text">{"nofile": "Pilih PDF dulu.", "badkb": "Ketik batas antara 20 dan 100000 KB.", "working": "PDF Anda sedang diproses…", "checking": "Memeriksa hasil…", "drawing": "Halaman {i} dari {n}…", "stopped": "Dihentikan. Tidak ada yang disimpan.", "already": "PDF ini berukuran {size}, jadi sudah di bawah {limit}. Anda bisa memakainya apa adanya.", "result": "{before} → {after}", "under": "Di bawah batas Anda, {limit}.", "over": "Masih di atas batas Anda, {limit}.", "n_clean": "Tidak ada yang terlihat berubah. Datanya hanya disimpan lebih ringkas.", "n_one": "1 gambar disimpan lebih kecil.", "n_images": "{n} gambar disimpan lebih kecil.", "n_text": "Teksnya tetap teks sungguhan yang bisa dipilih dan dicari.", "n_left1": "1 gambar dibiarkan, karena jenisnya tidak bisa diperkecil di sini.", "n_left": "{n} gambar dibiarkan, karena jenisnya tidak bisa diperkecil di sini.", "n_gray": "Untuk mencapai ukuran ini, gambar sekarang berwarna abu-abu.", "n_rough": "Gambar kehilangan banyak detail. Perbesar dan periksa tulisan kecil sebelum mengirim file.", "n_signed": "PDF ini memiliki tanda tangan digital. Tanda tangan itu tidak sah di salinan kecil.", "n_raster": "Setiap halaman sekarang berupa gambar. Teks tidak bisa dipilih atau dicari, dan tautan serta kolom formulir tidak berfungsi lagi.", "n_page": "Sudah diperiksa: salinan bisa dibuka dan berisi 1 halaman dengan ukuran yang sama.", "n_pages": "Sudah diperiksa: salinan bisa dibuka dan berisi {n} halaman yang sama.", "w_same": "PDF ini sudah ringkas. Menyimpannya ulang tidak membuatnya lebih kecil.", "w_rest": "Tanpa gambar pun, teks, font, dan gambar garis memerlukan sekitar {size}.", "w_left": "Gambar yang tidak bisa diubah alat ini saja sudah memerlukan sekitar {size}.", "w_images": "Ini ukuran terkecil dengan setelan terkuat untuk gambar.", "w_none": "Tidak ada gambar di dalamnya yang bisa diperkecil.", "save": "Simpan PDF", "saveover": "Simpan versi ini ({size})", "open": "Buka", "preview": "Halaman pertama dari hasil", "o_head": "Jadikan halaman sebagai gambar?", "o_text": "Ini bisa memperkecil file, terutama yang berisi gambar garis rumit dan banyak font. Namun teks tidak bisa lagi dipilih atau dicari, dan terlihat kurang tajam.", "o_go": "Jadikan halaman sebagai gambar", "notless": "Sebagai gambar, halamannya memerlukan {size}. Itu tidak lebih kecil dari {was}, jadi tidak dipakai.", "e_notpdf": "File ini bukan PDF.", "e_locked": "PDF ini dilindungi kata sandi. Hapus perlindungannya di program pembuatnya, lalu coba lagi.", "e_damaged": "PDF ini tidak bisa dibaca. Mungkin rusak.", "e_memory": "Memori perangkat Anda tidak cukup untuk file ini. Tutup tab lain, atau gunakan komputer.", "e_check": "Salinan kecil tidak lolos pemeriksaan terhadap file asli, jadi tidak ditawarkan. File Anda tidak berubah.", "e_old": "Browser Anda terlalu lama untuk alat ini. Silakan perbarui.", "e_load": "Sebagian alat tidak bisa dimuat. Periksa koneksi Anda dan coba lagi.", "e_read": "File tidak bisa dibaca. Pilih lagi.", "e_toobig": "File ini lebih dari 300 MB, terlalu besar untuk browser."}</script>
+<script src="/tools/assets/pdf/pdf-tool.js?v=e6f64618"></script>
+</body>
+</html>

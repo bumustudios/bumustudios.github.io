@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; form-action 'none'; base-uri 'none'">
+<title>Comprimir PDF a 100 KB, 200 KB o el tamaño que quieras, sin subirlo</title>
+<meta name="description" content="Reduce un PDF a 100, 200, 500 KB, 1 MB o el límite que escribas. Funciona en tu navegador, no se sube nada y el texto sigue siendo texto siempre que se puede.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://bumustudios.github.io/tools/compress-pdf-to-kb/es/">
+<link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/compress-pdf-to-kb/">
+<link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/compress-pdf-to-kb/es/">
+<link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/compress-pdf-to-kb/hi/">
+<link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/compress-pdf-to-kb/id/">
+<link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/compress-pdf-to-kb/pt/">
+<link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/compress-pdf-to-kb/tr/">
+<link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/compress-pdf-to-kb/">
+<link rel="icon" type="image/png" href="/pdfshrink/assets/icon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BumuStudios">
+<meta property="og:title" content="Comprimir PDF a 100 KB, 200 KB o el tamaño que quieras, sin subirlo">
+<meta property="og:description" content="Reduce un PDF a 100, 200, 500 KB, 1 MB o el límite que escribas. Funciona en tu navegador, no se sube nada y el texto sigue siendo texto siempre que se puede.">
+<meta property="og:url" content="https://bumustudios.github.io/tools/compress-pdf-to-kb/es/">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/tools/assets/pdf/pdf.css?v=15ed36f8">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "@id": "https://bumustudios.github.io/tools/compress-pdf-to-kb/es/#tool",
+   "name": "Comprimir PDF a KB",
+   "description": "Reduce un PDF a 100, 200, 500 KB, 1 MB o el límite que escribas. Funciona en tu navegador, no se sube nada y el texto sigue siendo texto siempre que se puede.",
+   "url": "https://bumustudios.github.io/tools/compress-pdf-to-kb/es/",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "Requires JavaScript",
+   "inLanguage": "es",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "featureList": [
+    "Límite de 100 KB, 200 KB, 500 KB, 1 MB o tu propio número",
+    "Primero se reducen las imágenes; el texto sigue siendo seleccionable",
+    "Tamaño antes y después, con vista previa de la primera página",
+    "Funciona en el navegador, sin subir archivos"
+   ],
+   "dateModified": "2027-01-01",
+   "publisher": {
+    "@type": "Organization",
+    "name": "BumuStudios",
+    "url": "https://bumustudios.github.io/",
+    "email": "bumustudios@gmail.com"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "BumuStudios",
+     "item": "https://bumustudios.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Herramientas",
+     "item": "https://bumustudios.github.io/tools/es/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Comprimir PDF a KB",
+     "item": "https://bumustudios.github.io/tools/compress-pdf-to-kb/es/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://bumustudios.github.io/tools/compress-pdf-to-kb/es/#faq",
+   "inLanguage": "es",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Cómo comprimo un PDF a 200 KB sin perder calidad?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El texto conserva toda su calidad. Las fotos y los escaneos sí pierden algo de detalle, porque son lo que más pesa. La herramienta empieza por el ajuste más suave y solo avanza lo que pide el límite, así que elige el número del formulario y no uno menor."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Por qué mi PDF no baja de 100 KB?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Normalmente tiene muchas páginas, o fuentes y dibujos que ya pesan más que el límite. La herramienta te dice cuál es el caso y hasta dónde llegó. Puede ayudar un límite más alto, menos páginas o convertir las páginas en imágenes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Se envía mi PDF a un servidor?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. La página carga su programa desde este sitio y tu navegador hace el trabajo en tu propio dispositivo. Tu archivo no se envía a ninguna parte."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Podré seleccionar el texto después?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, si el original tenía texto de verdad y no convertiste las páginas en imágenes. Un escaneo es una imagen desde el principio y no contiene texto que seleccionar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿200 KB son 200.000 o 204.800 bytes?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Los sitios web cuentan de las dos formas. La herramienta usa el número menor, 200.000 bytes, y así el resultado cumple en ambos casos."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<nav class="top" aria-label="Idioma">
+<a class="brand" href="/">BumuStudios</a>
+<ul class="langs">
+<li><a href="/tools/compress-pdf-to-kb/" hreflang="en" lang="en">English</a></li>
+<li><a href="/tools/compress-pdf-to-kb/es/" hreflang="es" lang="es" aria-current="page">Español</a></li>
+<li><a href="/tools/compress-pdf-to-kb/hi/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/tools/compress-pdf-to-kb/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/tools/compress-pdf-to-kb/pt/" hreflang="pt" lang="pt">Português</a></li>
+<li><a href="/tools/compress-pdf-to-kb/tr/" hreflang="tr" lang="tr">Türkçe</a></li>
+</ul>
+</nav>
+<main id="main">
+<ol class="crumbs"><li><a href="/">BumuStudios</a></li><li><a href="/tools/es/">Herramientas</a></li></ol>
+<h1>Comprime un PDF a 100 KB, 200 KB o el tamaño que quieras</h1>
+<p class="lede">¿El formulario pide un archivo más pequeño? Elige tu PDF y el límite. Recibes una copia que no lo supera, o una respuesta clara sobre hasta dónde se puede reducir.</p>
+<div id="tool">
+<noscript><p><b>Esta herramienta necesita JavaScript. Actívalo para esta página.</b></p></noscript>
+<form id="form" novalidate>
+<label id="zone"><input type="file" id="files" accept="application/pdf,.pdf" aria-describedby="safe"><b>Elige un PDF</b><span>o suéltalo aquí</span></label>
+<p id="chosen"></p>
+<fieldset><legend>Tamaño máximo</legend><div class="pills"><label><input type="radio" name="kb" value="100">100 KB</label><label><input type="radio" name="kb" value="200" checked>200 KB</label><label><input type="radio" name="kb" value="500">500 KB</label><label><input type="radio" name="kb" value="1000">1 MB</label><span class="own"><label><input type="radio" name="kb" value="own" id="kb-own">Otro:</label><input type="text" inputmode="decimal" id="own" value="300" aria-label="Tu propio límite en KB" autocomplete="off"><span aria-hidden="true">KB</span></span></div>
+<p class="note">1 KB se cuenta como 1.000 bytes, así el archivo cumple con las dos formas de contar.</p></fieldset>
+<button class="main" id="go" type="submit" disabled>Comprimir</button>
+</form>
+<div hidden><p id="bartext"></p><progress id="bar" max="1" value="0" aria-label="Progreso"></progress></div>
+<button type="button" id="stop" hidden>Detener</button>
+<p id="status" role="status" aria-live="polite"></p>
+<div id="out" hidden></div>
+<p class="safe" id="safe">Tu PDF se queda en este dispositivo. No se sube nada.</p>
+</div>
+
+<section aria-labelledby="how"><h2 id="how">Cómo reducir un PDF a un límite en KB</h2>
+<ol class="steps">
+<li>Toca <b>Elige un PDF</b> o suelta el archivo en la página.</li>
+<li>Elige 100 KB, 200 KB, 500 KB o 1 MB, o escribe el límite de tu formulario.</li>
+<li>Toca <b>Comprimir</b>. La herramienta busca el ajuste más suave que cabe.</li>
+<li>Compara los tamaños, mira la vista previa y toca <b>Guardar PDF</b>. Tu archivo original no cambia.</li>
+</ol></section>
+<section aria-labelledby="limits"><h2 id="limits">Conviene saber</h2>
+<ul class="plain">
+<li>Los escaneos y los PDF con fotos son los que más se reducen. Un PDF solo de texto suele ser pequeño ya.</li>
+<li>Solo se vuelven a guardar las imágenes, con menos píxeles y menos calidad. El texto, los enlaces y los campos de formulario quedan como están.</li>
+<li>Si no basta, puedes convertir cada página en una imagen. La herramienta pregunta antes, porque entonces el texto ya no se puede seleccionar ni buscar.</li>
+<li>Los escaneos en blanco y negro, las imágenes en colores de imprenta (CMYK) y algunos tipos poco comunes se dejan como están.</li>
+<li>Aquí no se puede abrir un PDF con contraseña. Una firma digital deja de ser válida en la copia reducida, como en cualquier archivo modificado.</li>
+<li>Los archivos muy grandes necesitan mucha memoria. En un teléfono, cierra antes las demás pestañas.</li>
+</ul></section>
+<section aria-labelledby="faq"><h2 id="faq">Preguntas</h2>
+<div class="faq">
+<div><h3>¿Cómo comprimo un PDF a 200 KB sin perder calidad?</h3><p>El texto conserva toda su calidad. Las fotos y los escaneos sí pierden algo de detalle, porque son lo que más pesa. La herramienta empieza por el ajuste más suave y solo avanza lo que pide el límite, así que elige el número del formulario y no uno menor.</p></div>
+<div><h3>¿Por qué mi PDF no baja de 100 KB?</h3><p>Normalmente tiene muchas páginas, o fuentes y dibujos que ya pesan más que el límite. La herramienta te dice cuál es el caso y hasta dónde llegó. Puede ayudar un límite más alto, menos páginas o convertir las páginas en imágenes.</p></div>
+<div><h3>¿Se envía mi PDF a un servidor?</h3><p>No. La página carga su programa desde este sitio y tu navegador hace el trabajo en tu propio dispositivo. Tu archivo no se envía a ninguna parte.</p></div>
+<div><h3>¿Podré seleccionar el texto después?</h3><p>Sí, si el original tenía texto de verdad y no convertiste las páginas en imágenes. Un escaneo es una imagen desde el principio y no contiene texto que seleccionar.</p></div>
+<div><h3>¿200 KB son 200.000 o 204.800 bytes?</h3><p>Los sitios web cuentan de las dos formas. La herramienta usa el número menor, 200.000 bytes, y así el resultado cumple en ambos casos.</p></div>
+</div></section>
+<section aria-labelledby="more"><h2 id="more">Más ayuda</h2>
+<ul class="cards">
+<li><a href="/pdfshrink/guides/pdf-not-getting-smaller/es/"><b>Por qué un PDF no se hace más pequeño</b><span>Las causas más comunes y qué puedes hacer en cada caso.</span></a></li>
+<li><a href="/tools/compress-image-to-kb/es/"><b>Comprimir imagen a KB</b><span>Lo mismo para fotos JPG, PNG y WebP.</span></a></li>
+</ul></section>
+<aside class="app"><img src="/pdfshrink/assets/icon-192.png" width="48" height="48" alt="" loading="lazy"><p>En un teléfono Android, <a href="https://play.google.com/store/apps/details?id=com.bumustudios.pdfshrink&amp;hl=es&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=tool-compress-pdf-to-kb&amp;utm_content=es&amp;referrer=utm_source%3Dbumustudios_site%26utm_medium%3Dweb%26utm_campaign%3Dtool-compress-pdf-to-kb%26utm_content%3Des">PdfShrink</a> lo hace sin conexión: eliges el límite y conserva la mayor calidad que cabe. Sin marca de agua y sin cuenta. Es gratis, con anuncios.</p></aside>
+</main>
+<footer>
+<p class="links"><a href="/tools/es/">Todas las herramientas</a><a href="/">Apps de BumuStudios</a><a href="mailto:bumustudios@gmail.com">Contacto: bumustudios@gmail.com</a></p>
+<p>© 2027 BumuStudios · Actualizado <time datetime="2027-01-01">2027-01-01</time></p>
+<p>Google Play es una marca comercial de Google LLC.</p>
+</footer>
+<script type="application/json" id="tool-text">{"nofile": "Primero elige un PDF.", "badkb": "Escribe un límite entre 20 y 100000 KB.", "working": "Trabajando en tu PDF…", "checking": "Comprobando el resultado…", "drawing": "Página {i} de {n}…", "stopped": "Detenido. No se guardó nada.", "already": "Este PDF ocupa {size}, así que ya está por debajo de {limit}. Puedes usarlo tal cual.", "result": "{before} → {after}", "under": "Por debajo de tu límite de {limit}.", "over": "Todavía por encima de tu límite de {limit}.", "n_clean": "No cambió nada de lo que se ve. Los datos solo se guardaron de forma más compacta.", "n_one": "1 imagen se guardó más pequeña.", "n_images": "{n} imágenes se guardaron más pequeñas.", "n_text": "El texto sigue siendo texto: puedes seleccionarlo y buscar en él.", "n_left1": "1 imagen quedó como estaba, porque su tipo no se puede reducir aquí.", "n_left": "{n} imágenes quedaron como estaban, porque su tipo no se puede reducir aquí.", "n_gray": "Para llegar a este tamaño, las imágenes ahora son grises.", "n_rough": "Las imágenes perdieron mucho detalle. Amplía y revisa la letra pequeña antes de enviar el archivo.", "n_signed": "Este PDF tiene una firma digital. En la copia reducida no es válida.", "n_raster": "Cada página es ahora una imagen. El texto no se puede seleccionar ni buscar, y los enlaces y campos de formulario ya no funcionan.", "n_page": "Comprobado: la copia se abre y tiene 1 página del mismo tamaño.", "n_pages": "Comprobado: la copia se abre y tiene las mismas {n} páginas.", "w_same": "Este PDF ya es compacto. Guardarlo de nuevo no lo reduce.", "w_rest": "Aun sin imágenes, el texto, las fuentes y los dibujos ocupan unos {size}.", "w_left": "Solo las imágenes que esta herramienta no puede cambiar ya ocupan unos {size}.", "w_images": "Este es el tamaño más pequeño con el ajuste más fuerte para las imágenes.", "w_none": "No contiene imágenes que se puedan reducir.", "save": "Guardar PDF", "saveover": "Guardar esta versión ({size})", "open": "Abrir", "preview": "Primera página del resultado", "o_head": "¿Convertir las páginas en imágenes?", "o_text": "Puede reducir el archivo, sobre todo si tiene dibujos complicados y muchas fuentes. Pero el texto ya no se podrá seleccionar ni buscar, y se verá menos nítido.", "o_go": "Convertir las páginas en imágenes", "notless": "Como imágenes, las páginas ocuparían {size}. No es menos que {was}, así que no se usó.", "e_notpdf": "Este archivo no es un PDF.", "e_locked": "Este PDF está protegido con contraseña. Quita la protección en el programa que lo creó y vuelve a intentarlo.", "e_damaged": "No se pudo leer este PDF. Puede estar dañado.", "e_memory": "Tu dispositivo se quedó sin memoria con este archivo. Cierra otras pestañas o usa un ordenador.", "e_check": "La copia reducida no superó la comparación con tu original, así que no se ofrece. Tu archivo no ha cambiado.", "e_old": "Tu navegador es demasiado antiguo para esta herramienta. Actualízalo.", "e_load": "No se pudo cargar una parte de la herramienta. Revisa tu conexión e inténtalo de nuevo.", "e_read": "No se pudo leer el archivo. Elígelo otra vez.", "e_toobig": "Este archivo supera los 300 MB, demasiado para un navegador."}</script>
+<script src="/tools/assets/pdf/pdf-tool.js?v=e6f64618"></script>
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; form-action 'none'; base-uri 'none'">
+<title>PDF küçültme: 100 KB, 200 KB ya da istediğiniz boyut, yüklemeden</title>
+<meta name="description" content="PDF boyutunu 100, 200, 500 KB&#x27;a, 1 MB&#x27;a ya da yazdığınız sınıra düşürün. Tarayıcınızda çalışır, hiçbir yere yüklenmez; yazılar mümkün oldukça gerçek yazı kalır.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://bumustudios.github.io/tools/compress-pdf-to-kb/tr/">
+<link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/compress-pdf-to-kb/">
+<link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/compress-pdf-to-kb/es/">
+<link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/compress-pdf-to-kb/hi/">
+<link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/compress-pdf-to-kb/id/">
+<link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/compress-pdf-to-kb/pt/">
+<link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/compress-pdf-to-kb/tr/">
+<link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/compress-pdf-to-kb/">
+<link rel="icon" type="image/png" href="/pdfshrink/assets/icon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BumuStudios">
+<meta property="og:title" content="PDF küçültme: 100 KB, 200 KB ya da istediğiniz boyut, yüklemeden">
+<meta property="og:description" content="PDF boyutunu 100, 200, 500 KB&#x27;a, 1 MB&#x27;a ya da yazdığınız sınıra düşürün. Tarayıcınızda çalışır, hiçbir yere yüklenmez; yazılar mümkün oldukça gerçek yazı kalır.">
+<meta property="og:url" content="https://bumustudios.github.io/tools/compress-pdf-to-kb/tr/">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/tools/assets/pdf/pdf.css?v=15ed36f8">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "@id": "https://bumustudios.github.io/tools/compress-pdf-to-kb/tr/#tool",
+   "name": "PDF'i KB'a göre küçült",
+   "description": "PDF boyutunu 100, 200, 500 KB'a, 1 MB'a ya da yazdığınız sınıra düşürün. Tarayıcınızda çalışır, hiçbir yere yüklenmez; yazılar mümkün oldukça gerçek yazı kalır.",
+   "url": "https://bumustudios.github.io/tools/compress-pdf-to-kb/tr/",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "Requires JavaScript",
+   "inLanguage": "tr",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "featureList": [
+    "100 KB, 200 KB, 500 KB, 1 MB ya da kendi sayınız",
+    "Önce resimler küçülür, yazılar seçilebilir kalır",
+    "Önceki ve sonraki boyut, ilk sayfanın önizlemesi",
+    "Tarayıcıda çalışır, dosya yüklenmez"
+   ],
+   "dateModified": "2027-01-01",
+   "publisher": {
+    "@type": "Organization",
+    "name": "BumuStudios",
+    "url": "https://bumustudios.github.io/",
+    "email": "bumustudios@gmail.com"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "BumuStudios",
+     "item": "https://bumustudios.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Araçlar",
+     "item": "https://bumustudios.github.io/tools/tr/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "PDF'i KB'a göre küçült",
+     "item": "https://bumustudios.github.io/tools/compress-pdf-to-kb/tr/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://bumustudios.github.io/tools/compress-pdf-to-kb/tr/#faq",
+   "inLanguage": "tr",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "PDF kalitesi bozulmadan 200 KB'a nasıl düşürülür?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yazıların kalitesi hiç değişmez. Fotoğraf ve taramalar biraz ayrıntı kaybeder, çünkü dosyayı büyüten onlardır. Araç en hafif ayardan başlar ve yalnızca sınırın gerektirdiği kadar ilerler; bu yüzden formda yazan sayıyı seçin, daha küçüğünü değil."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "PDF'im neden 100 KB'ın altına inmiyor?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Genelde ya çok sayfası vardır ya da yazı tipleri ve çizimler tek başına sınırı aşar. Araç hangisi olduğunu ve dosyanın ne kadar küçüldüğünü söyler. Daha yüksek bir sınır, daha az sayfa ya da sayfaları resme çevirmek işe yarayabilir."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "PDF'im bir sunucuya gönderiliyor mu?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. Sayfa kendi programını bu siteden yükler, işi ise tarayıcınız sizin cihazınızda yapar. Dosyanız hiçbir yere gönderilmez."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Küçülttükten sonra yazıyı seçebilir miyim?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Evet, asıl dosyada gerçek yazı varsa ve sayfaları resme çevirmediyseniz. Taranmış belge baştan beri resimdir; içinde seçilecek yazı yoktur."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "200 KB, 200.000 bayt mı yoksa 204.800 bayt mı?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Siteler iki türlü de sayar. Araç küçük olanı, yani 200.000 baytı kullanır; sonuç iki durumda da sınırın altında kalır."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<nav class="top" aria-label="Dil">
+<a class="brand" href="/">BumuStudios</a>
+<ul class="langs">
+<li><a href="/tools/compress-pdf-to-kb/" hreflang="en" lang="en">English</a></li>
+<li><a href="/tools/compress-pdf-to-kb/es/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/tools/compress-pdf-to-kb/hi/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/tools/compress-pdf-to-kb/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/tools/compress-pdf-to-kb/pt/" hreflang="pt" lang="pt">Português</a></li>
+<li><a href="/tools/compress-pdf-to-kb/tr/" hreflang="tr" lang="tr" aria-current="page">Türkçe</a></li>
+</ul>
+</nav>
+<main id="main">
+<ol class="crumbs"><li><a href="/">BumuStudios</a></li><li><a href="/tools/tr/">Araçlar</a></li></ol>
+<h1>PDF&#x27;i 100 KB, 200 KB ya da istediğiniz boyuta küçültün</h1>
+<p class="lede">Form daha küçük bir dosya mı istiyor? PDF&#x27;inizi ve sınırı seçin. O sayıyı aşmayan bir kopya alırsınız; olmuyorsa ne kadar küçülebildiğini açıkça görürsünüz.</p>
+<div id="tool">
+<noscript><p><b>Bu araç için JavaScript gerekir. Lütfen bu sayfa için açın.</b></p></noscript>
+<form id="form" novalidate>
+<label id="zone"><input type="file" id="files" accept="application/pdf,.pdf" aria-describedby="safe"><b>PDF seçin</b><span>ya da buraya bırakın</span></label>
+<p id="chosen"></p>
+<fieldset><legend>En büyük boyut</legend><div class="pills"><label><input type="radio" name="kb" value="100">100 KB</label><label><input type="radio" name="kb" value="200" checked>200 KB</label><label><input type="radio" name="kb" value="500">500 KB</label><label><input type="radio" name="kb" value="1000">1 MB</label><span class="own"><label><input type="radio" name="kb" value="own" id="kb-own">Başka:</label><input type="text" inputmode="decimal" id="own" value="300" aria-label="KB olarak kendi sınırınız" autocomplete="off"><span aria-hidden="true">KB</span></span></div>
+<p class="note">1 KB, 1.000 bayt sayılır; böylece dosya iki sayma biçiminde de sınırı geçmez.</p></fieldset>
+<button class="main" id="go" type="submit" disabled>Küçült</button>
+</form>
+<div hidden><p id="bartext"></p><progress id="bar" max="1" value="0" aria-label="İlerleme"></progress></div>
+<button type="button" id="stop" hidden>Durdur</button>
+<p id="status" role="status" aria-live="polite"></p>
+<div id="out" hidden></div>
+<p class="safe" id="safe">PDF&#x27;iniz bu cihazda kalır. Hiçbir yere yüklenmez.</p>
+</div>
+
+<section aria-labelledby="how"><h2 id="how">PDF boyutu KB sınırına nasıl düşürülür?</h2>
+<ol class="steps">
+<li><b>PDF seçin</b> alanına dokunun ya da dosyayı sayfaya bırakın.</li>
+<li>100 KB, 200 KB, 500 KB ya da 1 MB'ı seçin veya formda yazan sınırı girin.</li>
+<li><b>Küçült</b> düğmesine dokunun. Araç, sınıra sığan en hafif ayarı arar.</li>
+<li>Boyutları karşılaştırın, önizlemeye bakın, sonra <b>PDF'i kaydet</b> düğmesine dokunun. Asıl dosyanız değişmez.</li>
+</ol></section>
+<section aria-labelledby="limits"><h2 id="limits">Bilmeniz gerekenler</h2>
+<ul class="plain">
+<li>En çok taranmış belgeler ve fotoğraflı PDF&#x27;ler küçülür. Yalnızca yazıdan oluşan bir PDF genelde zaten küçüktür.</li>
+<li>Yalnızca resimler, daha az piksel ve daha düşük kaliteyle yeniden kaydedilir. Yazılar, bağlantılar ve form alanları olduğu gibi kalır.</li>
+<li>Bu yetmezse her sayfayı resme çevirebilirsiniz. Araç önce sorar, çünkü o zaman yazı seçilemez ve aranamaz.</li>
+<li>Siyah beyaz taramalar, baskı renklerindeki (CMYK) resimler ve seyrek görülen birkaç tür olduğu gibi bırakılır.</li>
+<li>Parolalı PDF burada açılamaz. Dijital imza, değiştirilen her dosyada olduğu gibi küçük kopyada da geçersiz olur.</li>
+<li>Çok büyük dosyalar çok bellek ister. Telefonda önce diğer sekmeleri kapatın.</li>
+</ul></section>
+<section aria-labelledby="faq"><h2 id="faq">Sorular</h2>
+<div class="faq">
+<div><h3>PDF kalitesi bozulmadan 200 KB&#x27;a nasıl düşürülür?</h3><p>Yazıların kalitesi hiç değişmez. Fotoğraf ve taramalar biraz ayrıntı kaybeder, çünkü dosyayı büyüten onlardır. Araç en hafif ayardan başlar ve yalnızca sınırın gerektirdiği kadar ilerler; bu yüzden formda yazan sayıyı seçin, daha küçüğünü değil.</p></div>
+<div><h3>PDF&#x27;im neden 100 KB&#x27;ın altına inmiyor?</h3><p>Genelde ya çok sayfası vardır ya da yazı tipleri ve çizimler tek başına sınırı aşar. Araç hangisi olduğunu ve dosyanın ne kadar küçüldüğünü söyler. Daha yüksek bir sınır, daha az sayfa ya da sayfaları resme çevirmek işe yarayabilir.</p></div>
+<div><h3>PDF&#x27;im bir sunucuya gönderiliyor mu?</h3><p>Hayır. Sayfa kendi programını bu siteden yükler, işi ise tarayıcınız sizin cihazınızda yapar. Dosyanız hiçbir yere gönderilmez.</p></div>
+<div><h3>Küçülttükten sonra yazıyı seçebilir miyim?</h3><p>Evet, asıl dosyada gerçek yazı varsa ve sayfaları resme çevirmediyseniz. Taranmış belge baştan beri resimdir; içinde seçilecek yazı yoktur.</p></div>
+<div><h3>200 KB, 200.000 bayt mı yoksa 204.800 bayt mı?</h3><p>Siteler iki türlü de sayar. Araç küçük olanı, yani 200.000 baytı kullanır; sonuç iki durumda da sınırın altında kalır.</p></div>
+</div></section>
+<section aria-labelledby="more"><h2 id="more">Diğer yardımcılar</h2>
+<ul class="cards">
+<li><a href="/pdfshrink/guides/pdf-not-getting-smaller/tr/"><b>PDF neden küçülmüyor?</b><span>Sık görülen nedenler ve her birinde ne yapabileceğiniz.</span></a></li>
+<li><a href="/tools/compress-image-to-kb/tr/"><b>Resmi KB&#x27;a göre küçült</b><span>JPG, PNG ve WebP fotoğraflar için aynı iş.</span></a></li>
+</ul></section>
+<aside class="app"><img src="/pdfshrink/assets/icon-192.png" width="48" height="48" alt="" loading="lazy"><p>Android telefonda <a href="https://play.google.com/store/apps/details?id=com.bumustudios.pdfshrink&amp;hl=tr&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=tool-compress-pdf-to-kb&amp;utm_content=tr&amp;referrer=utm_source%3Dbumustudios_site%26utm_medium%3Dweb%26utm_campaign%3Dtool-compress-pdf-to-kb%26utm_content%3Dtr">PdfShrink</a> bunu internetsiz yapar: sınırı seçersiniz, sığan en yüksek kaliteyi korur. Filigran yok, hesap yok. Reklamlı ve ücretsizdir.</p></aside>
+</main>
+<footer>
+<p class="links"><a href="/tools/tr/">Tüm araçlar</a><a href="/">BumuStudios uygulamaları</a><a href="mailto:bumustudios@gmail.com">İletişim: bumustudios@gmail.com</a></p>
+<p>© 2027 BumuStudios · Güncelleme <time datetime="2027-01-01">2027-01-01</time></p>
+<p>Google Play, Google LLC&#x27;nin ticari markasıdır.</p>
+</footer>
+<script type="application/json" id="tool-text">{"nofile": "Önce bir PDF seçin.", "badkb": "20 ile 100000 KB arasında bir sınır yazın.", "working": "PDF'iniz işleniyor…", "checking": "Sonuç denetleniyor…", "drawing": "Sayfa {i} / {n}…", "stopped": "Durduruldu. Hiçbir şey kaydedilmedi.", "already": "Bu PDF {size}, yani zaten {limit} sınırının altında. Olduğu gibi kullanabilirsiniz.", "result": "{before} → {after}", "under": "{limit} sınırınızın altında.", "over": "Hâlâ {limit} sınırınızın üstünde.", "n_clean": "Görünen hiçbir şey değişmedi. Veriler yalnızca daha sıkı saklandı.", "n_one": "1 resim daha küçük kaydedildi.", "n_images": "{n} resim daha küçük kaydedildi.", "n_text": "Yazı hâlâ gerçek yazı: seçebilir ve arayabilirsiniz.", "n_left1": "1 resim olduğu gibi kaldı, çünkü bu tür burada küçültülemiyor.", "n_left": "{n} resim olduğu gibi kaldı, çünkü bu türler burada küçültülemiyor.", "n_gray": "Bu boyuta inmek için resimler griye çevrildi.", "n_rough": "Resimler çok ayrıntı kaybetti. Dosyayı göndermeden önce yakınlaştırıp küçük yazılara bakın.", "n_signed": "Bu PDF'te dijital imza var. Küçük kopyada geçerli değildir.", "n_raster": "Her sayfa artık bir resim. Yazı seçilemez ve aranamaz; bağlantılar ve form alanları çalışmaz.", "n_page": "Denetlendi: kopya açılıyor, aynı boyutta 1 sayfası var.", "n_pages": "Denetlendi: kopya açılıyor, aynı {n} sayfası var.", "w_same": "Bu PDF zaten sıkıştırılmış. Yeniden kaydetmek onu küçültmüyor.", "w_rest": "Resimler olmadan bile yazılar, yazı tipleri ve çizimler yaklaşık {size} tutuyor.", "w_left": "Yalnızca bu aracın değiştiremediği resimler yaklaşık {size} tutuyor.", "w_images": "Resimler için en güçlü ayarla ulaşılan en küçük boyut bu.", "w_none": "İçinde küçültülebilecek resim yok.", "save": "PDF'i kaydet", "saveover": "Bu kopyayı kaydet ({size})", "open": "Aç", "preview": "Sonucun ilk sayfası", "o_head": "Sayfalar resme çevrilsin mi?", "o_text": "Bu, özellikle karmaşık çizimler ve çok sayıda yazı tipi olan dosyaları küçültebilir. Ama yazı artık seçilemez ve aranamaz, ayrıca daha az keskin görünür.", "o_go": "Sayfaları resme çevir", "notless": "Sayfalar resim olarak {size} tutardı. Bu {was} boyutundan küçük olmadığı için kullanılmadı.", "e_notpdf": "Bu dosya PDF değil.", "e_locked": "Bu PDF parolayla korunuyor. Korumayı, dosyayı oluşturan programda kaldırıp yeniden deneyin.", "e_damaged": "Bu PDF okunamadı. Bozuk olabilir.", "e_memory": "Cihazınızın belleği bu dosyaya yetmedi. Diğer sekmeleri kapatın ya da bir bilgisayar kullanın.", "e_check": "Küçük kopya asıl dosyayla karşılaştırmayı geçemedi, bu yüzden sunulmuyor. Dosyanız değişmedi.", "e_old": "Tarayıcınız bu araç için çok eski. Lütfen güncelleyin.", "e_load": "Aracın bir parçası yüklenemedi. Bağlantınızı kontrol edip yeniden deneyin.", "e_read": "Dosya okunamadı. Yeniden seçin.", "e_toobig": "Bu dosya 300 MB'tan büyük; tarayıcı için fazla."}</script>
+<script src="/tools/assets/pdf/pdf-tool.js?v=e6f64618"></script>
+</body>
+</html>

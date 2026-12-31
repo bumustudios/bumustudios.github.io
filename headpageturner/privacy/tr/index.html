@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası: Head Page Turner</title>
+<meta name="description" content="Android nota okuyucu Head Page Turner için gizlilik politikası. Kamera yalnız cihazda okunur; internet izni, hesap ve reklam yok.">
+<meta name="color-scheme" content="light dark">
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f4f6f8;
+    --surface-strong: #e9eef2;
+    --text: #14181c;
+    --muted: #55606a;
+    --rule: #d9e0e6;
+    --accent: #8a6216;
+    --accent-soft: #f7ecd6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111417;
+      --surface: #191d21;
+      --surface-strong: #22282d;
+      --text: #e8ecef;
+      --muted: #a3adb6;
+      --rule: #2c3338;
+      --accent: #e0b25a;
+      --accent-soft: #2c241a;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    padding: 1.75rem 1.15rem 4rem;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 44rem; margin: 0 auto; }
+  header { border-bottom: 1px solid var(--rule); padding-bottom: 1.25rem; margin-bottom: 1.5rem; }
+  h1 { font-size: 1.85rem; line-height: 1.25; margin: 0 0 .4rem; letter-spacing: -.02em; }
+  h2 {
+    font-size: 1.2rem; line-height: 1.3; margin: 2.4rem 0 .7rem;
+    letter-spacing: -.01em; padding-top: .2rem;
+  }
+  h3 { font-size: 1rem; margin: 1.6rem 0 .4rem; }
+  p, ul, ol { margin: 0 0 1rem; }
+  ul, ol { padding-left: 1.35rem; }
+  li { margin-bottom: .45rem; }
+  a { color: var(--accent); text-overflow: ellipsis; overflow-wrap: break-word; }
+  a:hover { text-decoration: none; }
+  .lede { font-size: 1.05rem; color: var(--muted); margin-bottom: 0; }
+  .dates { font-size: .9rem; color: var(--muted); margin: .9rem 0 0; }
+  .dates span { white-space: nowrap; }
+  .callout {
+    background: var(--accent-soft);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    padding: 1rem 1.15rem .35rem;
+    margin: 1.5rem 0 2rem;
+  }
+  .callout p:last-child { margin-bottom: .65rem; }
+  .callout strong { font-weight: 650; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    padding: 1rem 1.15rem .3rem;
+    margin: 1.1rem 0 1.4rem;
+  }
+  .card p:last-child, .card ul:last-child { margin-bottom: 1rem; }
+  code {
+    background: var(--surface-strong);
+    padding: .12em .38em;
+    border-radius: 4px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: .88em;
+  }
+  .table-wrap { overflow-x: auto; margin: 1rem 0 1.4rem; }
+  table { border-collapse: collapse; width: 100%; min-width: 30rem; font-size: .95rem; }
+  th, td { text-align: left; padding: .6rem .7rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-weight: 650; background: var(--surface); }
+  .lang { font-size: .93rem; margin: 0 0 1.5rem; }
+  .lang .sep { color: var(--muted); margin: 0 .45rem; }
+  footer {
+    margin-top: 3rem; padding-top: 1.25rem;
+    border-top: 1px solid var(--rule);
+    font-size: .88rem; color: var(--muted);
+  }
+  @media (min-width: 40rem) {
+    body { padding: 3rem 2rem 5rem; font-size: 18px; }
+    h1 { font-size: 2.25rem; }
+  }
+</style>
+</head>
+<body>
+<main>
+<header>
+<p><a href="/">BumuStudios</a> · <a href="../">English version</a></p>
+<h1>Gizlilik Politikası: Head Page Turner</h1>
+<p>Uygulama: Başla Sayfa Çevir (Head Page Turner), Android (paket <code>com.bumustudios.headpageturner</code>, Google Play).<br>
+Yürürlük tarihi: 31 Aralık 2026.<br>
+Veri sorumlusu: Burak Gökgöz (BumuStudios), Türkiye, <a href="mailto:bumustudios@gmail.com">bumustudios@gmail.com</a></p>
+</header>
+<p><strong>Kameranın gördüğü cihazından hiç çıkmaz.</strong> Uygulamanın internet izni, hesabı, reklamı ve kullanım ölçümü yok. Geliştiricinin bu uygulama için sunucusu yoktur, uygulamadan ona hiçbir şey ulaşmaz.</p>
+<h2>Kamera</h2>
+<p>Uygulama nota sayfalarını elsiz çevirir. Bunun için, izin verirsen ön kamerayı kullanır:</p>
+<ul>
+<li>Başının eğimini ölçer; yalnız sen açarsan bir gözünün kapalı olup olmadığını ve açık avucunun yüzünün yanında nerede durduğunu da ölçer.</li>
+<li>Kamera yalnız tanıtımda, bir parça açıkken ve ayarlar sayfası açıkken çalışır. Parça listesinde ve uygulama ekranda değilken kapalıdır.</li>
+<li>Her görüntü cihazın belleğinde okunur ve hemen atılır. Hiçbir fotoğraf ya da video gösterilmez, kaydedilmez, gönderilmez.</li>
+<li>Uygulama kim olduğunu tanımaz. Yüz şablonu ya da başka bir biyometrik kimlik oluşturmaz.</li>
+<li>Ölçümü Google ML Kit (yüz) ve Google MediaPipe (el) yapar. İkisi de uygulamanın içinde, cihazda çalışır; internet izni olmadığı için bir şey gönderemezler.</li>
+</ul>
+<p>Kamerayı reddedebilir, izni istediğin zaman telefonun ayarlarından geri alabilirsin. Dokunmak, ses tuşları ve pedal kamerasız da sayfa çevirir.</p>
+<h2>Dosyaların</h2>
+<p>PDF'leri sistemin dosya seçicisinden seçer ya da uygulamaya paylaşırsın. Uygulama bir kopyayı kendi özel alanında tutar, böylece parça internetsiz açılır. Parçayı uygulamadan kaldırınca bu kopya silinir; asıl dosyan değişmez.</p>
+<h2>Cihazda saklananlar</h2>
+<p>Parçalarının adları, kopyaları ve kaldığın sayfa; ayarların ve dilin; sana rahat gelen eğim, sayı olarak; sayfa çevirme sayıları ve elsiz çevirmeyi kullandığın günlerin sayısı (Pro öncesindeki yedi gün için); Pro'nun alınıp alınmadığı. Bunların hiçbiri bir yere gönderilmez ve bulut yedeğine girmez. Uygulamayı kaldırınca hepsi silinir.</p>
+<h2>Satın alma</h2>
+<p>Pro, Google Play üzerinden tek seferlik bir satın almadır. Ödemeyi Google <a href="https://policies.google.com/privacy">kendi gizlilik politikasına</a> göre alır; uygulama yalnız Pro'nun alınıp alınmadığını öğrenir. Geliştirici, Google Play'in her satıcıya gösterdiği sipariş bilgisini görür, kartını asla görmez.</p>
+<h2>Google Play</h2>
+<p>Kurma, güncelleme ve puanlama Google Play'de olur. Google geliştiriciye genel sayılar ve sahibi paylaşmaya izin veren cihazlardan çökme raporları verir; bu, uygulamanın değil cihazının bir ayarıdır.</p>
+<h2>Çocuklar</h2>
+<p>Uygulama genel bir araçtır, çocuklara yönelik değildir. Kimseden veri toplamaz.</p>
+<h2>Hakların</h2>
+<p>KVKK, GDPR ve benzeri yasalara göre kişisel verilerin hakkında bilgi isteyebilir, düzeltilmesini ya da silinmesini talep edebilirsin. Geliştiricide bu uygulamadan sana ait bir veri yoktur; cihazındakini kendin silersin. Sorun olursa <a href="mailto:bumustudios@gmail.com">bumustudios@gmail.com</a> adresine yaz; Kişisel Verileri Koruma Kurumu'na da başvurabilirsin.</p>
+<h2>Değişiklikler</h2>
+<p>Politikadaki değişiklikler yeni tarihle bu sayfada yayımlanır.</p>
+<footer><p>BumuStudios · <a href="mailto:bumustudios@gmail.com">bumustudios@gmail.com</a> · <a href="https://bumustudios.github.io/">bumustudios.github.io</a></p></footer>
+</main>
+</body>
+</html>

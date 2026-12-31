@@ -526,6 +526,8 @@ https://bumustudios.github.io/tools/resize-image/hi/
 https://bumustudios.github.io/tools/resize-image/id/
 https://bumustudios.github.io/tools/resize-image/pt/
 https://bumustudios.github.io/tools/resize-image/tr/
+https://bumustudios.github.io/tools/signature-resizer/
+https://bumustudios.github.io/tools/signature-resizer/hi/
 https://bumustudios.github.io/tools/tr/
 https://bumustudios.github.io/zen2048/privacy/
 https://bumustudios.github.io/zen2048/privacy/tr/

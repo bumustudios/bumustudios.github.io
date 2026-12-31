@@ -4583,6 +4583,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/resize-image/"/>
   </url>
   <url>
+    <loc>https://bumustudios.github.io/tools/signature-resizer/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/signature-resizer/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/signature-resizer/hi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/signature-resizer/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/tools/signature-resizer/hi/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/signature-resizer/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/signature-resizer/hi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/signature-resizer/"/>
+  </url>
+  <url>
     <loc>https://bumustudios.github.io/zen2048/privacy/</loc>
     <lastmod>2026-10-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/zen2048/privacy/"/>

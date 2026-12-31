@@ -389,6 +389,9 @@ Pages:
 - [CDL Test: CDL practice test in English and Spanish, features and FAQ (English)](https://bumustudios.github.io/cdltest/)
 - Same page in [Español](https://bumustudios.github.io/cdltest/es/)
 - [CDL Test privacy policy](https://bumustudios.github.io/cdltest/privacy/)
+- [Free CDL practice test on the web: 20 mixed Class A questions, and a test for each of the eight topics, with answers and reasons](https://bumustudios.github.io/cdltest/practice-test/)
+- [CDL general knowledge practice test, 25 questions](https://bumustudios.github.io/cdltest/practice-test/general-knowledge/)
+- [CDL air brakes practice test, 25 questions](https://bumustudios.github.io/cdltest/practice-test/air-brakes/)
 
 ## Citizenship Test (Android)
 
@@ -415,6 +418,7 @@ Pages:
 - [Citizenship Test: US citizenship civics test practice in English and Spanish, features and FAQ (English)](https://bumustudios.github.io/citizenship/)
 - Same page in [Español](https://bumustudios.github.io/citizenship/es/)
 - [Citizenship Test privacy policy](https://bumustudios.github.io/citizenship/privacy/)
+- [Free US citizenship practice test on the web: 20 civics questions of the 2025 test with every accepted answer](https://bumustudios.github.io/citizenship/practice-test/)
 
 ## Our Baby (Android)
 

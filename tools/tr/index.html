@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; worker-src blob:; style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
-<title>Tarayıcıda çalışan ücretsiz resim araçları: BumuStudios</title>
-<meta name="description" content="Fotoğrafı KB sınırına göre küçült, piksel ya da santimetre olarak boyutlandır veya içindeki konumu sil. İşlem kendi cihazında yapılır, hiçbir şey yüklenmez.">
+<title>Tarayıcıda çalışan resim ve PDF araçları: BumuStudios</title>
+<meta name="description" content="Fotoğrafı ya da PDF dosyasını KB sınırına göre küçült, resmi yeniden boyutlandır veya içindeki konumu sil. İşlem kendi cihazında yapılır, hiçbir şey yüklenmez.">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://bumustudios.github.io/tools/tr/">
 <link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/">
@@ -18,8 +18,8 @@
 <link rel="icon" type="image/png" href="/batchphoto/assets/icon-192.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BumuStudios">
-<meta property="og:title" content="Tarayıcıda çalışan ücretsiz resim araçları: BumuStudios">
-<meta property="og:description" content="Fotoğrafı KB sınırına göre küçült, piksel ya da santimetre olarak boyutlandır veya içindeki konumu sil. İşlem kendi cihazında yapılır, hiçbir şey yüklenmez.">
+<meta property="og:title" content="Tarayıcıda çalışan resim ve PDF araçları: BumuStudios">
+<meta property="og:description" content="Fotoğrafı ya da PDF dosyasını KB sınırına göre küçült, resmi yeniden boyutlandır veya içindeki konumu sil. İşlem kendi cihazında yapılır, hiçbir şey yüklenmez.">
 <meta property="og:url" content="https://bumustudios.github.io/tools/tr/">
 <meta property="og:locale" content="tr_TR">
 <meta name="twitter:card" content="summary">
@@ -31,8 +31,8 @@
   {
    "@type": "CollectionPage",
    "@id": "https://bumustudios.github.io/tools/tr/#page",
-   "name": "Tarayıcıda çalışan ücretsiz resim araçları: BumuStudios",
-   "description": "Fotoğrafı KB sınırına göre küçült, piksel ya da santimetre olarak boyutlandır veya içindeki konumu sil. İşlem kendi cihazında yapılır, hiçbir şey yüklenmez.",
+   "name": "Tarayıcıda çalışan resim ve PDF araçları: BumuStudios",
+   "description": "Fotoğrafı ya da PDF dosyasını KB sınırına göre küçült, resmi yeniden boyutlandır veya içindeki konumu sil. İşlem kendi cihazında yapılır, hiçbir şey yüklenmez.",
    "url": "https://bumustudios.github.io/tools/tr/",
    "inLanguage": "tr",
    "hasPart": [
@@ -50,6 +50,11 @@
      "@type": "WebApplication",
      "name": "Fotoğraftan konumu sil",
      "url": "https://bumustudios.github.io/tools/remove-photo-location/tr/"
+    },
+    {
+     "@type": "WebApplication",
+     "name": "PDF'i KB olarak küçült",
+     "url": "https://bumustudios.github.io/tools/compress-pdf-to-kb/tr/"
     }
    ]
   },
@@ -88,16 +93,17 @@
 </nav>
 <main id="main">
 <ol class="crumbs"><li><a href="/">BumuStudios</a></li></ol>
-<h1>Kendi cihazında çalışan resim araçları</h1>
-<p class="lede">İnternetteki formların ve paylaşılan fotoğrafların istediği işler için üç küçük araç. Birini aç, fotoğraflarını seç, sonucu kaydet. Hesap yok, yükleme yok.</p>
+<h1>Kendi cihazında çalışan resim ve PDF araçları</h1>
+<p class="lede">İnternetteki formların ve paylaşılan fotoğrafların istediği işler için dört küçük araç. Birini aç, dosyalarını seç, sonucu kaydet. Hesap yok, yükleme yok.</p>
 <ul class="cards">
 <li><a href="/tools/compress-image-to-kb/tr/"><b>Resmi KB olarak küçült</b><span>Fotoğrafı 20 KB, 50 KB, 100 KB, 200 KB ya da kendi yazdığın sınıra sıkıştır.</span></a></li>
 <li><a href="/tools/resize-image/tr/"><b>Resim boyutlandır</b><span>Resmi KB, piksel, yüzde, cm ya da inç olarak boyutlandır.</span></a></li>
 <li><a href="/tools/remove-photo-location/tr/"><b>Fotoğraftan konumu sil</b><span>JPG içindeki GPS konumunu ve kamera bilgilerini gör, onlar olmadan bir kopya kaydet.</span></a></li>
+<li><a href="/tools/compress-pdf-to-kb/tr/"><b>PDF&#x27;i KB olarak küçült</b><span>PDF dosyasını 100 KB, 200 KB, 500 KB, 1 MB ya da kendi yazdığın sınıra indir.</span></a></li>
 </ul>
-<section aria-labelledby="private"><h2 id="private">Fotoğraflarına ne oluyor?</h2>
-<p>Tarayıcın fotoğrafları açar ve yeni dosyaları kendi cihazının belleğinde oluşturur. Bu sayfaların onları gönderecek bir yeri yok: dışarıya bağlantıyı kendilerine kapatırlar ve sayfa açıldıktan sonra interneti kapatsan da araçlar çalışmaya devam eder.</p>
-<p>Bu sayfalarda çerez, reklam ve ziyaretçi sayacı yok. Sekmeyi kapattığında kaydetmediğin fotoğraflar ve sonuçlar silinir.</p>
+<section aria-labelledby="private"><h2 id="private">Dosyalarına ne oluyor?</h2>
+<p>Tarayıcın dosyaları açar ve yeni dosyaları kendi cihazının belleğinde oluşturur. Bu sayfaların onları gönderecek bir yeri yok: başka sitelere bağlantıyı kendilerine kapatırlar ve sayfa açıldıktan sonra interneti kapatsan da resim araçları çalışmaya devam eder.</p>
+<p>Bu sayfalarda çerez, reklam ve ziyaretçi sayacı yok. Sekmeyi kapattığında kaydetmediğin dosyalar ve sonuçlar silinir.</p>
 </section>
 </main>
 <footer>

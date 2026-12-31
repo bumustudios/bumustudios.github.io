@@ -500,6 +500,12 @@ https://bumustudios.github.io/tools/compress-image-to-kb/hi/
 https://bumustudios.github.io/tools/compress-image-to-kb/id/
 https://bumustudios.github.io/tools/compress-image-to-kb/pt/
 https://bumustudios.github.io/tools/compress-image-to-kb/tr/
+https://bumustudios.github.io/tools/compress-pdf-to-kb/
+https://bumustudios.github.io/tools/compress-pdf-to-kb/es/
+https://bumustudios.github.io/tools/compress-pdf-to-kb/hi/
+https://bumustudios.github.io/tools/compress-pdf-to-kb/id/
+https://bumustudios.github.io/tools/compress-pdf-to-kb/pt/
+https://bumustudios.github.io/tools/compress-pdf-to-kb/tr/
 https://bumustudios.github.io/tools/es/
 https://bumustudios.github.io/tools/hi/
 https://bumustudios.github.io/tools/id/

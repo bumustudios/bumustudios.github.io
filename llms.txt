@@ -442,6 +442,14 @@ Pages:
 - Same page in [Türkçe](https://bumustudios.github.io/ourbaby/tr/)
 - [Our Baby privacy policy](https://bumustudios.github.io/ourbaby/privacy/)
 
+## Free tools in the browser
+
+They run in the page itself: the file is not uploaded. No account.
+
+- [Compress an image to 20 KB, 50 KB, 100 KB, 200 KB or your own limit](https://bumustudios.github.io/tools/compress-image-to-kb/): JPG, PNG and WebP, one or many photos. ?kb=50 in the address sets the limit.
+- [Resize an image in pixels, percent, cm, mm or inches, with an optional KB limit](https://bumustudios.github.io/tools/resize-image/)
+- [Remove the location (GPS) and camera data from a JPG without changing the picture](https://bumustudios.github.io/tools/remove-photo-location/)
+
 ## How-to guides
 
 Step-by-step guides for single tasks, each with the real steps, screenshots, the limits of the app and a short FAQ. English pages; the same guide in other languages is listed after it.

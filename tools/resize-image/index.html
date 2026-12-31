@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; worker-src blob:; style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Resize image in KB, pixels, cm or inches, no upload</title>
+<meta name="description" content="Resize an image in KB, pixels, percent, cm, mm or inches with DPI. For photos and signatures: keep the proportions, crop or add a white border. Nothing is uploaded.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://bumustudios.github.io/tools/resize-image/">
+<link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/resize-image/">
+<link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/resize-image/es/">
+<link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/resize-image/hi/">
+<link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/resize-image/id/">
+<link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/resize-image/pt/">
+<link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/resize-image/tr/">
+<link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/resize-image/">
+<link rel="icon" type="image/png" href="/batchphoto/assets/icon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BumuStudios">
+<meta property="og:title" content="Resize image in KB, pixels, cm or inches, no upload">
+<meta property="og:description" content="Resize an image in KB, pixels, percent, cm, mm or inches with DPI. For photos and signatures: keep the proportions, crop or add a white border. Nothing is uploaded.">
+<meta property="og:url" content="https://bumustudios.github.io/tools/resize-image/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/tools/assets/tools.css?v=c3fa1e2f">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "@id": "https://bumustudios.github.io/tools/resize-image/#tool",
+   "name": "Resize image",
+   "description": "Resize an image in KB, pixels, percent, cm, mm or inches with DPI. For photos and signatures: keep the proportions, crop or add a white border. Nothing is uploaded.",
+   "url": "https://bumustudios.github.io/tools/resize-image/",
+   "applicationCategory": "MultimediaApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "Requires JavaScript",
+   "inLanguage": "en",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "featureList": [
+    "Pixels, percent, cm, mm and inches with DPI",
+    "Keep proportions, crop or white border",
+    "Optional limit in KB",
+    "Runs in the browser, no upload"
+   ],
+   "dateModified": "2027-01-01",
+   "publisher": {
+    "@type": "Organization",
+    "name": "BumuStudios",
+    "url": "https://bumustudios.github.io/",
+    "email": "bumustudios@gmail.com"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "BumuStudios",
+     "item": "https://bumustudios.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Tools",
+     "item": "https://bumustudios.github.io/tools/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Resize image",
+     "item": "https://bumustudios.github.io/tools/resize-image/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://bumustudios.github.io/tools/resize-image/#faq",
+   "inLanguage": "en",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I resize an image in KB only?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Leave width and height empty and type the largest size in KB. The tool keeps the pixels if it can, lowers the quality, and takes away pixels only when that is not enough."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many pixels is 3.5 × 4.5 cm?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on the DPI. At 300 DPI it is 413 × 531 pixels, at 200 DPI it is 276 × 354. The tool does this sum and writes the DPI into the file."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What DPI should I use?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use the number on your form. If there is none, 300 is common for printing. On a screen only the pixels count."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I make my signature the right size?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sign on white paper, take a photo in good light and crop it close in your gallery. Then type the size from the form here. White border keeps the whole signature and fills the rest with white."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does cropping stretch the face?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The proportions stay as they are. Crop cuts off what does not fit, and White border adds white at the sides."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are my photos sent to a server?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Everything is done by your browser on your own device, and the page keeps working without internet once it is open."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<nav class="top" aria-label="Language">
+<a class="brand" href="/">BumuStudios</a>
+<ul class="langs">
+<li><a href="/tools/resize-image/" hreflang="en" lang="en" aria-current="page">English</a></li>
+<li><a href="/tools/resize-image/es/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/tools/resize-image/hi/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/tools/resize-image/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/tools/resize-image/pt/" hreflang="pt" lang="pt">Português</a></li>
+<li><a href="/tools/resize-image/tr/" hreflang="tr" lang="tr">Türkçe</a></li>
+</ul>
+</nav>
+<main id="main">
+<ol class="crumbs"><li><a href="/">BumuStudios</a></li><li><a href="/tools/">Tools</a></li></ol>
+<h1>Resize an image in KB, pixels, cm or inches</h1>
+<p class="lede">For application photos, signatures and anything else with a fixed size. Type the size, a largest file size in KB, or both, and choose what happens to the edges.</p>
+<div id="tool" data-tool="resize">
+<noscript><p><b>This tool needs JavaScript. Please switch it on for this page.</b></p></noscript>
+<form id="form" novalidate>
+<label id="zone"><input type="file" id="files" multiple accept="image/*,.heic,.heif" aria-describedby="safe"><b>Choose photos</b><span>or drop them here: JPG, PNG, WebP</span></label>
+<p id="chosen"></p>
+<fieldset><legend>New size</legend>
+<div class="grid">
+<label class="wide"><span>Example sizes (check your form)</span><select id="preset"><option value="">Type my own size</option><option value="35 45 mm">Photo 35 × 45 mm</option><option value="2 2 in">Photo 2 × 2 in</option><option value="3 4 cm">Photo 3 × 4 cm</option><option value="3.5 1.5 cm">Signature 3.5 × 1.5 cm</option><option value="1080 1080 px">Square 1080 × 1080</option><option value="1920 1080 px">Wide screen 1920 × 1080</option></select></label>
+<label id="f-w"><span>Width</span><input type="text" inputmode="decimal" id="w" autocomplete="off"></label>
+<label id="f-h"><span>Height</span><input type="text" inputmode="decimal" id="h" autocomplete="off"></label>
+<label id="f-pct" hidden><span>Percent of the original</span><input type="text" inputmode="decimal" id="pct" value="50" autocomplete="off"></label>
+<label><span>Unit</span><select id="unit"><option value="px">pixels</option><option value="%">percent</option><option value="cm">cm</option><option value="mm">mm</option><option value="in">inches</option></select></label>
+<label id="f-dpi" hidden><span>DPI</span><input type="text" inputmode="numeric" id="dpi" value="300" autocomplete="off"></label>
+</div>
+<p class="note">Leave one side empty to keep the proportions. Leave both empty if only the KB limit matters.</p></fieldset>
+<fieldset id="f-shape" hidden><legend>If the proportions differ</legend><div class="pills"><label><input type="radio" name="shape" value="fit" checked>Keep all, fit inside</label><label><input type="radio" name="shape" value="crop">Crop to the exact size</label><label><input type="radio" name="shape" value="pad">White border</label></div></fieldset>
+<fieldset id="f-pos" hidden><label class="f"><span>Move the crop</span><input type="range" id="pos" min="0" max="100" value="50"></label></fieldset>
+<fieldset><legend>File</legend><div class="grid">
+<label class="wide"><span>Format</span><select id="type"><option value="image/jpeg">JPG</option><option value="image/png">PNG (keeps transparency)</option></select></label>
+<label class="wide"><span>Largest size in KB (optional)</span><input type="text" inputmode="decimal" id="max" autocomplete="off"></label></div>
+<p class="note" id="png-note" hidden>The KB limit works with JPG only.</p></fieldset>
+<figure id="preview" hidden><div><canvas id="pcan" width="1" height="1" role="img" aria-label="Preview of the first photo at the new size"></canvas></div><figcaption id="psize"></figcaption></figure>
+<button class="main" id="go" type="submit" disabled>Resize</button>
+</form>
+<p class="safe" id="safe">Your photos stay on this device. Nothing is uploaded.</p>
+<p id="status" role="status" aria-live="polite"></p>
+<ul id="out"></ul>
+<button type="button" id="all" hidden>Save all as ZIP</button>
+</div>
+
+<section aria-labelledby="how"><h2 id="how">How to resize an image for a form</h2>
+<ol class="steps">
+<li>Tap <b>Choose photos</b> and pick one or several.</li>
+<li>Type the width and height and choose pixels, percent, cm, mm or inches. For cm, mm and inches, set the DPI too.</li>
+<li>If the form wants an exact size, choose <b>Crop to the exact size</b> and move the crop until the face is in the right place, or choose <b>White border</b>.</li>
+<li>Type the largest size in KB if there is one, tap <b>Resize</b> and save.</li>
+</ol></section>
+<section aria-labelledby="limits"><h2 id="limits">Good to know</h2>
+<ul class="plain">
+<li>The sizes in the list are only examples. Check your form for its own width, height, DPI and KB.</li>
+<li>With one field empty, the other side follows from the proportions of the photo.</li>
+<li>Making a photo larger adds pixels, not detail. The tool tells you when it had to enlarge.</li>
+<li>With a KB limit your size in pixels stays exactly as you typed it and only the quality goes down. If that is not enough, you see how small the file could get.</li>
+<li>The crop position is the same for all photos of one run. Do photos with different framing one by one.</li>
+<li>The new file does not carry the camera details or the location of the original.</li>
+</ul></section>
+<section aria-labelledby="faq"><h2 id="faq">Questions</h2>
+<div class="faq">
+<div><h3>How do I resize an image in KB only?</h3><p>Leave width and height empty and type the largest size in KB. The tool keeps the pixels if it can, lowers the quality, and takes away pixels only when that is not enough.</p></div>
+<div><h3>How many pixels is 3.5 × 4.5 cm?</h3><p>It depends on the DPI. At 300 DPI it is 413 × 531 pixels, at 200 DPI it is 276 × 354. The tool does this sum and writes the DPI into the file.</p></div>
+<div><h3>What DPI should I use?</h3><p>Use the number on your form. If there is none, 300 is common for printing. On a screen only the pixels count.</p></div>
+<div><h3>How do I make my signature the right size?</h3><p>Sign on white paper, take a photo in good light and crop it close in your gallery. Then type the size from the form here. White border keeps the whole signature and fills the rest with white.</p></div>
+<div><h3>Does cropping stretch the face?</h3><p>No. The proportions stay as they are. Crop cuts off what does not fit, and White border adds white at the sides.</p></div>
+<div><h3>Are my photos sent to a server?</h3><p>No. Everything is done by your browser on your own device, and the page keeps working without internet once it is open.</p></div>
+</div></section>
+<section aria-labelledby="more"><h2 id="more">Other tools</h2>
+<ul class="cards">
+<li><a href="/tools/compress-image-to-kb/"><b>Compress image to KB</b><span>Photo compressor to 20 KB, 50 KB, 100 KB, 200 KB or your own number.</span></a></li>
+<li><a href="/tools/remove-photo-location/"><b>Remove photo location</b><span>See the GPS position and camera details in a JPG and save a copy without them.</span></a></li>
+</ul></section>
+<aside class="app"><img src="/batchphoto/assets/icon-192.png" width="48" height="48" alt=""><p>Hundreds of photos to do? <a href="https://play.google.com/store/apps/details?id=com.bumustudios.batchphoto&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=tool-resize-image&amp;utm_content=en&amp;referrer=utm_source%3Dbumustudios_site%26utm_medium%3Dweb%26utm_campaign%3Dtool-resize-image%26utm_content%3Den">Batch Photo for Android</a> resizes, compresses and renames a whole folder at once, shows every new name and size first, and can undo a batch. It is free for up to 50 photos per batch, with ads.</p></aside>
+</main>
+<footer>
+<p class="links"><a href="/tools/">All tools</a><a href="/">BumuStudios apps</a><a href="mailto:bumustudios@gmail.com">Contact: bumustudios@gmail.com</a></p>
+<p>© 2027 BumuStudios · Updated <time datetime="2027-01-01">2027-01-01</time></p>
+<p>Google Play is a trademark of Google LLC.</p>
+</footer>
+<script type="application/json" id="tool-text">{"chosen": "{n} photos · {size}", "nofile": "Choose a photo first.", "badkb": "Type a limit between 2 and 50000 KB.", "badsize": "Type a width, a height or a limit in KB.", "baddpi": "Type a DPI between 10 and 2400.", "working": "Working on photo {i} of {n}…", "done1": "Done: 1 photo is ready.", "done": "Done: {n} photos are ready.", "failed": "Not possible: {n}. The reason is next to each photo.", "px": "px", "save": "Save", "open": "Open {name} in a new tab", "same": "Already under the limit, so the file was left unchanged.", "alpha": "Transparent areas are white now, because JPG has no transparency.", "up": "Enlarged: the photo had fewer pixels than this size.", "gps": "This photo contains the place where it was taken.", "nogps": "No location found in this file.", "android": "Android may have taken it out before handing the photo to the browser. The original in your gallery can still have it.", "removed": "Found in the original and left out of the copy:", "nothing": "No camera details were found either.", "m_place": "Location", "m_alt": "Altitude", "m_taken": "Date", "m_camera": "Camera", "m_lens": "Lens", "m_serial": "Serial number", "m_software": "Software", "m_owner": "Name", "m_other": "Also", "comment": "comment", "thumb": "preview image", "maker": "maker notes", "tail": "{size} after the picture", "e_decode": "This file could not be opened as a picture. It may be damaged or in a format your browser does not know.", "e_heic": "This is a HEIC photo, and it cannot be opened here. Export it as JPG in your photo app and try again.", "e_avif": "This is an AVIF picture, and your browser cannot open it. Save it as JPG or PNG and try again.", "e_memory": "Your device ran out of memory for this photo. Close other tabs, or do it alone.", "e_read": "The file could not be read. Pick it again.", "e_impossible": "Not possible under {limit}: even at {px} pixels the file has {least}. Choose a larger limit.", "e_limit": "At {px} pixels the smallest file is {least}, which is over {limit}. Choose fewer pixels or a larger limit.", "e_toobig": "{px} pixels is too large for this device. Type a smaller size.", "e_notjpeg": "This is not a JPG. Only JPG photos can be cleaned here."}</script>
+<script src="/tools/assets/tools.js?v=3bac45f7"></script>
+</body>
+</html>

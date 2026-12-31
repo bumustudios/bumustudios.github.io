@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; worker-src blob:; style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Comprimir imagen a 100 KB, 50 KB, 20 KB o 200 KB, sin subirla</title>
+<meta name="description" content="Reduce el peso de una foto a 20 KB, 50 KB, 100 KB, 200 KB o el límite que escribas. JPG, PNG y WebP, una o varias. Funciona en tu navegador, sin subir nada.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://bumustudios.github.io/tools/compress-image-to-kb/es/">
+<link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/compress-image-to-kb/">
+<link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/compress-image-to-kb/es/">
+<link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/compress-image-to-kb/hi/">
+<link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/compress-image-to-kb/id/">
+<link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/compress-image-to-kb/pt/">
+<link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/compress-image-to-kb/tr/">
+<link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/compress-image-to-kb/">
+<link rel="icon" type="image/png" href="/batchphoto/assets/icon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BumuStudios">
+<meta property="og:title" content="Comprimir imagen a 100 KB, 50 KB, 20 KB o 200 KB, sin subirla">
+<meta property="og:description" content="Reduce el peso de una foto a 20 KB, 50 KB, 100 KB, 200 KB o el límite que escribas. JPG, PNG y WebP, una o varias. Funciona en tu navegador, sin subir nada.">
+<meta property="og:url" content="https://bumustudios.github.io/tools/compress-image-to-kb/es/">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/tools/assets/tools.css?v=c3fa1e2f">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "@id": "https://bumustudios.github.io/tools/compress-image-to-kb/es/#tool",
+   "name": "Comprimir imagen a KB",
+   "description": "Reduce el peso de una foto a 20 KB, 50 KB, 100 KB, 200 KB o el límite que escribas. JPG, PNG y WebP, una o varias. Funciona en tu navegador, sin subir nada.",
+   "url": "https://bumustudios.github.io/tools/compress-image-to-kb/es/",
+   "applicationCategory": "MultimediaApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "Requires JavaScript",
+   "inLanguage": "es",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "featureList": [
+    "Límite de 20, 50, 100, 200 KB o el que escribas",
+    "Varias fotos a la vez y descarga en ZIP",
+    "Peso y píxeles antes y después",
+    "Funciona en el navegador, sin subir nada"
+   ],
+   "dateModified": "2027-01-01",
+   "publisher": {
+    "@type": "Organization",
+    "name": "BumuStudios",
+    "url": "https://bumustudios.github.io/",
+    "email": "bumustudios@gmail.com"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "BumuStudios",
+     "item": "https://bumustudios.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Herramientas",
+     "item": "https://bumustudios.github.io/tools/es/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Comprimir imagen a KB",
+     "item": "https://bumustudios.github.io/tools/compress-image-to-kb/es/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://bumustudios.github.io/tools/compress-image-to-kb/es/#faq",
+   "inLanguage": "es",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿La imagen pesará de verdad menos de 50 KB?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, o verás un mensaje de que no fue posible. La herramienta cuenta 1 KB como 1000 bytes, así que un resultado de 50 KB tiene como mucho 50 000 bytes. Eso también vale en los sitios que cuentan 1 KB como 1024 bytes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Mi formulario pide entre 20 y 50 KB. ¿Qué elijo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El número mayor, 50 KB. La herramienta se acerca a él todo lo que permite la foto. Si una foto pequeña queda por debajo del número menor, dale más píxeles con la herramienta de tamaño. Consulta la regla exacta en tu formulario."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "El formulario también pide un ancho y un alto. ¿Puedo hacer las dos cosas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usa la herramienta de cambiar tamaño de este sitio. Ajusta los píxeles o centímetros y tiene un campo para el máximo en KB."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Mis fotos se envían a un servidor?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. El trabajo lo hace tu navegador en tu propio dispositivo. Puedes abrir la página, apagar internet y usarla."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Por qué no abre mi foto HEIC?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Muchos navegadores no leen HEIC, el formato de muchas fotos de iPhone. En Safari en un iPhone suele funcionar, porque el teléfono puede entregar un JPG. Si no, exporta antes la foto como JPG."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<nav class="top" aria-label="Idioma">
+<a class="brand" href="/">BumuStudios</a>
+<ul class="langs">
+<li><a href="/tools/compress-image-to-kb/" hreflang="en" lang="en">English</a></li>
+<li><a href="/tools/compress-image-to-kb/es/" hreflang="es" lang="es" aria-current="page">Español</a></li>
+<li><a href="/tools/compress-image-to-kb/hi/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/tools/compress-image-to-kb/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/tools/compress-image-to-kb/pt/" hreflang="pt" lang="pt">Português</a></li>
+<li><a href="/tools/compress-image-to-kb/tr/" hreflang="tr" lang="tr">Türkçe</a></li>
+</ul>
+</nav>
+<main id="main">
+<ol class="crumbs"><li><a href="/">BumuStudios</a></li><li><a href="/tools/es/">Herramientas</a></li></ol>
+<h1>Comprimir una imagen a 20 KB, 50 KB, 100 KB o 200 KB</h1>
+<p class="lede">Un compresor de fotos para formularios con límite de peso. Elige tus fotos y el tamaño máximo en KB. Recibes archivos JPG que no pasan de ese número, con todos los píxeles y la calidad que quepan.</p>
+<div id="tool" data-tool="kb">
+<noscript><p><b>Esta herramienta necesita JavaScript. Actívalo para esta página.</b></p></noscript>
+<form id="form" novalidate>
+<label id="zone"><input type="file" id="files" multiple accept="image/*,.heic,.heif" aria-describedby="safe"><b>Elegir fotos</b><span>o arrástralas aquí: JPG, PNG, WebP</span></label>
+<p id="chosen"></p>
+<fieldset><legend>Peso máximo por foto</legend><div class="pills"><label><input type="radio" name="kb" value="20">20 KB</label><label><input type="radio" name="kb" value="50">50 KB</label><label><input type="radio" name="kb" value="100" checked>100 KB</label><label><input type="radio" name="kb" value="200">200 KB</label><span class="own"><label><input type="radio" name="kb" value="own" id="kb-own">Otro:</label><input type="text" inputmode="decimal" id="own" value="30" aria-label="Tu propio límite en KB" autocomplete="off"><span aria-hidden="true">KB</span></span></div><p class="note">1 KB se cuenta como 1000 bytes, así el archivo cumple con las dos formas de contar.</p></fieldset>
+<button class="main" id="go" type="submit" disabled>Comprimir</button>
+</form>
+<p class="safe" id="safe">Tus fotos se quedan en este dispositivo. No se sube nada.</p>
+<p id="status" role="status" aria-live="polite"></p>
+<ul id="out"></ul>
+<button type="button" id="all" hidden>Guardar todo en un ZIP</button>
+</div>
+
+<section aria-labelledby="how"><h2 id="how">Cómo comprimir un JPG a 50 KB u otro límite</h2>
+<ol class="steps">
+<li>Toca <b>Elegir fotos</b> y elige una o varias, o arrástralas a la página.</li>
+<li>Elige 20, 50, 100 o 200 KB, o escribe el límite de tu formulario.</li>
+<li>Toca <b>Comprimir</b>. De cada foto ves el peso y los píxeles de antes y de después.</li>
+<li>Mira la imagen y guárdala. Si son varias, puedes guardar un solo ZIP.</li>
+</ol></section>
+<section aria-labelledby="limits"><h2 id="limits">Conviene saber</h2>
+<ul class="plain">
+<li>El resultado siempre es un JPG. Las zonas transparentes de un PNG o WebP quedan blancas.</li>
+<li>Primero baja la calidad. Si no basta, la imagen también pierde píxeles. Se muestra el nuevo tamaño en píxeles: compáralo con lo que pide tu formulario.</li>
+<li>Un JPG que ya está por debajo del límite se devuelve sin cambios, con los datos que lleva guardados. En los demás resultados esos datos, también la ubicación, no se incluyen.</li>
+<li>Con límites muy pequeños, como 5 KB, el texto y las líneas finas pueden costar de leer. Si no cabe una imagen útil, la herramienta lo dice.</li>
+<li>En el teléfono, las fotos de más de unos 16 megapíxeles se reducen primero a ese tamaño.</li>
+</ul></section>
+<section aria-labelledby="faq"><h2 id="faq">Preguntas</h2>
+<div class="faq">
+<div><h3>¿La imagen pesará de verdad menos de 50 KB?</h3><p>Sí, o verás un mensaje de que no fue posible. La herramienta cuenta 1 KB como 1000 bytes, así que un resultado de 50 KB tiene como mucho 50 000 bytes. Eso también vale en los sitios que cuentan 1 KB como 1024 bytes.</p></div>
+<div><h3>Mi formulario pide entre 20 y 50 KB. ¿Qué elijo?</h3><p>El número mayor, 50 KB. La herramienta se acerca a él todo lo que permite la foto. Si una foto pequeña queda por debajo del número menor, dale más píxeles con la herramienta de tamaño. Consulta la regla exacta en tu formulario.</p></div>
+<div><h3>El formulario también pide un ancho y un alto. ¿Puedo hacer las dos cosas?</h3><p>Usa la herramienta de cambiar tamaño de este sitio. Ajusta los píxeles o centímetros y tiene un campo para el máximo en KB.</p></div>
+<div><h3>¿Mis fotos se envían a un servidor?</h3><p>No. El trabajo lo hace tu navegador en tu propio dispositivo. Puedes abrir la página, apagar internet y usarla.</p></div>
+<div><h3>¿Por qué no abre mi foto HEIC?</h3><p>Muchos navegadores no leen HEIC, el formato de muchas fotos de iPhone. En Safari en un iPhone suele funcionar, porque el teléfono puede entregar un JPG. Si no, exporta antes la foto como JPG.</p></div>
+</div></section>
+<section aria-labelledby="more"><h2 id="more">Otras herramientas</h2>
+<ul class="cards">
+<li><a href="/tools/resize-image/es/"><b>Cambiar tamaño de imagen</b><span>Cambia el tamaño de una imagen en KB, píxeles, porcentaje, cm o pulgadas.</span></a></li>
+<li><a href="/tools/remove-photo-location/es/"><b>Quitar la ubicación de una foto</b><span>Mira la posición GPS y los datos de la cámara de un JPG y guarda una copia sin ellos.</span></a></li>
+</ul></section>
+<aside class="app"><img src="/batchphoto/assets/icon-192.png" width="48" height="48" alt=""><p>¿Tienes cientos de fotos? <a href="https://play.google.com/store/apps/details?id=com.bumustudios.batchphoto&amp;hl=es&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=tool-compress-image-to-kb&amp;utm_content=es&amp;referrer=utm_source%3Dbumustudios_site%26utm_medium%3Dweb%26utm_campaign%3Dtool-compress-image-to-kb%26utm_content%3Des">Batch Photo para Android</a> cambia el tamaño, comprime y renombra una carpeta entera de una vez, muestra antes cada nombre y tamaño nuevos y puede deshacer el lote. Es gratis hasta 50 fotos por lote, con anuncios. La app está en inglés y turco.</p></aside>
+</main>
+<footer>
+<p class="links"><a href="/tools/es/">Todas las herramientas</a><a href="/">Apps de BumuStudios</a><a href="mailto:bumustudios@gmail.com">Contacto: bumustudios@gmail.com</a></p>
+<p>© 2027 BumuStudios · Actualizado <time datetime="2027-01-01">2027-01-01</time></p>
+<p>Google Play es una marca comercial de Google LLC.</p>
+</footer>
+<script type="application/json" id="tool-text">{"chosen": "{n} fotos · {size}", "nofile": "Primero elige una foto.", "badkb": "Escribe un límite entre 2 y 50000 KB.", "badsize": "Escribe un ancho, un alto o un límite en KB.", "baddpi": "Escribe unos DPI entre 10 y 2400.", "working": "Procesando la foto {i} de {n}…", "done1": "Listo: 1 foto preparada.", "done": "Listo: {n} fotos preparadas.", "failed": "No fue posible: {n}. El motivo está junto a cada foto.", "px": "px", "save": "Guardar", "open": "Abrir {name} en otra pestaña", "same": "Ya estaba por debajo del límite, así que el archivo no se cambió.", "alpha": "Las zonas transparentes ahora son blancas, porque JPG no tiene transparencia.", "up": "Agrandada: la foto tenía menos píxeles que esta medida.", "gps": "Esta foto contiene el lugar donde se hizo.", "nogps": "No se encontró ubicación en este archivo.", "android": "Puede que Android la haya quitado antes de entregar la foto al navegador. El original de tu galería puede conservarla.", "removed": "Encontrado en el original y excluido de la copia:", "nothing": "Tampoco se encontraron datos de la cámara.", "m_place": "Ubicación", "m_alt": "Altitud", "m_taken": "Fecha", "m_camera": "Cámara", "m_lens": "Objetivo", "m_serial": "Número de serie", "m_software": "Software", "m_owner": "Nombre", "m_other": "También", "comment": "comentario", "thumb": "miniatura", "maker": "notas del fabricante", "tail": "{size} después de la imagen", "e_decode": "No se pudo abrir este archivo como imagen. Puede estar dañado o en un formato que tu navegador no conoce.", "e_heic": "Es una foto HEIC y aquí no se puede abrir. Expórtala como JPG en tu app de fotos y vuelve a intentarlo.", "e_avif": "Es una imagen AVIF y tu navegador no puede abrirla. Guárdala como JPG o PNG y vuelve a intentarlo.", "e_memory": "Tu dispositivo se quedó sin memoria con esta foto. Cierra otras pestañas o procésala sola.", "e_read": "No se pudo leer el archivo. Elígelo otra vez.", "e_impossible": "No es posible bajar de {limit}: incluso con {px} píxeles el archivo pesa {least}. Elige un límite mayor.", "e_limit": "Con {px} píxeles el archivo más pequeño pesa {least} y supera {limit}. Elige menos píxeles o un límite mayor.", "e_toobig": "{px} píxeles es demasiado para este dispositivo. Escribe una medida menor.", "e_notjpeg": "Esto no es un JPG. Aquí solo se pueden limpiar fotos JPG."}</script>
+<script src="/tools/assets/tools.js?v=3bac45f7"></script>
+</body>
+</html>

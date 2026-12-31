@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://bumustudios.github.io/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://bumustudios.github.io/arrowrush/</loc>
@@ -152,14 +152,14 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/batchphoto/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/batchphoto/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/batchphoto/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/batchphoto/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/batchphoto/tr/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/batchphoto/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/batchphoto/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/batchphoto/"/>
@@ -194,171 +194,297 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/cdltest/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/cdltest/es/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/cdltest/guides/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/guides/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/guides/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/cdltest/guides/es/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/guides/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/guides/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/cdltest/guides/cdl-air-brake-numbers/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/guides/cdl-air-brake-numbers/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/guides/cdl-air-brake-numbers/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/guides/cdl-air-brake-numbers/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/cdltest/guides/cdl-air-brake-numbers/es/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/guides/cdl-air-brake-numbers/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/guides/cdl-air-brake-numbers/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/guides/cdl-air-brake-numbers/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/cdltest/guides/cdl-air-brakes-test/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/guides/cdl-air-brakes-test/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/guides/cdl-air-brakes-test/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/guides/cdl-air-brakes-test/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/cdltest/guides/cdl-air-brakes-test/es/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/guides/cdl-air-brakes-test/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/guides/cdl-air-brakes-test/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/guides/cdl-air-brakes-test/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/cdltest/guides/cdl-combination-vehicles-test/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/guides/cdl-combination-vehicles-test/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/guides/cdl-combination-vehicles-test/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/guides/cdl-combination-vehicles-test/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/cdltest/guides/cdl-combination-vehicles-test/es/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/guides/cdl-combination-vehicles-test/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/guides/cdl-combination-vehicles-test/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/guides/cdl-combination-vehicles-test/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/cdltest/guides/cdl-general-knowledge-test/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/guides/cdl-general-knowledge-test/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/guides/cdl-general-knowledge-test/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/guides/cdl-general-knowledge-test/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/cdltest/guides/cdl-general-knowledge-test/es/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/guides/cdl-general-knowledge-test/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/guides/cdl-general-knowledge-test/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/guides/cdl-general-knowledge-test/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/cdltest/guides/cdl-hazmat-test/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/guides/cdl-hazmat-test/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/guides/cdl-hazmat-test/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/guides/cdl-hazmat-test/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/cdltest/guides/cdl-hazmat-test/es/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/guides/cdl-hazmat-test/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/guides/cdl-hazmat-test/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/guides/cdl-hazmat-test/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/cdltest/guides/cdl-permit-test-by-state/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/guides/cdl-permit-test-by-state/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/guides/cdl-permit-test-by-state/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/guides/cdl-permit-test-by-state/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/cdltest/guides/cdl-permit-test-by-state/es/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/guides/cdl-permit-test-by-state/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/guides/cdl-permit-test-by-state/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/guides/cdl-permit-test-by-state/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/cdltest/guides/cdl-test-english-only-states/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/guides/cdl-test-english-only-states/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/guides/cdl-test-english-only-states/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/guides/cdl-test-english-only-states/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/cdltest/guides/cdl-test-english-only-states/es/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/guides/cdl-test-english-only-states/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/guides/cdl-test-english-only-states/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/guides/cdl-test-english-only-states/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/cdltest/guides/cdl-test-english-only/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/guides/cdl-test-english-only/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/guides/cdl-test-english-only/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/guides/cdl-test-english-only/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/cdltest/guides/cdl-test-english-only/es/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/guides/cdl-test-english-only/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/guides/cdl-test-english-only/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/guides/cdl-test-english-only/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/cdltest/guides/cdl-test-in-spanish/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/guides/cdl-test-in-spanish/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/guides/cdl-test-in-spanish/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/guides/cdl-test-in-spanish/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/cdltest/guides/cdl-test-in-spanish/es/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/guides/cdl-test-in-spanish/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/guides/cdl-test-in-spanish/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/guides/cdl-test-in-spanish/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/cdltest/guides/how-many-questions-on-cdl-test/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/guides/how-many-questions-on-cdl-test/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/guides/how-many-questions-on-cdl-test/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/guides/how-many-questions-on-cdl-test/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/cdltest/guides/how-many-questions-on-cdl-test/es/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/guides/how-many-questions-on-cdl-test/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/guides/how-many-questions-on-cdl-test/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/guides/how-many-questions-on-cdl-test/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/cdltest/practice-test/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/practice-test/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/practice-test/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/practice-test/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/cdltest/practice-test/es/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/practice-test/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/practice-test/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/practice-test/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/cdltest/practice-test/air-brakes/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/practice-test/air-brakes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/practice-test/air-brakes/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/practice-test/air-brakes/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/cdltest/practice-test/air-brakes/es/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/practice-test/air-brakes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/practice-test/air-brakes/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/practice-test/air-brakes/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/cdltest/practice-test/combination/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/practice-test/combination/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/practice-test/combination/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/practice-test/combination/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/cdltest/practice-test/combination/es/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/practice-test/combination/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/practice-test/combination/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/practice-test/combination/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/cdltest/practice-test/doubles-triples/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/practice-test/doubles-triples/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/practice-test/doubles-triples/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/practice-test/doubles-triples/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/cdltest/practice-test/doubles-triples/es/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/practice-test/doubles-triples/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/practice-test/doubles-triples/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/practice-test/doubles-triples/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/cdltest/practice-test/general-knowledge/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/practice-test/general-knowledge/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/practice-test/general-knowledge/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/practice-test/general-knowledge/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/cdltest/practice-test/general-knowledge/es/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/practice-test/general-knowledge/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/practice-test/general-knowledge/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/practice-test/general-knowledge/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/cdltest/practice-test/hazmat/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/practice-test/hazmat/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/practice-test/hazmat/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/practice-test/hazmat/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/cdltest/practice-test/hazmat/es/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/practice-test/hazmat/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/practice-test/hazmat/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/practice-test/hazmat/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/cdltest/practice-test/passenger/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/practice-test/passenger/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/practice-test/passenger/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/practice-test/passenger/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/cdltest/practice-test/passenger/es/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/practice-test/passenger/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/practice-test/passenger/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/practice-test/passenger/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/cdltest/practice-test/school-bus/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/practice-test/school-bus/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/practice-test/school-bus/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/practice-test/school-bus/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/cdltest/practice-test/school-bus/es/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/practice-test/school-bus/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/practice-test/school-bus/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/practice-test/school-bus/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/cdltest/practice-test/tanker/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/practice-test/tanker/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/practice-test/tanker/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/practice-test/tanker/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/cdltest/practice-test/tanker/es/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/cdltest/practice-test/tanker/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/cdltest/practice-test/tanker/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/cdltest/practice-test/tanker/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/cdltest/privacy/</loc>
@@ -428,42 +554,42 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/citizenship/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/citizenship/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/citizenship/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/citizenship/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/citizenship/es/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/citizenship/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/citizenship/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/citizenship/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/citizenship/guides/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/citizenship/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/citizenship/guides/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/citizenship/guides/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/citizenship/guides/es/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/citizenship/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/citizenship/guides/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/citizenship/guides/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/citizenship/guides/2008-or-2025-civics-test/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/citizenship/guides/2008-or-2025-civics-test/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/citizenship/guides/2008-or-2025-civics-test/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/citizenship/guides/2008-or-2025-civics-test/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/citizenship/guides/2008-or-2025-civics-test/es/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/citizenship/guides/2008-or-2025-civics-test/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/citizenship/guides/2008-or-2025-civics-test/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/citizenship/guides/2008-or-2025-civics-test/"/>
@@ -498,14 +624,14 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/citizenship/guides/citizenship-reading-writing-test/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/citizenship/guides/citizenship-reading-writing-test/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/citizenship/guides/citizenship-reading-writing-test/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/citizenship/guides/citizenship-reading-writing-test/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/citizenship/guides/citizenship-reading-writing-test/es/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/citizenship/guides/citizenship-reading-writing-test/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/citizenship/guides/citizenship-reading-writing-test/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/citizenship/guides/citizenship-reading-writing-test/"/>
@@ -526,45 +652,59 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/citizenship/guides/citizenship-test-in-spanish/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/citizenship/guides/citizenship-test-in-spanish/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/citizenship/guides/citizenship-test-in-spanish/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/citizenship/guides/citizenship-test-in-spanish/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/citizenship/guides/citizenship-test-in-spanish/es/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/citizenship/guides/citizenship-test-in-spanish/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/citizenship/guides/citizenship-test-in-spanish/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/citizenship/guides/citizenship-test-in-spanish/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/citizenship/guides/citizenship-test-questions-and-answers/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/citizenship/guides/citizenship-test-questions-and-answers/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/citizenship/guides/citizenship-test-questions-and-answers/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/citizenship/guides/citizenship-test-questions-and-answers/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/citizenship/guides/citizenship-test-questions-and-answers/es/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/citizenship/guides/citizenship-test-questions-and-answers/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/citizenship/guides/citizenship-test-questions-and-answers/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/citizenship/guides/citizenship-test-questions-and-answers/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/citizenship/guides/civics-test-2025-128-questions/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/citizenship/guides/civics-test-2025-128-questions/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/citizenship/guides/civics-test-2025-128-questions/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/citizenship/guides/civics-test-2025-128-questions/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/citizenship/guides/civics-test-2025-128-questions/es/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/citizenship/guides/civics-test-2025-128-questions/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/citizenship/guides/civics-test-2025-128-questions/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/citizenship/guides/civics-test-2025-128-questions/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/citizenship/practice-test/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/citizenship/practice-test/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/citizenship/practice-test/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/citizenship/practice-test/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/citizenship/practice-test/es/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/citizenship/practice-test/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/citizenship/practice-test/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/citizenship/practice-test/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/citizenship/privacy/</loc>
@@ -1014,14 +1154,14 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/duovue/privacy/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/duovue/privacy/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/duovue/privacy/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/duovue/privacy/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/duovue/privacy/tr/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/duovue/privacy/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/duovue/privacy/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/duovue/privacy/"/>
@@ -1362,7 +1502,7 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/guides/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/guides/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/guides/pt/"/>
@@ -1409,6 +1549,20 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/habitloom/privacy/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/habitloom/privacy/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/habitloom/privacy/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/headpageturner/privacy/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/headpageturner/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/headpageturner/privacy/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/headpageturner/privacy/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/headpageturner/privacy/tr/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/headpageturner/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/headpageturner/privacy/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/headpageturner/privacy/"/>
   </url>
   <url>
     <loc>https://bumustudios.github.io/hillrush/</loc>
@@ -1974,7 +2128,7 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/paperlite/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/paperlite/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://bumustudios.github.io/paperlite/ar/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://bumustudios.github.io/paperlite/de/"/>
@@ -2124,7 +2278,7 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/paperlite/guides/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/paperlite/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/paperlite/guides/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/paperlite/guides/pt/"/>
@@ -2160,7 +2314,7 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/paperlite/guides/copy-text-from-paper-document/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/paperlite/guides/copy-text-from-paper-document/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/paperlite/guides/copy-text-from-paper-document/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/paperlite/guides/copy-text-from-paper-document/pt/"/>
@@ -2196,7 +2350,7 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/paperlite/guides/copy-text-from-photo/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/paperlite/guides/copy-text-from-photo/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/paperlite/guides/copy-text-from-photo/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/paperlite/guides/copy-text-from-photo/pt/"/>
@@ -2246,7 +2400,7 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/paperlite/guides/fix-ocr-mistakes/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/paperlite/guides/fix-ocr-mistakes/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/paperlite/guides/fix-ocr-mistakes/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/paperlite/guides/fix-ocr-mistakes/"/>
@@ -2274,7 +2428,7 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/paperlite/guides/scan-document-to-pdf/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/paperlite/guides/scan-document-to-pdf/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/paperlite/guides/scan-document-to-pdf/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/paperlite/guides/scan-document-to-pdf/pt/"/>
@@ -2699,6 +2853,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/pdfshrink/es/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://bumustudios.github.io/pdfshrink/fr/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/pdfshrink/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/pdfshrink/id/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://bumustudios.github.io/pdfshrink/ja/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bumustudios.github.io/pdfshrink/ko/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/pdfshrink/pt/"/>
@@ -2714,6 +2869,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/pdfshrink/es/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://bumustudios.github.io/pdfshrink/fr/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/pdfshrink/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/pdfshrink/id/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://bumustudios.github.io/pdfshrink/ja/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bumustudios.github.io/pdfshrink/ko/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/pdfshrink/pt/"/>
@@ -2729,6 +2885,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/pdfshrink/es/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://bumustudios.github.io/pdfshrink/fr/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/pdfshrink/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/pdfshrink/id/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://bumustudios.github.io/pdfshrink/ja/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bumustudios.github.io/pdfshrink/ko/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/pdfshrink/pt/"/>
@@ -2744,6 +2901,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/pdfshrink/es/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://bumustudios.github.io/pdfshrink/fr/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/pdfshrink/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/pdfshrink/id/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://bumustudios.github.io/pdfshrink/ja/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bumustudios.github.io/pdfshrink/ko/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/pdfshrink/pt/"/>
@@ -2759,6 +2917,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/pdfshrink/es/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://bumustudios.github.io/pdfshrink/fr/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/pdfshrink/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/pdfshrink/id/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://bumustudios.github.io/pdfshrink/ja/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bumustudios.github.io/pdfshrink/ko/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/pdfshrink/pt/"/>
@@ -2774,6 +2933,23 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/pdfshrink/es/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://bumustudios.github.io/pdfshrink/fr/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/pdfshrink/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/pdfshrink/id/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bumustudios.github.io/pdfshrink/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bumustudios.github.io/pdfshrink/ko/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/pdfshrink/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/pdfshrink/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/pdfshrink/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/pdfshrink/id/</loc>
+    <lastmod>2026-11-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/pdfshrink/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bumustudios.github.io/pdfshrink/ar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bumustudios.github.io/pdfshrink/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/pdfshrink/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bumustudios.github.io/pdfshrink/fr/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/pdfshrink/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/pdfshrink/id/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://bumustudios.github.io/pdfshrink/ja/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bumustudios.github.io/pdfshrink/ko/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/pdfshrink/pt/"/>
@@ -2789,6 +2965,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/pdfshrink/es/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://bumustudios.github.io/pdfshrink/fr/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/pdfshrink/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/pdfshrink/id/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://bumustudios.github.io/pdfshrink/ja/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bumustudios.github.io/pdfshrink/ko/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/pdfshrink/pt/"/>
@@ -2804,6 +2981,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/pdfshrink/es/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://bumustudios.github.io/pdfshrink/fr/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/pdfshrink/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/pdfshrink/id/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://bumustudios.github.io/pdfshrink/ja/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bumustudios.github.io/pdfshrink/ko/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/pdfshrink/pt/"/>
@@ -2819,6 +2997,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/pdfshrink/es/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://bumustudios.github.io/pdfshrink/fr/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/pdfshrink/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/pdfshrink/id/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://bumustudios.github.io/pdfshrink/ja/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bumustudios.github.io/pdfshrink/ko/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/pdfshrink/pt/"/>
@@ -2834,6 +3013,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/pdfshrink/es/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://bumustudios.github.io/pdfshrink/fr/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/pdfshrink/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/pdfshrink/id/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://bumustudios.github.io/pdfshrink/ja/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bumustudios.github.io/pdfshrink/ko/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/pdfshrink/pt/"/>
@@ -3133,10 +3313,6 @@
     <lastmod>2026-11-09</lastmod>
   </url>
   <url>
-    <loc>https://bumustudios.github.io/pdfshrink/id/</loc>
-    <lastmod>2026-11-09</lastmod>
-  </url>
-  <url>
     <loc>https://bumustudios.github.io/pdfshrink/it/</loc>
     <lastmod>2026-11-09</lastmod>
   </url>
@@ -3374,7 +3550,7 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/sealleaf/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/sealleaf/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/sealleaf/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/sealleaf/"/>
@@ -3388,7 +3564,7 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/sealleaf/guides/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/sealleaf/guides/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/sealleaf/guides/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/sealleaf/guides/"/>
@@ -3402,7 +3578,7 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/sealleaf/guides/how-strong-is-a-pdf-password/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/sealleaf/guides/how-strong-is-a-pdf-password/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/sealleaf/guides/how-strong-is-a-pdf-password/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/sealleaf/guides/how-strong-is-a-pdf-password/"/>
@@ -3416,7 +3592,7 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/sealleaf/guides/password-protect-pdf-android/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/sealleaf/guides/password-protect-pdf-android/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/sealleaf/guides/password-protect-pdf-android/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/sealleaf/guides/password-protect-pdf-android/"/>
@@ -3430,7 +3606,7 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/sealleaf/guides/pdf-permissions-password/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/sealleaf/guides/pdf-permissions-password/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/sealleaf/guides/pdf-permissions-password/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/sealleaf/guides/pdf-permissions-password/"/>
@@ -3444,7 +3620,7 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/sealleaf/guides/remove-pdf-password-you-know/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/sealleaf/guides/remove-pdf-password-you-know/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/sealleaf/guides/remove-pdf-password-you-know/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/sealleaf/guides/remove-pdf-password-you-know/"/>
@@ -3458,7 +3634,7 @@
   </url>
   <url>
     <loc>https://bumustudios.github.io/sealleaf/guides/send-password-protected-pdf/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/sealleaf/guides/send-password-protected-pdf/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/sealleaf/guides/send-password-protected-pdf/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/sealleaf/guides/send-password-protected-pdf/"/>
@@ -4049,6 +4225,270 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tomatofocus/privacy/"/>
   </url>
   <url>
+    <loc>https://bumustudios.github.io/tools/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/es/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/id/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/tools/es/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/es/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/id/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/tools/hi/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/es/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/id/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/tools/id/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/es/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/id/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/tools/pt/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/es/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/id/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/tools/tr/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/es/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/id/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/tools/compress-image-to-kb/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/compress-image-to-kb/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/compress-image-to-kb/es/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/compress-image-to-kb/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/compress-image-to-kb/id/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/compress-image-to-kb/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/compress-image-to-kb/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/compress-image-to-kb/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/tools/compress-image-to-kb/es/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/compress-image-to-kb/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/compress-image-to-kb/es/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/compress-image-to-kb/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/compress-image-to-kb/id/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/compress-image-to-kb/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/compress-image-to-kb/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/compress-image-to-kb/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/tools/compress-image-to-kb/hi/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/compress-image-to-kb/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/compress-image-to-kb/es/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/compress-image-to-kb/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/compress-image-to-kb/id/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/compress-image-to-kb/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/compress-image-to-kb/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/compress-image-to-kb/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/tools/compress-image-to-kb/id/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/compress-image-to-kb/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/compress-image-to-kb/es/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/compress-image-to-kb/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/compress-image-to-kb/id/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/compress-image-to-kb/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/compress-image-to-kb/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/compress-image-to-kb/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/tools/compress-image-to-kb/pt/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/compress-image-to-kb/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/compress-image-to-kb/es/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/compress-image-to-kb/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/compress-image-to-kb/id/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/compress-image-to-kb/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/compress-image-to-kb/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/compress-image-to-kb/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/tools/compress-image-to-kb/tr/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/compress-image-to-kb/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/compress-image-to-kb/es/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/compress-image-to-kb/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/compress-image-to-kb/id/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/compress-image-to-kb/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/compress-image-to-kb/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/compress-image-to-kb/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/tools/remove-photo-location/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/remove-photo-location/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/remove-photo-location/es/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/remove-photo-location/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/remove-photo-location/id/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/remove-photo-location/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/remove-photo-location/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/remove-photo-location/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/tools/remove-photo-location/es/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/remove-photo-location/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/remove-photo-location/es/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/remove-photo-location/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/remove-photo-location/id/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/remove-photo-location/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/remove-photo-location/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/remove-photo-location/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/tools/remove-photo-location/hi/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/remove-photo-location/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/remove-photo-location/es/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/remove-photo-location/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/remove-photo-location/id/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/remove-photo-location/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/remove-photo-location/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/remove-photo-location/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/tools/remove-photo-location/id/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/remove-photo-location/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/remove-photo-location/es/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/remove-photo-location/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/remove-photo-location/id/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/remove-photo-location/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/remove-photo-location/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/remove-photo-location/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/tools/remove-photo-location/pt/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/remove-photo-location/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/remove-photo-location/es/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/remove-photo-location/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/remove-photo-location/id/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/remove-photo-location/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/remove-photo-location/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/remove-photo-location/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/tools/remove-photo-location/tr/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/remove-photo-location/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/remove-photo-location/es/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/remove-photo-location/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/remove-photo-location/id/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/remove-photo-location/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/remove-photo-location/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/remove-photo-location/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/tools/resize-image/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/resize-image/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/resize-image/es/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/resize-image/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/resize-image/id/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/resize-image/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/resize-image/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/resize-image/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/tools/resize-image/es/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/resize-image/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/resize-image/es/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/resize-image/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/resize-image/id/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/resize-image/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/resize-image/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/resize-image/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/tools/resize-image/hi/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/resize-image/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/resize-image/es/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/resize-image/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/resize-image/id/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/resize-image/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/resize-image/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/resize-image/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/tools/resize-image/id/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/resize-image/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/resize-image/es/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/resize-image/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/resize-image/id/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/resize-image/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/resize-image/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/resize-image/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/tools/resize-image/pt/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/resize-image/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/resize-image/es/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/resize-image/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/resize-image/id/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/resize-image/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/resize-image/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/resize-image/"/>
+  </url>
+  <url>
+    <loc>https://bumustudios.github.io/tools/resize-image/tr/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/resize-image/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/resize-image/es/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/resize-image/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/resize-image/id/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/resize-image/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/resize-image/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/resize-image/"/>
+  </url>
+  <url>
     <loc>https://bumustudios.github.io/zen2048/privacy/</loc>
     <lastmod>2026-10-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/zen2048/privacy/"/>
@@ -4061,19 +4501,5 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/zen2048/privacy/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/zen2048/privacy/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/zen2048/privacy/"/>
-  </url>
-  <url>
-    <loc>https://bumustudios.github.io/headpageturner/privacy/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/headpageturner/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/headpageturner/privacy/tr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/headpageturner/privacy/"/>
-  </url>
-  <url>
-    <loc>https://bumustudios.github.io/headpageturner/privacy/tr/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bumustudios.github.io/headpageturner/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/headpageturner/privacy/tr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/headpageturner/privacy/"/>
   </url>
 </urlset>

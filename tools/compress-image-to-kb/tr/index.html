@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; worker-src blob:; style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Resim küçültme: 20 KB, 50 KB, 100 KB, 200 KB, yükleme yok</title>
+<meta name="description" content="Fotoğraf boyutunu 20 KB, 50 KB, 100 KB, 200 KB ya da yazdığın sınırın altına düşür. JPG, PNG ve WebP, tek ya da çok fotoğraf. Tarayıcıda çalışır, yükleme yok.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://bumustudios.github.io/tools/compress-image-to-kb/tr/">
+<link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/compress-image-to-kb/">
+<link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/compress-image-to-kb/es/">
+<link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/compress-image-to-kb/hi/">
+<link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/compress-image-to-kb/id/">
+<link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/compress-image-to-kb/pt/">
+<link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/compress-image-to-kb/tr/">
+<link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/compress-image-to-kb/">
+<link rel="icon" type="image/png" href="/batchphoto/assets/icon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BumuStudios">
+<meta property="og:title" content="Resim küçültme: 20 KB, 50 KB, 100 KB, 200 KB, yükleme yok">
+<meta property="og:description" content="Fotoğraf boyutunu 20 KB, 50 KB, 100 KB, 200 KB ya da yazdığın sınırın altına düşür. JPG, PNG ve WebP, tek ya da çok fotoğraf. Tarayıcıda çalışır, yükleme yok.">
+<meta property="og:url" content="https://bumustudios.github.io/tools/compress-image-to-kb/tr/">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/tools/assets/tools.css?v=c3fa1e2f">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "@id": "https://bumustudios.github.io/tools/compress-image-to-kb/tr/#tool",
+   "name": "Resmi KB olarak küçült",
+   "description": "Fotoğraf boyutunu 20 KB, 50 KB, 100 KB, 200 KB ya da yazdığın sınırın altına düşür. JPG, PNG ve WebP, tek ya da çok fotoğraf. Tarayıcıda çalışır, yükleme yok.",
+   "url": "https://bumustudios.github.io/tools/compress-image-to-kb/tr/",
+   "applicationCategory": "MultimediaApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "Requires JavaScript",
+   "inLanguage": "tr",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "featureList": [
+    "20, 50, 100, 200 KB ya da kendi sınırın",
+    "Aynı anda birkaç fotoğraf ve ZIP indirme",
+    "Önceki ve sonraki boyut ve piksel",
+    "Tarayıcıda çalışır, yükleme yok"
+   ],
+   "dateModified": "2027-01-01",
+   "publisher": {
+    "@type": "Organization",
+    "name": "BumuStudios",
+    "url": "https://bumustudios.github.io/",
+    "email": "bumustudios@gmail.com"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "BumuStudios",
+     "item": "https://bumustudios.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Araçlar",
+     "item": "https://bumustudios.github.io/tools/tr/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Resmi KB olarak küçült",
+     "item": "https://bumustudios.github.io/tools/compress-image-to-kb/tr/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://bumustudios.github.io/tools/compress-image-to-kb/tr/#faq",
+   "inLanguage": "tr",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Resim gerçekten 50 KB altında mı olur?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Evet; olmuyorsa bunu söyleyen bir mesaj görürsün. Araç 1 KB değerini 1.000 bayt sayar, yani 50 KB sonucu en çok 50.000 bayttır. Bu, 1 KB değerini 1.024 bayt sayan sitelerde de geçer."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Formum 20 ile 50 KB arası istiyor. Hangisini seçmeliyim?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Üst sayıyı, yani 50 KB seç. Araç, fotoğrafın izin verdiği kadar bu sayıya yaklaşır. Küçük bir fotoğraf yine de alt sayının altında kalırsa boyutlandırma aracıyla pikselini artır. Kesin kural için formuna bak."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Form belli bir en ve boy da istiyor. İkisi birlikte olur mu?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Bu sitedeki resim boyutlandırma aracını kullan. Pikseli ya da santimetreyi ayarlar, KB olarak en büyük boyut için de alanı vardır."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Fotoğraflarım bir sunucuya gidiyor mu?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. İşi, kendi cihazındaki tarayıcın yapar. Sayfayı açıp interneti kapatabilir ve aracı öyle kullanabilirsin."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "HEIC fotoğrafımı neden açamıyor?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Birçok iPhone fotoğrafının biçimi olan HEIC, çoğu tarayıcıda okunamaz. iPhone üzerindeki Safari ile genellikle olur, çünkü telefon fotoğrafı JPG olarak verebilir. Olmazsa fotoğrafı önce JPG olarak dışa aktar."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<nav class="top" aria-label="Dil">
+<a class="brand" href="/">BumuStudios</a>
+<ul class="langs">
+<li><a href="/tools/compress-image-to-kb/" hreflang="en" lang="en">English</a></li>
+<li><a href="/tools/compress-image-to-kb/es/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/tools/compress-image-to-kb/hi/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/tools/compress-image-to-kb/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/tools/compress-image-to-kb/pt/" hreflang="pt" lang="pt">Português</a></li>
+<li><a href="/tools/compress-image-to-kb/tr/" hreflang="tr" lang="tr" aria-current="page">Türkçe</a></li>
+</ul>
+</nav>
+<main id="main">
+<ol class="crumbs"><li><a href="/">BumuStudios</a></li><li><a href="/tools/tr/">Araçlar</a></li></ol>
+<h1>Resmi 20 KB, 50 KB, 100 KB ya da 200 KB altına küçült</h1>
+<p class="lede">Dosya boyutu sınırı olan formlar için fotoğraf sıkıştırma aracı. Fotoğraflarını ve KB olarak en büyük boyutu seç. O sayıyı aşmayan, sığabilecek en çok piksel ve kaliteyi koruyan JPG dosyaları alırsın.</p>
+<div id="tool" data-tool="kb">
+<noscript><p><b>Bu araç için JavaScript gerekir. Lütfen bu sayfada açık olsun.</b></p></noscript>
+<form id="form" novalidate>
+<label id="zone"><input type="file" id="files" multiple accept="image/*,.heic,.heif" aria-describedby="safe"><b>Fotoğraf seç</b><span>ya da buraya sürükle: JPG, PNG, WebP</span></label>
+<p id="chosen"></p>
+<fieldset><legend>Fotoğraf başına en büyük boyut</legend><div class="pills"><label><input type="radio" name="kb" value="20">20 KB</label><label><input type="radio" name="kb" value="50">50 KB</label><label><input type="radio" name="kb" value="100" checked>100 KB</label><label><input type="radio" name="kb" value="200">200 KB</label><span class="own"><label><input type="radio" name="kb" value="own" id="kb-own">Başka:</label><input type="text" inputmode="decimal" id="own" value="30" aria-label="KB olarak kendi sınırın" autocomplete="off"><span aria-hidden="true">KB</span></span></div><p class="note">1 KB 1.000 bayt sayılır; dosya iki sayma biçiminde de sınırı geçmez.</p></fieldset>
+<button class="main" id="go" type="submit" disabled>Küçült</button>
+</form>
+<p class="safe" id="safe">Fotoğrafların bu cihazda kalır. Hiçbir şey yüklenmez.</p>
+<p id="status" role="status" aria-live="polite"></p>
+<ul id="out"></ul>
+<button type="button" id="all" hidden>Hepsini ZIP olarak kaydet</button>
+</div>
+
+<section aria-labelledby="how"><h2 id="how">JPG dosyası 50 KB ya da başka bir sınıra nasıl düşürülür?</h2>
+<ol class="steps">
+<li><b>Fotoğraf seç</b> düğmesine dokun, bir ya da birkaç fotoğraf seç; istersen sayfaya sürükle.</li>
+<li>20, 50, 100 ya da 200 KB seç veya formundaki sınırı yaz.</li>
+<li><b>Küçült</b> düğmesine dokun. Her fotoğrafın önceki ve sonraki boyutu ile pikselleri görünür.</li>
+<li>Resme bak, sonra kaydet. Birden çok fotoğrafı tek ZIP olarak kaydedebilirsin.</li>
+</ol></section>
+<section aria-labelledby="limits"><h2 id="limits">Bilmende yarar var</h2>
+<ul class="plain">
+<li>Sonuç her zaman JPG olur. PNG ya da WebP dosyasındaki saydam yerler beyaza döner.</li>
+<li>Önce kalite düşürülür. Bu yetmezse resmin pikselleri de azalır. Yeni piksel boyutu gösterilir; formunun istediğiyle karşılaştır.</li>
+<li>Zaten sınırın altında olan bir JPG, içindeki bilgilerle birlikte olduğu gibi geri verilir. Diğer bütün sonuçlarda konum dahil bu bilgiler yer almaz.</li>
+<li>5 KB gibi çok küçük sınırlarda yazılar ve ince çizgiler zor okunabilir. İşe yarar bir resim sığmıyorsa araç bunu söyler.</li>
+<li>Telefonda yaklaşık 16 megapikselden büyük fotoğraflar önce bu boyuta indirilir.</li>
+</ul></section>
+<section aria-labelledby="faq"><h2 id="faq">Sorular</h2>
+<div class="faq">
+<div><h3>Resim gerçekten 50 KB altında mı olur?</h3><p>Evet; olmuyorsa bunu söyleyen bir mesaj görürsün. Araç 1 KB değerini 1.000 bayt sayar, yani 50 KB sonucu en çok 50.000 bayttır. Bu, 1 KB değerini 1.024 bayt sayan sitelerde de geçer.</p></div>
+<div><h3>Formum 20 ile 50 KB arası istiyor. Hangisini seçmeliyim?</h3><p>Üst sayıyı, yani 50 KB seç. Araç, fotoğrafın izin verdiği kadar bu sayıya yaklaşır. Küçük bir fotoğraf yine de alt sayının altında kalırsa boyutlandırma aracıyla pikselini artır. Kesin kural için formuna bak.</p></div>
+<div><h3>Form belli bir en ve boy da istiyor. İkisi birlikte olur mu?</h3><p>Bu sitedeki resim boyutlandırma aracını kullan. Pikseli ya da santimetreyi ayarlar, KB olarak en büyük boyut için de alanı vardır.</p></div>
+<div><h3>Fotoğraflarım bir sunucuya gidiyor mu?</h3><p>Hayır. İşi, kendi cihazındaki tarayıcın yapar. Sayfayı açıp interneti kapatabilir ve aracı öyle kullanabilirsin.</p></div>
+<div><h3>HEIC fotoğrafımı neden açamıyor?</h3><p>Birçok iPhone fotoğrafının biçimi olan HEIC, çoğu tarayıcıda okunamaz. iPhone üzerindeki Safari ile genellikle olur, çünkü telefon fotoğrafı JPG olarak verebilir. Olmazsa fotoğrafı önce JPG olarak dışa aktar.</p></div>
+</div></section>
+<section aria-labelledby="more"><h2 id="more">Diğer araçlar</h2>
+<ul class="cards">
+<li><a href="/tools/resize-image/tr/"><b>Resim boyutlandır</b><span>Resmi KB, piksel, yüzde, cm ya da inç olarak boyutlandır.</span></a></li>
+<li><a href="/tools/remove-photo-location/tr/"><b>Fotoğraftan konumu sil</b><span>JPG içindeki GPS konumunu ve kamera bilgilerini gör, onlar olmadan bir kopya kaydet.</span></a></li>
+</ul></section>
+<aside class="app"><img src="/batchphoto/assets/icon-192.png" width="48" height="48" alt=""><p>Yüzlerce fotoğrafın mı var? <a href="https://play.google.com/store/apps/details?id=com.bumustudios.batchphoto&amp;hl=tr&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=tool-compress-image-to-kb&amp;utm_content=tr&amp;referrer=utm_source%3Dbumustudios_site%26utm_medium%3Dweb%26utm_campaign%3Dtool-compress-image-to-kb%26utm_content%3Dtr">Android için Batch Photo</a> bütün bir klasörü tek seferde boyutlandırır, sıkıştırır ve yeniden adlandırır; her yeni adı ve boyutu önce gösterir, işlemi geri alabilir. İşlem başına 50 fotoğrafa kadar ücretsizdir, reklam gösterir.</p></aside>
+</main>
+<footer>
+<p class="links"><a href="/tools/tr/">Tüm araçlar</a><a href="/">BumuStudios uygulamaları</a><a href="mailto:bumustudios@gmail.com">İletişim: bumustudios@gmail.com</a></p>
+<p>© 2027 BumuStudios · Güncellendi <time datetime="2027-01-01">2027-01-01</time></p>
+<p>Google Play, Google LLC şirketinin ticari markasıdır.</p>
+</footer>
+<script type="application/json" id="tool-text">{"chosen": "{n} fotoğraf · {size}", "nofile": "Önce bir fotoğraf seç.", "badkb": "2 ile 50000 KB arasında bir sınır yaz.", "badsize": "En, boy ya da KB olarak bir sınır yaz.", "baddpi": "10 ile 2400 arasında bir DPI yaz.", "working": "Fotoğraf işleniyor: {i} / {n}…", "done1": "Bitti: 1 fotoğraf hazır.", "done": "Bitti: {n} fotoğraf hazır.", "failed": "Yapılamayan: {n}. Nedeni fotoğrafın yanında yazıyor.", "px": "px", "save": "Kaydet", "open": "{name} dosyasını yeni sekmede aç", "same": "Zaten sınırın altında, bu yüzden dosya değiştirilmedi.", "alpha": "JPG saydamlığı desteklemediği için saydam yerler beyaz oldu.", "up": "Büyütüldü: fotoğrafın pikseli bu ölçüden azdı.", "gps": "Bu fotoğrafın içinde çekildiği yer yazıyor.", "nogps": "Bu dosyada konum bulunamadı.", "android": "Android, fotoğrafı tarayıcıya vermeden önce konumu çıkarmış olabilir. Galerindeki orijinalde hâlâ bulunabilir.", "removed": "Orijinalde bulunanlar; kopyada yok:", "nothing": "Kamera bilgisi de bulunamadı.", "m_place": "Konum", "m_alt": "Yükseklik", "m_taken": "Tarih", "m_camera": "Kamera", "m_lens": "Lens", "m_serial": "Seri numarası", "m_software": "Yazılım", "m_owner": "Ad", "m_other": "Ayrıca", "comment": "yorum", "thumb": "önizleme resmi", "maker": "üretici notları", "tail": "resimden sonra {size} veri", "e_decode": "Bu dosya resim olarak açılamadı. Bozuk olabilir ya da tarayıcın bu biçimi tanımıyor olabilir.", "e_heic": "Bu bir HEIC fotoğrafı ve burada açılamıyor. Fotoğraf uygulamanda JPG olarak dışa aktarıp yeniden dene.", "e_avif": "Bu bir AVIF resmi ve tarayıcın onu açamıyor. JPG ya da PNG olarak kaydedip yeniden dene.", "e_memory": "Cihazının belleği bu fotoğrafa yetmedi. Diğer sekmeleri kapat ya da fotoğrafı tek başına dene.", "e_read": "Dosya okunamadı. Yeniden seç.", "e_impossible": "{limit} altına inmiyor: {px} pikselde bile dosya {least}. Daha büyük bir sınır seç.", "e_limit": "{px} pikselde en küçük dosya {least}; sınırın olan {limit} değerini aşıyor. Daha az piksel ya da daha büyük bir sınır seç.", "e_toobig": "{px} piksel bu cihaz için çok büyük. Daha küçük bir ölçü yaz.", "e_notjpeg": "Bu bir JPG değil. Burada yalnızca JPG fotoğraflar temizlenebilir."}</script>
+<script src="/tools/assets/tools.js?v=3bac45f7"></script>
+</body>
+</html>

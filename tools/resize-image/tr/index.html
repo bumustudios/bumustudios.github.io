@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; worker-src blob:; style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Resim boyutlandırma: piksel, cm, inç ve KB, yükleme yok</title>
+<meta name="description" content="Fotoğraf ve imzayı piksel, yüzde, cm, mm ya da inç (DPI ile) ve KB olarak boyutlandır. Oranı koru, kırp ya da beyaz kenar ekle. Hiçbir şey yüklenmez.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://bumustudios.github.io/tools/resize-image/tr/">
+<link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/resize-image/">
+<link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/resize-image/es/">
+<link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/resize-image/hi/">
+<link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/resize-image/id/">
+<link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/resize-image/pt/">
+<link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/resize-image/tr/">
+<link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/resize-image/">
+<link rel="icon" type="image/png" href="/batchphoto/assets/icon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BumuStudios">
+<meta property="og:title" content="Resim boyutlandırma: piksel, cm, inç ve KB, yükleme yok">
+<meta property="og:description" content="Fotoğraf ve imzayı piksel, yüzde, cm, mm ya da inç (DPI ile) ve KB olarak boyutlandır. Oranı koru, kırp ya da beyaz kenar ekle. Hiçbir şey yüklenmez.">
+<meta property="og:url" content="https://bumustudios.github.io/tools/resize-image/tr/">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/tools/assets/tools.css?v=c3fa1e2f">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "@id": "https://bumustudios.github.io/tools/resize-image/tr/#tool",
+   "name": "Resim boyutlandır",
+   "description": "Fotoğraf ve imzayı piksel, yüzde, cm, mm ya da inç (DPI ile) ve KB olarak boyutlandır. Oranı koru, kırp ya da beyaz kenar ekle. Hiçbir şey yüklenmez.",
+   "url": "https://bumustudios.github.io/tools/resize-image/tr/",
+   "applicationCategory": "MultimediaApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "Requires JavaScript",
+   "inLanguage": "tr",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "featureList": [
+    "Piksel, yüzde, cm, mm ve inç, DPI ile",
+    "Oranı koru, kırp ya da beyaz kenar",
+    "İsteğe bağlı KB sınırı",
+    "Tarayıcıda çalışır, yükleme yok"
+   ],
+   "dateModified": "2027-01-01",
+   "publisher": {
+    "@type": "Organization",
+    "name": "BumuStudios",
+    "url": "https://bumustudios.github.io/",
+    "email": "bumustudios@gmail.com"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "BumuStudios",
+     "item": "https://bumustudios.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Araçlar",
+     "item": "https://bumustudios.github.io/tools/tr/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Resim boyutlandır",
+     "item": "https://bumustudios.github.io/tools/resize-image/tr/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://bumustudios.github.io/tools/resize-image/tr/#faq",
+   "inLanguage": "tr",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Resmi yalnızca KB olarak nasıl küçültürüm?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Eni ve boyu boş bırak, KB olarak en büyük boyutu yaz. Araç pikselleri koruyabiliyorsa korur, kaliteyi düşürür; ancak bu yetmezse pikselleri azaltır."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "3,5 × 4,5 cm kaç pikseldir?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "DPI değerine bağlıdır. 300 DPI ile 413 × 531, 200 DPI ile 276 × 354 pikseldir. Araç bu hesabı yapar ve DPI değerini dosyaya yazar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Hangi DPI değerini yazmalıyım?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Formundaki sayıyı yaz. Sayı yoksa baskı için 300 yaygındır. Ekranda yalnızca pikseller önemlidir."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "İmzamı doğru ölçüye nasıl getiririm?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Beyaz kâğıda imza at, iyi ışıkta fotoğrafını çek ve galeride imzaya yakın kırp. Sonra formdaki ölçüyü buraya yaz. Beyaz kenar seçeneği imzanın tamamını korur, kalan yeri beyazla doldurur."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Kırpınca yüz uzar ya da basılır mı?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. Oranlar olduğu gibi kalır. Kırpma sığmayan yeri keser, beyaz kenar ise yanlara beyaz ekler."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Fotoğraflarım bir sunucuya gidiyor mu?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. Her şeyi kendi cihazındaki tarayıcın yapar; sayfa bir kez açıldıktan sonra internet olmadan da çalışır."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<nav class="top" aria-label="Dil">
+<a class="brand" href="/">BumuStudios</a>
+<ul class="langs">
+<li><a href="/tools/resize-image/" hreflang="en" lang="en">English</a></li>
+<li><a href="/tools/resize-image/es/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/tools/resize-image/hi/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/tools/resize-image/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/tools/resize-image/pt/" hreflang="pt" lang="pt">Português</a></li>
+<li><a href="/tools/resize-image/tr/" hreflang="tr" lang="tr" aria-current="page">Türkçe</a></li>
+</ul>
+</nav>
+<main id="main">
+<ol class="crumbs"><li><a href="/">BumuStudios</a></li><li><a href="/tools/tr/">Araçlar</a></li></ol>
+<h1>Resmi piksel, cm, inç ya da KB olarak boyutlandır</h1>
+<p class="lede">Başvuru fotoğrafı, imza ve belli bir ölçü isteyen her şey için. Ölçüyü, KB olarak en büyük dosya boyutunu ya da ikisini birden yaz, kenarlara ne olacağını seç.</p>
+<div id="tool" data-tool="resize">
+<noscript><p><b>Bu araç için JavaScript gerekir. Lütfen bu sayfada açık olsun.</b></p></noscript>
+<form id="form" novalidate>
+<label id="zone"><input type="file" id="files" multiple accept="image/*,.heic,.heif" aria-describedby="safe"><b>Fotoğraf seç</b><span>ya da buraya sürükle: JPG, PNG, WebP</span></label>
+<p id="chosen"></p>
+<fieldset><legend>Yeni ölçü</legend>
+<div class="grid">
+<label class="wide"><span>Örnek ölçüler (formuna bak)</span><select id="preset"><option value="">Ölçüyü kendim yazacağım</option><option value="35 45 mm">Fotoğraf 35 × 45 mm</option><option value="2 2 in">Fotoğraf 2 × 2 in</option><option value="3 4 cm">Fotoğraf 3 × 4 cm</option><option value="3.5 1.5 cm">İmza 3.5 × 1.5 cm</option><option value="1080 1080 px">Kare 1080 × 1080</option><option value="1920 1080 px">Geniş ekran 1920 × 1080</option></select></label>
+<label id="f-w"><span>En</span><input type="text" inputmode="decimal" id="w" autocomplete="off"></label>
+<label id="f-h"><span>Boy</span><input type="text" inputmode="decimal" id="h" autocomplete="off"></label>
+<label id="f-pct" hidden><span>Orijinalin yüzdesi</span><input type="text" inputmode="decimal" id="pct" value="50" autocomplete="off"></label>
+<label><span>Birim</span><select id="unit"><option value="px">piksel</option><option value="%">yüzde</option><option value="cm">cm</option><option value="mm">mm</option><option value="in">inç</option></select></label>
+<label id="f-dpi" hidden><span>DPI</span><input type="text" inputmode="numeric" id="dpi" value="300" autocomplete="off"></label>
+</div>
+<p class="note">Oranı korumak için bir kenarı boş bırak. Yalnızca KB sınırı önemliyse ikisini de boş bırak.</p></fieldset>
+<fieldset id="f-shape" hidden><legend>Oranlar farklıysa</legend><div class="pills"><label><input type="radio" name="shape" value="fit" checked>Tamamını koru, içine sığdır</label><label><input type="radio" name="shape" value="crop">Tam ölçüye kırp</label><label><input type="radio" name="shape" value="pad">Beyaz kenar</label></div></fieldset>
+<fieldset id="f-pos" hidden><label class="f"><span>Kırpmayı kaydır</span><input type="range" id="pos" min="0" max="100" value="50"></label></fieldset>
+<fieldset><legend>Dosya</legend><div class="grid">
+<label class="wide"><span>Biçim</span><select id="type"><option value="image/jpeg">JPG</option><option value="image/png">PNG (saydamlığı korur)</option></select></label>
+<label class="wide"><span>KB olarak en büyük boyut (isteğe bağlı)</span><input type="text" inputmode="decimal" id="max" autocomplete="off"></label></div>
+<p class="note" id="png-note" hidden>KB sınırı yalnızca JPG ile çalışır.</p></fieldset>
+<figure id="preview" hidden><div><canvas id="pcan" width="1" height="1" role="img" aria-label="İlk fotoğrafın yeni ölçüyle önizlemesi"></canvas></div><figcaption id="psize"></figcaption></figure>
+<button class="main" id="go" type="submit" disabled>Boyutlandır</button>
+</form>
+<p class="safe" id="safe">Fotoğrafların bu cihazda kalır. Hiçbir şey yüklenmez.</p>
+<p id="status" role="status" aria-live="polite"></p>
+<ul id="out"></ul>
+<button type="button" id="all" hidden>Hepsini ZIP olarak kaydet</button>
+</div>
+
+<section aria-labelledby="how"><h2 id="how">Form için resim nasıl boyutlandırılır?</h2>
+<ol class="steps">
+<li><b>Fotoğraf seç</b> düğmesine dokun, bir ya da birkaç fotoğraf seç.</li>
+<li>Eni ve boyu yaz; piksel, yüzde, cm, mm ya da inç seç. Cm, mm ve inç için DPI değerini de yaz.</li>
+<li>Form tam ölçü istiyorsa <b>Tam ölçüye kırp</b> seç ve yüz doğru yere gelene kadar kırpmayı kaydır ya da <b>Beyaz kenar</b> seç.</li>
+<li>Varsa KB olarak en büyük boyutu yaz, <b>Boyutlandır</b> düğmesine dokun ve kaydet.</li>
+</ol></section>
+<section aria-labelledby="limits"><h2 id="limits">Bilmende yarar var</h2>
+<ul class="plain">
+<li>Listedeki ölçüler yalnızca örnektir. En, boy, DPI ve KB için kendi formuna bak.</li>
+<li>Bir alanı boş bırakırsan diğer kenar fotoğrafın oranından hesaplanır.</li>
+<li>Fotoğrafı büyütmek piksel ekler, ayrıntı eklemez. Büyütme gerektiyse araç bunu söyler.</li>
+<li>KB sınırı koyduğunda yazdığın piksel ölçüsü aynen kalır, yalnızca kalite düşer. Bu yetmezse dosyanın en az ne kadar olabildiğini görürsün.</li>
+<li>Kırpma yeri, birlikte işlenen bütün fotoğraflarda aynıdır. Kadrajı farklı olanları tek tek yap.</li>
+<li>Yeni dosyada orijinaldeki kamera bilgileri ve konum bulunmaz.</li>
+</ul></section>
+<section aria-labelledby="faq"><h2 id="faq">Sorular</h2>
+<div class="faq">
+<div><h3>Resmi yalnızca KB olarak nasıl küçültürüm?</h3><p>Eni ve boyu boş bırak, KB olarak en büyük boyutu yaz. Araç pikselleri koruyabiliyorsa korur, kaliteyi düşürür; ancak bu yetmezse pikselleri azaltır.</p></div>
+<div><h3>3,5 × 4,5 cm kaç pikseldir?</h3><p>DPI değerine bağlıdır. 300 DPI ile 413 × 531, 200 DPI ile 276 × 354 pikseldir. Araç bu hesabı yapar ve DPI değerini dosyaya yazar.</p></div>
+<div><h3>Hangi DPI değerini yazmalıyım?</h3><p>Formundaki sayıyı yaz. Sayı yoksa baskı için 300 yaygındır. Ekranda yalnızca pikseller önemlidir.</p></div>
+<div><h3>İmzamı doğru ölçüye nasıl getiririm?</h3><p>Beyaz kâğıda imza at, iyi ışıkta fotoğrafını çek ve galeride imzaya yakın kırp. Sonra formdaki ölçüyü buraya yaz. Beyaz kenar seçeneği imzanın tamamını korur, kalan yeri beyazla doldurur.</p></div>
+<div><h3>Kırpınca yüz uzar ya da basılır mı?</h3><p>Hayır. Oranlar olduğu gibi kalır. Kırpma sığmayan yeri keser, beyaz kenar ise yanlara beyaz ekler.</p></div>
+<div><h3>Fotoğraflarım bir sunucuya gidiyor mu?</h3><p>Hayır. Her şeyi kendi cihazındaki tarayıcın yapar; sayfa bir kez açıldıktan sonra internet olmadan da çalışır.</p></div>
+</div></section>
+<section aria-labelledby="more"><h2 id="more">Diğer araçlar</h2>
+<ul class="cards">
+<li><a href="/tools/compress-image-to-kb/tr/"><b>Resmi KB olarak küçült</b><span>Fotoğrafı 20 KB, 50 KB, 100 KB, 200 KB ya da kendi yazdığın sınıra sıkıştır.</span></a></li>
+<li><a href="/tools/remove-photo-location/tr/"><b>Fotoğraftan konumu sil</b><span>JPG içindeki GPS konumunu ve kamera bilgilerini gör, onlar olmadan bir kopya kaydet.</span></a></li>
+</ul></section>
+<aside class="app"><img src="/batchphoto/assets/icon-192.png" width="48" height="48" alt=""><p>Yüzlerce fotoğrafın mı var? <a href="https://play.google.com/store/apps/details?id=com.bumustudios.batchphoto&amp;hl=tr&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=tool-resize-image&amp;utm_content=tr&amp;referrer=utm_source%3Dbumustudios_site%26utm_medium%3Dweb%26utm_campaign%3Dtool-resize-image%26utm_content%3Dtr">Android için Batch Photo</a> bütün bir klasörü tek seferde boyutlandırır, sıkıştırır ve yeniden adlandırır; her yeni adı ve boyutu önce gösterir, işlemi geri alabilir. İşlem başına 50 fotoğrafa kadar ücretsizdir, reklam gösterir.</p></aside>
+</main>
+<footer>
+<p class="links"><a href="/tools/tr/">Tüm araçlar</a><a href="/">BumuStudios uygulamaları</a><a href="mailto:bumustudios@gmail.com">İletişim: bumustudios@gmail.com</a></p>
+<p>© 2027 BumuStudios · Güncellendi <time datetime="2027-01-01">2027-01-01</time></p>
+<p>Google Play, Google LLC şirketinin ticari markasıdır.</p>
+</footer>
+<script type="application/json" id="tool-text">{"chosen": "{n} fotoğraf · {size}", "nofile": "Önce bir fotoğraf seç.", "badkb": "2 ile 50000 KB arasında bir sınır yaz.", "badsize": "En, boy ya da KB olarak bir sınır yaz.", "baddpi": "10 ile 2400 arasında bir DPI yaz.", "working": "Fotoğraf işleniyor: {i} / {n}…", "done1": "Bitti: 1 fotoğraf hazır.", "done": "Bitti: {n} fotoğraf hazır.", "failed": "Yapılamayan: {n}. Nedeni fotoğrafın yanında yazıyor.", "px": "px", "save": "Kaydet", "open": "{name} dosyasını yeni sekmede aç", "same": "Zaten sınırın altında, bu yüzden dosya değiştirilmedi.", "alpha": "JPG saydamlığı desteklemediği için saydam yerler beyaz oldu.", "up": "Büyütüldü: fotoğrafın pikseli bu ölçüden azdı.", "gps": "Bu fotoğrafın içinde çekildiği yer yazıyor.", "nogps": "Bu dosyada konum bulunamadı.", "android": "Android, fotoğrafı tarayıcıya vermeden önce konumu çıkarmış olabilir. Galerindeki orijinalde hâlâ bulunabilir.", "removed": "Orijinalde bulunanlar; kopyada yok:", "nothing": "Kamera bilgisi de bulunamadı.", "m_place": "Konum", "m_alt": "Yükseklik", "m_taken": "Tarih", "m_camera": "Kamera", "m_lens": "Lens", "m_serial": "Seri numarası", "m_software": "Yazılım", "m_owner": "Ad", "m_other": "Ayrıca", "comment": "yorum", "thumb": "önizleme resmi", "maker": "üretici notları", "tail": "resimden sonra {size} veri", "e_decode": "Bu dosya resim olarak açılamadı. Bozuk olabilir ya da tarayıcın bu biçimi tanımıyor olabilir.", "e_heic": "Bu bir HEIC fotoğrafı ve burada açılamıyor. Fotoğraf uygulamanda JPG olarak dışa aktarıp yeniden dene.", "e_avif": "Bu bir AVIF resmi ve tarayıcın onu açamıyor. JPG ya da PNG olarak kaydedip yeniden dene.", "e_memory": "Cihazının belleği bu fotoğrafa yetmedi. Diğer sekmeleri kapat ya da fotoğrafı tek başına dene.", "e_read": "Dosya okunamadı. Yeniden seç.", "e_impossible": "{limit} altına inmiyor: {px} pikselde bile dosya {least}. Daha büyük bir sınır seç.", "e_limit": "{px} pikselde en küçük dosya {least}; sınırın olan {limit} değerini aşıyor. Daha az piksel ya da daha büyük bir sınır seç.", "e_toobig": "{px} piksel bu cihaz için çok büyük. Daha küçük bir ölçü yaz.", "e_notjpeg": "Bu bir JPG değil. Burada yalnızca JPG fotoğraflar temizlenebilir."}</script>
+<script src="/tools/assets/tools.js?v=3bac45f7"></script>
+</body>
+</html>

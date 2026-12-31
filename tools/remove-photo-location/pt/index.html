@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="pt" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; worker-src blob:; style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Remover a localização de uma foto e ver o que ela guarda</title>
+<meta name="description" content="Veja a posição GPS, a data e os dados da câmera guardados em um JPG e salve uma cópia sem eles. A imagem não é comprimida de novo e nada é enviado.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://bumustudios.github.io/tools/remove-photo-location/pt/">
+<link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/remove-photo-location/">
+<link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/remove-photo-location/es/">
+<link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/remove-photo-location/hi/">
+<link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/remove-photo-location/id/">
+<link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/remove-photo-location/pt/">
+<link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/remove-photo-location/tr/">
+<link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/remove-photo-location/">
+<link rel="icon" type="image/png" href="/batchphoto/assets/icon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BumuStudios">
+<meta property="og:title" content="Remover a localização de uma foto e ver o que ela guarda">
+<meta property="og:description" content="Veja a posição GPS, a data e os dados da câmera guardados em um JPG e salve uma cópia sem eles. A imagem não é comprimida de novo e nada é enviado.">
+<meta property="og:url" content="https://bumustudios.github.io/tools/remove-photo-location/pt/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/tools/assets/tools.css?v=c3fa1e2f">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "@id": "https://bumustudios.github.io/tools/remove-photo-location/pt/#tool",
+   "name": "Remover localização da foto",
+   "description": "Veja a posição GPS, a data e os dados da câmera guardados em um JPG e salve uma cópia sem eles. A imagem não é comprimida de novo e nada é enviado.",
+   "url": "https://bumustudios.github.io/tools/remove-photo-location/pt/",
+   "applicationCategory": "MultimediaApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "Requires JavaScript",
+   "inLanguage": "pt",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "featureList": [
+    "Mostra posição GPS, data e dados da câmera de um JPG",
+    "Cópia sem dados EXIF, XMP e IPTC",
+    "Dados da imagem sem mudança",
+    "Roda no navegador, sem envio"
+   ],
+   "dateModified": "2027-01-01",
+   "publisher": {
+    "@type": "Organization",
+    "name": "BumuStudios",
+    "url": "https://bumustudios.github.io/",
+    "email": "bumustudios@gmail.com"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "BumuStudios",
+     "item": "https://bumustudios.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Ferramentas",
+     "item": "https://bumustudios.github.io/tools/pt/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Remover localização da foto",
+     "item": "https://bumustudios.github.io/tools/remove-photo-location/pt/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://bumustudios.github.io/tools/remove-photo-location/pt/#faq",
+   "inLanguage": "pt",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "A foto perde qualidade?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não. Os dados comprimidos da imagem são copiados byte a byte. Só os blocos de dados em volta ficam de fora."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Diz que não há localização, mas eu sei que havia.",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "O Android pode tirar a localização sozinho quando um navegador pede uma foto. O original na sua galeria ainda pode ter, e algumas formas de compartilhar passam isso adiante. Muitos apps também removem ao enviar ou salvar uma foto."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Outras pessoas veem onde tirei a foto?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Se o arquivo ainda tem a posição GPS, quem recebe o arquivo pode ler com programas comuns. Muitas redes sociais tiram isso ao publicar uma foto, mas uma foto enviada como arquivo ou por e-mail costuma manter."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Posso desligar isso na câmera?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. A maioria dos apps de câmera tem um ajuste para marcar a localização, e você também pode tirar a permissão de localização da câmera. Vale para fotos novas, não para as antigas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Minha foto é enviada para ler a localização?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não. Seu navegador lê o arquivo no seu próprio aparelho. A posição aparece só em números, e nenhum serviço de mapas é consultado."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<nav class="top" aria-label="Idioma">
+<a class="brand" href="/">BumuStudios</a>
+<ul class="langs">
+<li><a href="/tools/remove-photo-location/" hreflang="en" lang="en">English</a></li>
+<li><a href="/tools/remove-photo-location/es/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/tools/remove-photo-location/hi/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/tools/remove-photo-location/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/tools/remove-photo-location/pt/" hreflang="pt" lang="pt" aria-current="page">Português</a></li>
+<li><a href="/tools/remove-photo-location/tr/" hreflang="tr" lang="tr">Türkçe</a></li>
+</ul>
+</nav>
+<main id="main">
+<ol class="crumbs"><li><a href="/">BumuStudios</a></li><li><a href="/tools/pt/">Ferramentas</a></li></ol>
+<h1>Remover a localização e os dados da câmera de uma foto</h1>
+<p class="lede">Um JPG pode levar o lugar onde foi tirado, a hora e a câmera. Escolha uma foto para ver o que há nela. A cópia limpa é feita na hora, e a imagem continua exatamente igual.</p>
+<div id="tool" data-tool="clean">
+<noscript><p><b>Esta ferramenta precisa de JavaScript. Ative-o para esta página.</b></p></noscript>
+<form id="form" novalidate>
+<label id="zone"><input type="file" id="files" multiple accept="image/*,.heic,.heif" aria-describedby="safe"><b>Escolher fotos</b><span>ou arraste para cá: JPG</span></label>
+<p id="chosen"></p>
+<button class="main" id="go" type="submit" disabled>Criar cópias limpas</button>
+</form>
+<p class="safe" id="safe">Suas fotos ficam neste aparelho. Nada é enviado.</p>
+<p id="status" role="status" aria-live="polite"></p>
+<ul id="out"></ul>
+<button type="button" id="all" hidden>Salvar tudo em ZIP</button>
+</div>
+
+<section aria-labelledby="how"><h2 id="how">Como remover a localização de uma foto</h2>
+<ol class="steps">
+<li>Toque em <b>Escolher fotos</b> e selecione uma ou várias fotos JPG.</li>
+<li>Leia o que foi encontrado: a posição, a data, a câmera e outros blocos guardados.</li>
+<li>Toque em <b>Salvar</b> e compartilhe essa cópia. O original fica como está, com os dados dele.</li>
+</ol></section>
+<section aria-labelledby="limits"><h2 id="limits">Bom saber</h2>
+<ul class="plain">
+<li>Funciona com JPG, o formato comum das fotos de celular. PNG, WebP e HEIC não são tratados aqui.</li>
+<li>Tudo é removido, não só a localização: também a data, a câmera, o software, os nomes e a miniatura. O perfil de cor e a rotação da imagem ficam, então ela parece igual.</li>
+<li>O que vem depois do fim da imagem também sai, como o vídeo de uma foto com movimento. O brilho HDR extra guardado ali se perde junto.</li>
+<li>O que aparece na imagem continua: uma placa de rua ou o número de uma casa também diz onde é.</li>
+<li>A data e a hora do arquivo são da cópia nova, não do momento da foto.</li>
+</ul></section>
+<section aria-labelledby="faq"><h2 id="faq">Perguntas</h2>
+<div class="faq">
+<div><h3>A foto perde qualidade?</h3><p>Não. Os dados comprimidos da imagem são copiados byte a byte. Só os blocos de dados em volta ficam de fora.</p></div>
+<div><h3>Diz que não há localização, mas eu sei que havia.</h3><p>O Android pode tirar a localização sozinho quando um navegador pede uma foto. O original na sua galeria ainda pode ter, e algumas formas de compartilhar passam isso adiante. Muitos apps também removem ao enviar ou salvar uma foto.</p></div>
+<div><h3>Outras pessoas veem onde tirei a foto?</h3><p>Se o arquivo ainda tem a posição GPS, quem recebe o arquivo pode ler com programas comuns. Muitas redes sociais tiram isso ao publicar uma foto, mas uma foto enviada como arquivo ou por e-mail costuma manter.</p></div>
+<div><h3>Posso desligar isso na câmera?</h3><p>Sim. A maioria dos apps de câmera tem um ajuste para marcar a localização, e você também pode tirar a permissão de localização da câmera. Vale para fotos novas, não para as antigas.</p></div>
+<div><h3>Minha foto é enviada para ler a localização?</h3><p>Não. Seu navegador lê o arquivo no seu próprio aparelho. A posição aparece só em números, e nenhum serviço de mapas é consultado.</p></div>
+</div></section>
+<section aria-labelledby="more"><h2 id="more">Outras ferramentas</h2>
+<ul class="cards">
+<li><a href="/tools/compress-image-to-kb/pt/"><b>Comprimir imagem em KB</b><span>Compressor de fotos para 20 KB, 50 KB, 100 KB, 200 KB ou o número que você digitar.</span></a></li>
+<li><a href="/tools/resize-image/pt/"><b>Redimensionar imagem</b><span>Redimensione uma imagem em KB, pixels, porcentagem, cm ou polegadas.</span></a></li>
+</ul></section>
+<aside class="app"><img src="/batchphoto/assets/icon-192.png" width="48" height="48" alt=""><p>Tem centenas de fotos? O <a href="https://play.google.com/store/apps/details?id=com.bumustudios.batchphoto&amp;hl=pt-BR&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=tool-remove-photo-location&amp;utm_content=pt&amp;referrer=utm_source%3Dbumustudios_site%26utm_medium%3Dweb%26utm_campaign%3Dtool-remove-photo-location%26utm_content%3Dpt">Batch Photo para Android</a> redimensiona, comprime e renomeia uma pasta inteira de uma vez, mostra antes cada nome e tamanho novos e pode desfazer o lote. É grátis para até 50 fotos por lote, com anúncios. O app está em inglês e turco.</p></aside>
+</main>
+<footer>
+<p class="links"><a href="/tools/pt/">Todas as ferramentas</a><a href="/">Apps da BumuStudios</a><a href="mailto:bumustudios@gmail.com">Contato: bumustudios@gmail.com</a></p>
+<p>© 2027 BumuStudios · Atualizado <time datetime="2027-01-01">2027-01-01</time></p>
+<p>Google Play é uma marca registrada da Google LLC.</p>
+</footer>
+<script type="application/json" id="tool-text">{"chosen": "{n} fotos · {size}", "nofile": "Escolha uma foto primeiro.", "badkb": "Digite um limite entre 2 e 50000 KB.", "badsize": "Digite uma largura, uma altura ou um limite em KB.", "baddpi": "Digite um DPI entre 10 e 2400.", "working": "Processando a foto {i} de {n}…", "done1": "Pronto: 1 foto.", "done": "Prontas: {n} fotos.", "failed": "Não foi possível: {n}. O motivo está ao lado de cada foto.", "px": "px", "save": "Salvar", "open": "Abrir {name} em outra aba", "same": "Já estava abaixo do limite, então o arquivo não foi alterado.", "alpha": "As áreas transparentes agora são brancas, porque JPG não tem transparência.", "up": "Aumentada: a foto tinha menos pixels que esta medida.", "gps": "Esta foto contém o lugar onde foi tirada.", "nogps": "Nenhuma localização encontrada neste arquivo.", "android": "O Android pode ter tirado a localização antes de entregar a foto ao navegador. O original na sua galeria ainda pode ter.", "removed": "Encontrado no original e deixado fora da cópia:", "nothing": "Também não foram encontrados dados da câmera.", "m_place": "Localização", "m_alt": "Altitude", "m_taken": "Data", "m_camera": "Câmera", "m_lens": "Lente", "m_serial": "Número de série", "m_software": "Software", "m_owner": "Nome", "m_other": "Também", "comment": "comentário", "thumb": "miniatura", "maker": "notas do fabricante", "tail": "{size} depois da imagem", "e_decode": "Não foi possível abrir este arquivo como imagem. Ele pode estar danificado ou em um formato que o navegador não conhece.", "e_heic": "Esta é uma foto HEIC e não pode ser aberta aqui. Exporte como JPG no seu app de fotos e tente de novo.", "e_avif": "Esta é uma imagem AVIF e o seu navegador não consegue abrir. Salve como JPG ou PNG e tente de novo.", "e_memory": "Faltou memória no aparelho para esta foto. Feche outras abas ou faça só ela.", "e_read": "Não foi possível ler o arquivo. Escolha de novo.", "e_impossible": "Não dá para ficar abaixo de {limit}: mesmo com {px} pixels o arquivo tem {least}. Escolha um limite maior.", "e_limit": "Com {px} pixels o menor arquivo tem {least}, acima de {limit}. Escolha menos pixels ou um limite maior.", "e_toobig": "{px} pixels é grande demais para este aparelho. Digite uma medida menor.", "e_notjpeg": "Isto não é um JPG. Aqui só dá para limpar fotos JPG."}</script>
+<script src="/tools/assets/tools.js?v=3bac45f7"></script>
+</body>
+</html>

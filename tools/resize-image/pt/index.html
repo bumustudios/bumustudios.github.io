@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="pt" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; worker-src blob:; style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Redimensionar imagem em pixels, cm, polegadas ou KB, sem envio</title>
+<meta name="description" content="Redimensione uma imagem em KB, pixels, porcentagem, cm, mm ou polegadas com DPI. Para fotos e assinaturas: mantenha a proporção, corte ou ponha borda branca.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://bumustudios.github.io/tools/resize-image/pt/">
+<link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/resize-image/">
+<link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/resize-image/es/">
+<link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/resize-image/hi/">
+<link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/resize-image/id/">
+<link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/resize-image/pt/">
+<link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/resize-image/tr/">
+<link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/resize-image/">
+<link rel="icon" type="image/png" href="/batchphoto/assets/icon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BumuStudios">
+<meta property="og:title" content="Redimensionar imagem em pixels, cm, polegadas ou KB, sem envio">
+<meta property="og:description" content="Redimensione uma imagem em KB, pixels, porcentagem, cm, mm ou polegadas com DPI. Para fotos e assinaturas: mantenha a proporção, corte ou ponha borda branca.">
+<meta property="og:url" content="https://bumustudios.github.io/tools/resize-image/pt/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/tools/assets/tools.css?v=c3fa1e2f">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "@id": "https://bumustudios.github.io/tools/resize-image/pt/#tool",
+   "name": "Redimensionar imagem",
+   "description": "Redimensione uma imagem em KB, pixels, porcentagem, cm, mm ou polegadas com DPI. Para fotos e assinaturas: mantenha a proporção, corte ou ponha borda branca.",
+   "url": "https://bumustudios.github.io/tools/resize-image/pt/",
+   "applicationCategory": "MultimediaApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "Requires JavaScript",
+   "inLanguage": "pt",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "featureList": [
+    "Pixels, porcentagem, cm, mm e polegadas com DPI",
+    "Manter proporção, cortar ou borda branca",
+    "Limite opcional em KB",
+    "Roda no navegador, sem envio"
+   ],
+   "dateModified": "2027-01-01",
+   "publisher": {
+    "@type": "Organization",
+    "name": "BumuStudios",
+    "url": "https://bumustudios.github.io/",
+    "email": "bumustudios@gmail.com"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "BumuStudios",
+     "item": "https://bumustudios.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Ferramentas",
+     "item": "https://bumustudios.github.io/tools/pt/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Redimensionar imagem",
+     "item": "https://bumustudios.github.io/tools/resize-image/pt/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://bumustudios.github.io/tools/resize-image/pt/#faq",
+   "inLanguage": "pt",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Como diminuo só os KB de uma imagem?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Deixe a largura e a altura vazias e digite o máximo em KB. A ferramenta mantém os pixels se puder, diminui a qualidade e só tira pixels quando isso não basta."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quantos pixels são 3,5 × 4,5 cm?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende do DPI. Com 300 DPI são 413 × 531 pixels; com 200 DPI, 276 × 354. A ferramenta faz a conta e grava o DPI no arquivo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Qual DPI devo usar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "O número do seu formulário. Se não houver, 300 é comum para impressão. Na tela, só os pixels contam."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Como deixo minha assinatura na medida certa?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Assine em papel branco, fotografe com boa luz e corte bem perto na galeria. Depois digite aqui a medida do formulário. Borda branca mantém a assinatura inteira e completa o resto com branco."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "O corte deforma o rosto?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não. As proporções continuam iguais. O corte tira o que não cabe, e a borda branca acrescenta branco nas laterais."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Minhas fotos são enviadas a um servidor?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não. Tudo é feito pelo seu navegador no seu próprio aparelho, e a página continua funcionando sem internet depois de aberta."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<nav class="top" aria-label="Idioma">
+<a class="brand" href="/">BumuStudios</a>
+<ul class="langs">
+<li><a href="/tools/resize-image/" hreflang="en" lang="en">English</a></li>
+<li><a href="/tools/resize-image/es/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/tools/resize-image/hi/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/tools/resize-image/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/tools/resize-image/pt/" hreflang="pt" lang="pt" aria-current="page">Português</a></li>
+<li><a href="/tools/resize-image/tr/" hreflang="tr" lang="tr">Türkçe</a></li>
+</ul>
+</nav>
+<main id="main">
+<ol class="crumbs"><li><a href="/">BumuStudios</a></li><li><a href="/tools/pt/">Ferramentas</a></li></ol>
+<h1>Redimensionar imagem em pixels, cm, polegadas ou KB</h1>
+<p class="lede">Para fotos de inscrição, assinaturas e tudo que pede uma medida fixa. Digite a medida, o tamanho máximo em KB ou os dois, e escolha o que acontece com as bordas.</p>
+<div id="tool" data-tool="resize">
+<noscript><p><b>Esta ferramenta precisa de JavaScript. Ative-o para esta página.</b></p></noscript>
+<form id="form" novalidate>
+<label id="zone"><input type="file" id="files" multiple accept="image/*,.heic,.heif" aria-describedby="safe"><b>Escolher fotos</b><span>ou arraste para cá: JPG, PNG, WebP</span></label>
+<p id="chosen"></p>
+<fieldset><legend>Nova medida</legend>
+<div class="grid">
+<label class="wide"><span>Medidas de exemplo (confira o formulário)</span><select id="preset"><option value="">Digitar minha medida</option><option value="35 45 mm">Foto 35 × 45 mm</option><option value="2 2 in">Foto 2 × 2 in</option><option value="3 4 cm">Foto 3 × 4 cm</option><option value="3.5 1.5 cm">Assinatura 3.5 × 1.5 cm</option><option value="1080 1080 px">Quadrado 1080 × 1080</option><option value="1920 1080 px">Tela larga 1920 × 1080</option></select></label>
+<label id="f-w"><span>Largura</span><input type="text" inputmode="decimal" id="w" autocomplete="off"></label>
+<label id="f-h"><span>Altura</span><input type="text" inputmode="decimal" id="h" autocomplete="off"></label>
+<label id="f-pct" hidden><span>Porcentagem do original</span><input type="text" inputmode="decimal" id="pct" value="50" autocomplete="off"></label>
+<label><span>Unidade</span><select id="unit"><option value="px">pixels</option><option value="%">porcentagem</option><option value="cm">cm</option><option value="mm">mm</option><option value="in">polegadas</option></select></label>
+<label id="f-dpi" hidden><span>DPI</span><input type="text" inputmode="numeric" id="dpi" value="300" autocomplete="off"></label>
+</div>
+<p class="note">Deixe um lado vazio para manter a proporção. Deixe os dois vazios se só o limite em KB importa.</p></fieldset>
+<fieldset id="f-shape" hidden><legend>Se a proporção for diferente</legend><div class="pills"><label><input type="radio" name="shape" value="fit" checked>Manter tudo, ajustar dentro</label><label><input type="radio" name="shape" value="crop">Cortar na medida exata</label><label><input type="radio" name="shape" value="pad">Borda branca</label></div></fieldset>
+<fieldset id="f-pos" hidden><label class="f"><span>Mover o corte</span><input type="range" id="pos" min="0" max="100" value="50"></label></fieldset>
+<fieldset><legend>Arquivo</legend><div class="grid">
+<label class="wide"><span>Formato</span><select id="type"><option value="image/jpeg">JPG</option><option value="image/png">PNG (mantém a transparência)</option></select></label>
+<label class="wide"><span>Tamanho máximo em KB (opcional)</span><input type="text" inputmode="decimal" id="max" autocomplete="off"></label></div>
+<p class="note" id="png-note" hidden>O limite em KB só funciona com JPG.</p></fieldset>
+<figure id="preview" hidden><div><canvas id="pcan" width="1" height="1" role="img" aria-label="Prévia da primeira foto na nova medida"></canvas></div><figcaption id="psize"></figcaption></figure>
+<button class="main" id="go" type="submit" disabled>Redimensionar</button>
+</form>
+<p class="safe" id="safe">Suas fotos ficam neste aparelho. Nada é enviado.</p>
+<p id="status" role="status" aria-live="polite"></p>
+<ul id="out"></ul>
+<button type="button" id="all" hidden>Salvar tudo em ZIP</button>
+</div>
+
+<section aria-labelledby="how"><h2 id="how">Como redimensionar uma imagem para um formulário</h2>
+<ol class="steps">
+<li>Toque em <b>Escolher fotos</b> e selecione uma ou várias.</li>
+<li>Digite a largura e a altura e escolha pixels, porcentagem, cm, mm ou polegadas. Para cm, mm e polegadas, informe também o DPI.</li>
+<li>Se o formulário quer a medida exata, escolha <b>Cortar na medida exata</b> e mova o corte até o rosto ficar no lugar certo, ou escolha <b>Borda branca</b>.</li>
+<li>Digite o máximo em KB, se houver, toque em <b>Redimensionar</b> e salve.</li>
+</ol></section>
+<section aria-labelledby="limits"><h2 id="limits">Bom saber</h2>
+<ul class="plain">
+<li>As medidas da lista são só exemplos. Confira no seu formulário a largura, a altura, o DPI e os KB.</li>
+<li>Com um campo vazio, o outro lado segue a proporção da foto.</li>
+<li>Aumentar uma foto acrescenta pixels, não detalhes. A ferramenta avisa quando precisou aumentar.</li>
+<li>Com um limite em KB, a medida em pixels fica exatamente como você digitou e só a qualidade diminui. Se não bastar, você vê o menor tamanho que o arquivo alcançou.</li>
+<li>A posição do corte é a mesma para todas as fotos de uma vez. Faça uma a uma as fotos com enquadramento diferente.</li>
+<li>O arquivo novo não leva os dados da câmera nem a localização do original.</li>
+</ul></section>
+<section aria-labelledby="faq"><h2 id="faq">Perguntas</h2>
+<div class="faq">
+<div><h3>Como diminuo só os KB de uma imagem?</h3><p>Deixe a largura e a altura vazias e digite o máximo em KB. A ferramenta mantém os pixels se puder, diminui a qualidade e só tira pixels quando isso não basta.</p></div>
+<div><h3>Quantos pixels são 3,5 × 4,5 cm?</h3><p>Depende do DPI. Com 300 DPI são 413 × 531 pixels; com 200 DPI, 276 × 354. A ferramenta faz a conta e grava o DPI no arquivo.</p></div>
+<div><h3>Qual DPI devo usar?</h3><p>O número do seu formulário. Se não houver, 300 é comum para impressão. Na tela, só os pixels contam.</p></div>
+<div><h3>Como deixo minha assinatura na medida certa?</h3><p>Assine em papel branco, fotografe com boa luz e corte bem perto na galeria. Depois digite aqui a medida do formulário. Borda branca mantém a assinatura inteira e completa o resto com branco.</p></div>
+<div><h3>O corte deforma o rosto?</h3><p>Não. As proporções continuam iguais. O corte tira o que não cabe, e a borda branca acrescenta branco nas laterais.</p></div>
+<div><h3>Minhas fotos são enviadas a um servidor?</h3><p>Não. Tudo é feito pelo seu navegador no seu próprio aparelho, e a página continua funcionando sem internet depois de aberta.</p></div>
+</div></section>
+<section aria-labelledby="more"><h2 id="more">Outras ferramentas</h2>
+<ul class="cards">
+<li><a href="/tools/compress-image-to-kb/pt/"><b>Comprimir imagem em KB</b><span>Compressor de fotos para 20 KB, 50 KB, 100 KB, 200 KB ou o número que você digitar.</span></a></li>
+<li><a href="/tools/remove-photo-location/pt/"><b>Remover localização da foto</b><span>Veja a posição GPS e os dados da câmera em um JPG e salve uma cópia sem eles.</span></a></li>
+</ul></section>
+<aside class="app"><img src="/batchphoto/assets/icon-192.png" width="48" height="48" alt=""><p>Tem centenas de fotos? O <a href="https://play.google.com/store/apps/details?id=com.bumustudios.batchphoto&amp;hl=pt-BR&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=tool-resize-image&amp;utm_content=pt&amp;referrer=utm_source%3Dbumustudios_site%26utm_medium%3Dweb%26utm_campaign%3Dtool-resize-image%26utm_content%3Dpt">Batch Photo para Android</a> redimensiona, comprime e renomeia uma pasta inteira de uma vez, mostra antes cada nome e tamanho novos e pode desfazer o lote. É grátis para até 50 fotos por lote, com anúncios. O app está em inglês e turco.</p></aside>
+</main>
+<footer>
+<p class="links"><a href="/tools/pt/">Todas as ferramentas</a><a href="/">Apps da BumuStudios</a><a href="mailto:bumustudios@gmail.com">Contato: bumustudios@gmail.com</a></p>
+<p>© 2027 BumuStudios · Atualizado <time datetime="2027-01-01">2027-01-01</time></p>
+<p>Google Play é uma marca registrada da Google LLC.</p>
+</footer>
+<script type="application/json" id="tool-text">{"chosen": "{n} fotos · {size}", "nofile": "Escolha uma foto primeiro.", "badkb": "Digite um limite entre 2 e 50000 KB.", "badsize": "Digite uma largura, uma altura ou um limite em KB.", "baddpi": "Digite um DPI entre 10 e 2400.", "working": "Processando a foto {i} de {n}…", "done1": "Pronto: 1 foto.", "done": "Prontas: {n} fotos.", "failed": "Não foi possível: {n}. O motivo está ao lado de cada foto.", "px": "px", "save": "Salvar", "open": "Abrir {name} em outra aba", "same": "Já estava abaixo do limite, então o arquivo não foi alterado.", "alpha": "As áreas transparentes agora são brancas, porque JPG não tem transparência.", "up": "Aumentada: a foto tinha menos pixels que esta medida.", "gps": "Esta foto contém o lugar onde foi tirada.", "nogps": "Nenhuma localização encontrada neste arquivo.", "android": "O Android pode ter tirado a localização antes de entregar a foto ao navegador. O original na sua galeria ainda pode ter.", "removed": "Encontrado no original e deixado fora da cópia:", "nothing": "Também não foram encontrados dados da câmera.", "m_place": "Localização", "m_alt": "Altitude", "m_taken": "Data", "m_camera": "Câmera", "m_lens": "Lente", "m_serial": "Número de série", "m_software": "Software", "m_owner": "Nome", "m_other": "Também", "comment": "comentário", "thumb": "miniatura", "maker": "notas do fabricante", "tail": "{size} depois da imagem", "e_decode": "Não foi possível abrir este arquivo como imagem. Ele pode estar danificado ou em um formato que o navegador não conhece.", "e_heic": "Esta é uma foto HEIC e não pode ser aberta aqui. Exporte como JPG no seu app de fotos e tente de novo.", "e_avif": "Esta é uma imagem AVIF e o seu navegador não consegue abrir. Salve como JPG ou PNG e tente de novo.", "e_memory": "Faltou memória no aparelho para esta foto. Feche outras abas ou faça só ela.", "e_read": "Não foi possível ler o arquivo. Escolha de novo.", "e_impossible": "Não dá para ficar abaixo de {limit}: mesmo com {px} pixels o arquivo tem {least}. Escolha um limite maior.", "e_limit": "Com {px} pixels o menor arquivo tem {least}, acima de {limit}. Escolha menos pixels ou um limite maior.", "e_toobig": "{px} pixels é grande demais para este aparelho. Digite uma medida menor.", "e_notjpeg": "Isto não é um JPG. Aqui só dá para limpar fotos JPG."}</script>
+<script src="/tools/assets/tools.js?v=3bac45f7"></script>
+</body>
+</html>

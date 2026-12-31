@@ -3,8 +3,45 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BumuStudios</title>
-<meta name="description" content="BumuStudios makes small, fast apps and games for Android and iPhone: ImageToPdf, PdfPages, PaperLite, Grid Smash, Tabula Domino and more.">
+<title>BumuStudios: PDF tools, exam practice and games for Android</title>
+<meta name="description" content="Android apps for PDF files, scans and photos, free CDL and US citizenship practice tests, step-by-step guides, and games you can play offline.">
+<link rel="canonical" href="https://bumustudios.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BumuStudios">
+<meta property="og:title" content="BumuStudios: PDF tools, exam practice and games for Android">
+<meta property="og:description" content="Android apps for PDF files, scans and photos, free CDL and US citizenship practice tests, step-by-step guides, and games you can play offline.">
+<meta property="og:url" content="https://bumustudios.github.io/">
+<meta property="og:image" content="https://bumustudios.github.io/imagetopdf/assets/feature-graphic-en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://bumustudios.github.io/#org",
+   "name": "BumuStudios",
+   "url": "https://bumustudios.github.io/",
+   "email": "bumustudios@gmail.com",
+   "sameAs": [
+    "https://play.google.com/store/apps/developer?id=bumustudios",
+    "https://github.com/bumustudios",
+    "https://www.youtube.com/@bumustudios"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://bumustudios.github.io/#site",
+   "name": "BumuStudios",
+   "url": "https://bumustudios.github.io/",
+   "description": "Android apps for PDF files, scans and photos, free CDL and US citizenship practice tests, step-by-step guides, and games you can play offline.",
+   "publisher": {
+    "@id": "https://bumustudios.github.io/#org"
+   }
+  }
+ ]
+}
+</script>
 <style>
   :root {
     --bg: #f7f8fa; --surface: #ffffff; --ink: #16202c; --ink-2: #5a6a7a;
@@ -43,6 +80,9 @@
   .app { display: grid; grid-template-columns: 56px 1fr; column-gap: 16px; align-items: start; }
   .app img { grid-row: span 2; width: 56px; height: 56px; border-radius: 13px; }
   .app.plain { display: block; }
+  .pick { list-style: none; margin: 0 0 8px; padding: 0; }
+  .pick li { padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 15px; color: var(--ink-2); }
+  .pick a { color: var(--accent); font-size: 16px; }
   .soon { color: var(--ink-2); font-size: 15px; margin: -4px 0 16px; }
 </style>
 <!--appstore:css--><style>.stores.sm{display:flex;flex-wrap:wrap;align-items:center;column-gap:4px;margin:4px 0 14px}.stores.sm .badge{display:inline-block;line-height:0}.stores.sm .badge img{height:60px;width:auto;margin-inline-start:-8px}.stores.sm .badge.as img{height:40px;margin:4px 0}</style><!--/appstore:css-->
@@ -54,7 +94,41 @@
     <p class="tagline">Small, fast apps and games that respect your files — and your time.</p>
   </header>
 
-  <p><a href="guides/">How-to guides</a>: one task per page, such as compressing a PDF to 100 KB, turning photos into a PDF, merging or editing a PDF, or scanning with text recognition, with the real steps and the limits of each app.</p>
+  <!--home:pick-->
+  <h2>Free tools in your browser</h2>
+  <p class="soon">Your file stays on your device; nothing is uploaded.</p>
+  <ul class="pick">
+    <li><a href="tools/compress-image-to-kb/">Compress an image to a size in KB</a>: 20 KB, 50 KB, 100 KB or your own number</li>
+    <li><a href="tools/resize-image/">Resize an image</a>: in pixels, percent or centimetres</li>
+    <li><a href="tools/remove-photo-location/">Remove the location from a photo</a>: see what the photo gives away first</li>
+  </ul>
+  <h2>Free practice tests</h2>
+  <ul class="pick">
+    <li><a href="cdltest/practice-test/">CDL practice test</a>: mixed Class A questions, plus a test for each of the eight topics</li>
+    <li><a href="cdltest/practice-test/general-knowledge/">CDL general knowledge practice test</a>: 25 questions with the reasons</li>
+    <li><a href="cdltest/practice-test/air-brakes/">CDL air brakes practice test</a>: 25 questions, as long as the real one</li>
+    <li><a href="citizenship/practice-test/">US citizenship practice test</a>: 20 civics questions of the 2025 test</li>
+  </ul>
+  <h2>Common tasks, step by step</h2>
+  <ul class="pick">
+    <li><a href="cdltest/guides/how-many-questions-on-cdl-test/">How many questions are on each CDL test</a></li>
+    <li><a href="citizenship/guides/citizenship-test-questions-and-answers/">All 128 US citizenship test questions and answers</a></li>
+    <li><a href="pdfshrink/guides/compress-pdf-to-100kb/">Compress a PDF to under 100 KB</a></li>
+    <li><a href="imagetopdf/guides/combine-photos-into-one-pdf/">Combine several photos into one PDF</a></li>
+    <li><a href="imagetopdf/guides/jpg-to-pdf-no-watermark/">Convert JPG to PDF without a watermark</a></li>
+    <li><a href="pdfpages/guides/merge-pdf-files/">Merge PDF files on your phone</a></li>
+    <li><a href="docleaf/guides/convert-pdf-to-word-offline/">Convert PDF to Word offline</a></li>
+    <li><a href="cellleaf/guides/bank-statement-pdf-to-excel/">Turn a bank statement PDF into Excel</a></li>
+    <li><a href="textleaf/guides/edit-text-in-pdf/">Edit the text of a PDF</a></li>
+    <li><a href="sealleaf/guides/password-protect-pdf-android/">Put a password on a PDF</a></li>
+    <li><a href="sealleaf/guides/remove-pdf-password-you-know/">Remove a PDF password you know</a></li>
+    <li><a href="formleaf/guides/fill-in-and-sign-pdf-form/">Fill in and sign a PDF form</a></li>
+    <li><a href="speakleaf/guides/listen-to-pdf-offline/">Listen to a PDF with the screen off</a></li>
+    <li><a href="paperlite/guides/copy-text-from-photo/">Copy the text out of a photo</a></li>
+    <li><a href="duovue/guides/record-front-and-back-camera-at-the-same-time/">Record with the front and back camera together</a></li>
+  </ul>
+  <p><a href="guides/">All how-to guides</a>, one task per page, with the real steps and the limits of each app.</p>
+  <!--/home:pick-->
 
   <h2>Apps and games</h2>
 
@@ -124,6 +198,7 @@
 
   <div class="links">
     <a href="docleaf/">DocLeaf: features, how-to and FAQ</a>
+    <a href="docleaf/guides/">DocLeaf: step-by-step guides</a>
     <a href="docleaf/privacy/">DocLeaf privacy policy</a>
     <a href="docleaf/privacy/tr/">Gizlilik politikası (Türkçe)</a>
   </div>
@@ -151,6 +226,7 @@
 
   <div class="links">
     <a href="cellleaf/">CellLeaf: features and FAQ</a>
+    <a href="cellleaf/guides/">CellLeaf: step-by-step guides</a>
     <a href="cellleaf/privacy/">CellLeaf privacy policy</a>
     <a href="cellleaf/privacy/tr/">Gizlilik politikası (Türkçe)</a>
   </div>
@@ -164,6 +240,7 @@
 
   <div class="links">
     <a href="speakleaf/">SpeakLeaf: features and FAQ</a>
+    <a href="speakleaf/guides/">SpeakLeaf: step-by-step guides</a>
     <a href="speakleaf/privacy/">SpeakLeaf privacy policy</a>
     <a href="speakleaf/privacy/tr/">Gizlilik politikası (Türkçe)</a>
   </div>
@@ -177,6 +254,7 @@
 
   <div class="links">
     <a href="formleaf/">FormLeaf: features and FAQ</a>
+    <a href="formleaf/guides/">FormLeaf: step-by-step guides</a>
     <a href="formleaf/privacy/">FormLeaf privacy policy</a>
     <a href="formleaf/privacy/tr/">Gizlilik politikası (Türkçe)</a>
   </div>
@@ -190,6 +268,7 @@
 
   <div class="links">
     <a href="sealleaf/">SealLeaf: features and FAQ</a>
+    <a href="sealleaf/guides/">SealLeaf: step-by-step guides</a>
     <a href="sealleaf/privacy/">SealLeaf privacy policy</a>
     <a href="sealleaf/privacy/tr/">Gizlilik politikası (Türkçe)</a>
   </div>
@@ -366,6 +445,7 @@
   <div class="links">
     <a href="cdltest/">CDL Test: features and FAQ</a>
     <a href="cdltest/guides/">CDL Test: step-by-step guides</a>
+    <a href="cdltest/practice-test/">CDL practice tests on this site</a>
     <a href="https://play.google.com/store/apps/details?id=com.bumustudios.cdltest&amp;referrer=utm_source%3Dsite">CDL Test on Google Play</a>
     <a href="cdltest/privacy/">CDL Test privacy policy</a>
     <a href="cdltest/privacy/es/" hreflang="es" lang="es">Política de privacidad (español)</a>
@@ -381,6 +461,7 @@
   <div class="links">
     <a href="citizenship/">Citizenship Test: features and FAQ</a>
     <a href="citizenship/guides/">Citizenship Test: step-by-step guides</a>
+    <a href="citizenship/practice-test/">US citizenship practice test on this site</a>
     <a href="https://play.google.com/store/apps/details?id=com.bumustudios.citizenship&amp;referrer=utm_source%3Dsite">Citizenship Test on Google Play</a>
     <a href="citizenship/privacy/">Citizenship Test privacy policy</a>
     <a href="citizenship/privacy/es/" hreflang="es" lang="es">Política de privacidad (español)</a>

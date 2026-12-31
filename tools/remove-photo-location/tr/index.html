@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; worker-src blob:; style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Fotoğraftan konum bilgisini sil, içinde ne olduğunu gör</title>
+<meta name="description" content="JPG içindeki GPS konumunu, tarihi ve kamera bilgilerini gör, onlar olmadan bir kopya kaydet. Resim yeniden sıkıştırılmaz. Hiçbir şey yüklenmez.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://bumustudios.github.io/tools/remove-photo-location/tr/">
+<link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/remove-photo-location/">
+<link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/remove-photo-location/es/">
+<link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/remove-photo-location/hi/">
+<link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/remove-photo-location/id/">
+<link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/remove-photo-location/pt/">
+<link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/remove-photo-location/tr/">
+<link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/remove-photo-location/">
+<link rel="icon" type="image/png" href="/batchphoto/assets/icon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BumuStudios">
+<meta property="og:title" content="Fotoğraftan konum bilgisini sil, içinde ne olduğunu gör">
+<meta property="og:description" content="JPG içindeki GPS konumunu, tarihi ve kamera bilgilerini gör, onlar olmadan bir kopya kaydet. Resim yeniden sıkıştırılmaz. Hiçbir şey yüklenmez.">
+<meta property="og:url" content="https://bumustudios.github.io/tools/remove-photo-location/tr/">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/tools/assets/tools.css?v=c3fa1e2f">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "@id": "https://bumustudios.github.io/tools/remove-photo-location/tr/#tool",
+   "name": "Fotoğraftan konumu sil",
+   "description": "JPG içindeki GPS konumunu, tarihi ve kamera bilgilerini gör, onlar olmadan bir kopya kaydet. Resim yeniden sıkıştırılmaz. Hiçbir şey yüklenmez.",
+   "url": "https://bumustudios.github.io/tools/remove-photo-location/tr/",
+   "applicationCategory": "MultimediaApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "Requires JavaScript",
+   "inLanguage": "tr",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "featureList": [
+    "JPG içindeki GPS konumu, tarih ve kamera bilgilerini gösterir",
+    "EXIF, XMP ve IPTC verisi olmayan kopya",
+    "Resim verisi değişmez",
+    "Tarayıcıda çalışır, yükleme yok"
+   ],
+   "dateModified": "2027-01-01",
+   "publisher": {
+    "@type": "Organization",
+    "name": "BumuStudios",
+    "url": "https://bumustudios.github.io/",
+    "email": "bumustudios@gmail.com"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "BumuStudios",
+     "item": "https://bumustudios.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Araçlar",
+     "item": "https://bumustudios.github.io/tools/tr/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Fotoğraftan konumu sil",
+     "item": "https://bumustudios.github.io/tools/remove-photo-location/tr/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://bumustudios.github.io/tools/remove-photo-location/tr/#faq",
+   "inLanguage": "tr",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Fotoğrafın kalitesi düşer mi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. Sıkıştırılmış resim verisi bayt bayt kopyalanır. Yalnızca çevresindeki bilgi bölümleri çıkarılır."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Konum yok diyor ama olduğunu biliyorum.",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Android, tarayıcı bir fotoğraf istediğinde konumu kendisi çıkarabilir. Galerindeki orijinalde konum hâlâ olabilir ve bazı paylaşma yolları onu da gönderir. Birçok uygulama da fotoğrafı gönderirken ya da kaydederken konumu siler."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Başkaları fotoğrafımın nerede çekildiğini görür mü?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Dosyada GPS konumu duruyorsa, dosyayı alan herkes onu sıradan programlarla okuyabilir. Birçok sosyal ağ, yayımladığı fotoğraftan konumu çıkarır; ama dosya olarak ya da e-postayla gönderilen fotoğrafta genellikle kalır."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Bunu kamerada kapatabilir miyim?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Evet. Çoğu kamera uygulamasında konum etiketi ayarı vardır; kamera uygulamasının konum iznini de kaldırabilirsin. Bu, yeni fotoğraflar için geçerlidir, eskiler için değil."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Konumu okumak için fotoğrafım yükleniyor mu?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. Tarayıcın dosyayı kendi cihazında okur. Konum sana yalnızca sayı olarak gösterilir, hiçbir harita hizmetine sorulmaz."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<nav class="top" aria-label="Dil">
+<a class="brand" href="/">BumuStudios</a>
+<ul class="langs">
+<li><a href="/tools/remove-photo-location/" hreflang="en" lang="en">English</a></li>
+<li><a href="/tools/remove-photo-location/es/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/tools/remove-photo-location/hi/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/tools/remove-photo-location/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/tools/remove-photo-location/pt/" hreflang="pt" lang="pt">Português</a></li>
+<li><a href="/tools/remove-photo-location/tr/" hreflang="tr" lang="tr" aria-current="page">Türkçe</a></li>
+</ul>
+</nav>
+<main id="main">
+<ol class="crumbs"><li><a href="/">BumuStudios</a></li><li><a href="/tools/tr/">Araçlar</a></li></ol>
+<h1>Fotoğraftan konumu ve kamera bilgilerini sil</h1>
+<p class="lede">Bir JPG, çekildiği yeri, saati ve kamerayı içinde taşıyabilir. Bir fotoğraf seç ve içinde ne olduğunu gör. Temiz kopya hemen hazırlanır, resmin kendisi aynen kalır.</p>
+<div id="tool" data-tool="clean">
+<noscript><p><b>Bu araç için JavaScript gerekir. Lütfen bu sayfada açık olsun.</b></p></noscript>
+<form id="form" novalidate>
+<label id="zone"><input type="file" id="files" multiple accept="image/*,.heic,.heif" aria-describedby="safe"><b>Fotoğraf seç</b><span>ya da buraya sürükle: JPG</span></label>
+<p id="chosen"></p>
+<button class="main" id="go" type="submit" disabled>Temiz kopya oluştur</button>
+</form>
+<p class="safe" id="safe">Fotoğrafların bu cihazda kalır. Hiçbir şey yüklenmez.</p>
+<p id="status" role="status" aria-live="polite"></p>
+<ul id="out"></ul>
+<button type="button" id="all" hidden>Hepsini ZIP olarak kaydet</button>
+</div>
+
+<section aria-labelledby="how"><h2 id="how">Fotoğraftan konum nasıl silinir?</h2>
+<ol class="steps">
+<li><b>Fotoğraf seç</b> düğmesine dokun, bir ya da birkaç JPG fotoğraf seç.</li>
+<li>Bulunanları oku: konum, tarih, kamera ve diğer kayıtlı bölümler.</li>
+<li><b>Kaydet</b> düğmesine dokun ve o kopyayı paylaş. Orijinalin, bilgileriyle birlikte olduğu gibi kalır.</li>
+</ol></section>
+<section aria-labelledby="limits"><h2 id="limits">Bilmende yarar var</h2>
+<ul class="plain">
+<li>Telefon fotoğraflarının yaygın biçimi olan JPG ile çalışır. PNG, WebP ve HEIC burada işlenmez.</li>
+<li>Yalnızca konum değil, her şey silinir: çekim tarihi, kamera, yazılım, adlar ve küçük önizleme resmi de. Renk profili ve resmin yönü kalır, yani görünüşü aynıdır.</li>
+<li>Resmin bitişinden sonraki veriler de gider; örneğin hareketli fotoğrafın video kısmı. Orada saklanan ek HDR parlaklığı da kaybolur.</li>
+<li>Resimde görünen şeyler kalır: bir sokak tabelası ya da kapı numarası da yeri belli eder.</li>
+<li>Dosyanın tarihi ve saati yeni kopyaya aittir, fotoğrafın çekildiği ana değil.</li>
+</ul></section>
+<section aria-labelledby="faq"><h2 id="faq">Sorular</h2>
+<div class="faq">
+<div><h3>Fotoğrafın kalitesi düşer mi?</h3><p>Hayır. Sıkıştırılmış resim verisi bayt bayt kopyalanır. Yalnızca çevresindeki bilgi bölümleri çıkarılır.</p></div>
+<div><h3>Konum yok diyor ama olduğunu biliyorum.</h3><p>Android, tarayıcı bir fotoğraf istediğinde konumu kendisi çıkarabilir. Galerindeki orijinalde konum hâlâ olabilir ve bazı paylaşma yolları onu da gönderir. Birçok uygulama da fotoğrafı gönderirken ya da kaydederken konumu siler.</p></div>
+<div><h3>Başkaları fotoğrafımın nerede çekildiğini görür mü?</h3><p>Dosyada GPS konumu duruyorsa, dosyayı alan herkes onu sıradan programlarla okuyabilir. Birçok sosyal ağ, yayımladığı fotoğraftan konumu çıkarır; ama dosya olarak ya da e-postayla gönderilen fotoğrafta genellikle kalır.</p></div>
+<div><h3>Bunu kamerada kapatabilir miyim?</h3><p>Evet. Çoğu kamera uygulamasında konum etiketi ayarı vardır; kamera uygulamasının konum iznini de kaldırabilirsin. Bu, yeni fotoğraflar için geçerlidir, eskiler için değil.</p></div>
+<div><h3>Konumu okumak için fotoğrafım yükleniyor mu?</h3><p>Hayır. Tarayıcın dosyayı kendi cihazında okur. Konum sana yalnızca sayı olarak gösterilir, hiçbir harita hizmetine sorulmaz.</p></div>
+</div></section>
+<section aria-labelledby="more"><h2 id="more">Diğer araçlar</h2>
+<ul class="cards">
+<li><a href="/tools/compress-image-to-kb/tr/"><b>Resmi KB olarak küçült</b><span>Fotoğrafı 20 KB, 50 KB, 100 KB, 200 KB ya da kendi yazdığın sınıra sıkıştır.</span></a></li>
+<li><a href="/tools/resize-image/tr/"><b>Resim boyutlandır</b><span>Resmi KB, piksel, yüzde, cm ya da inç olarak boyutlandır.</span></a></li>
+</ul></section>
+<aside class="app"><img src="/batchphoto/assets/icon-192.png" width="48" height="48" alt=""><p>Yüzlerce fotoğrafın mı var? <a href="https://play.google.com/store/apps/details?id=com.bumustudios.batchphoto&amp;hl=tr&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=tool-remove-photo-location&amp;utm_content=tr&amp;referrer=utm_source%3Dbumustudios_site%26utm_medium%3Dweb%26utm_campaign%3Dtool-remove-photo-location%26utm_content%3Dtr">Android için Batch Photo</a> bütün bir klasörü tek seferde boyutlandırır, sıkıştırır ve yeniden adlandırır; her yeni adı ve boyutu önce gösterir, işlemi geri alabilir. İşlem başına 50 fotoğrafa kadar ücretsizdir, reklam gösterir.</p></aside>
+</main>
+<footer>
+<p class="links"><a href="/tools/tr/">Tüm araçlar</a><a href="/">BumuStudios uygulamaları</a><a href="mailto:bumustudios@gmail.com">İletişim: bumustudios@gmail.com</a></p>
+<p>© 2027 BumuStudios · Güncellendi <time datetime="2027-01-01">2027-01-01</time></p>
+<p>Google Play, Google LLC şirketinin ticari markasıdır.</p>
+</footer>
+<script type="application/json" id="tool-text">{"chosen": "{n} fotoğraf · {size}", "nofile": "Önce bir fotoğraf seç.", "badkb": "2 ile 50000 KB arasında bir sınır yaz.", "badsize": "En, boy ya da KB olarak bir sınır yaz.", "baddpi": "10 ile 2400 arasında bir DPI yaz.", "working": "Fotoğraf işleniyor: {i} / {n}…", "done1": "Bitti: 1 fotoğraf hazır.", "done": "Bitti: {n} fotoğraf hazır.", "failed": "Yapılamayan: {n}. Nedeni fotoğrafın yanında yazıyor.", "px": "px", "save": "Kaydet", "open": "{name} dosyasını yeni sekmede aç", "same": "Zaten sınırın altında, bu yüzden dosya değiştirilmedi.", "alpha": "JPG saydamlığı desteklemediği için saydam yerler beyaz oldu.", "up": "Büyütüldü: fotoğrafın pikseli bu ölçüden azdı.", "gps": "Bu fotoğrafın içinde çekildiği yer yazıyor.", "nogps": "Bu dosyada konum bulunamadı.", "android": "Android, fotoğrafı tarayıcıya vermeden önce konumu çıkarmış olabilir. Galerindeki orijinalde hâlâ bulunabilir.", "removed": "Orijinalde bulunanlar; kopyada yok:", "nothing": "Kamera bilgisi de bulunamadı.", "m_place": "Konum", "m_alt": "Yükseklik", "m_taken": "Tarih", "m_camera": "Kamera", "m_lens": "Lens", "m_serial": "Seri numarası", "m_software": "Yazılım", "m_owner": "Ad", "m_other": "Ayrıca", "comment": "yorum", "thumb": "önizleme resmi", "maker": "üretici notları", "tail": "resimden sonra {size} veri", "e_decode": "Bu dosya resim olarak açılamadı. Bozuk olabilir ya da tarayıcın bu biçimi tanımıyor olabilir.", "e_heic": "Bu bir HEIC fotoğrafı ve burada açılamıyor. Fotoğraf uygulamanda JPG olarak dışa aktarıp yeniden dene.", "e_avif": "Bu bir AVIF resmi ve tarayıcın onu açamıyor. JPG ya da PNG olarak kaydedip yeniden dene.", "e_memory": "Cihazının belleği bu fotoğrafa yetmedi. Diğer sekmeleri kapat ya da fotoğrafı tek başına dene.", "e_read": "Dosya okunamadı. Yeniden seç.", "e_impossible": "{limit} altına inmiyor: {px} pikselde bile dosya {least}. Daha büyük bir sınır seç.", "e_limit": "{px} pikselde en küçük dosya {least}; sınırın olan {limit} değerini aşıyor. Daha az piksel ya da daha büyük bir sınır seç.", "e_toobig": "{px} piksel bu cihaz için çok büyük. Daha küçük bir ölçü yaz.", "e_notjpeg": "Bu bir JPG değil. Burada yalnızca JPG fotoğraflar temizlenebilir."}</script>
+<script src="/tools/assets/tools.js?v=3bac45f7"></script>
+</body>
+</html>

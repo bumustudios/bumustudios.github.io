@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="id" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; worker-src blob:; style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Hapus lokasi dari foto dan lihat data yang tersimpan</title>
+<meta name="description" content="Lihat posisi GPS, tanggal, dan data kamera di dalam JPG, lalu simpan salinan tanpa data itu. Gambarnya tidak dikompres ulang dan tidak ada yang diunggah.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://bumustudios.github.io/tools/remove-photo-location/id/">
+<link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/remove-photo-location/">
+<link rel="alternate" hreflang="es" href="https://bumustudios.github.io/tools/remove-photo-location/es/">
+<link rel="alternate" hreflang="hi" href="https://bumustudios.github.io/tools/remove-photo-location/hi/">
+<link rel="alternate" hreflang="id" href="https://bumustudios.github.io/tools/remove-photo-location/id/">
+<link rel="alternate" hreflang="pt" href="https://bumustudios.github.io/tools/remove-photo-location/pt/">
+<link rel="alternate" hreflang="tr" href="https://bumustudios.github.io/tools/remove-photo-location/tr/">
+<link rel="alternate" hreflang="x-default" href="https://bumustudios.github.io/tools/remove-photo-location/">
+<link rel="icon" type="image/png" href="/batchphoto/assets/icon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BumuStudios">
+<meta property="og:title" content="Hapus lokasi dari foto dan lihat data yang tersimpan">
+<meta property="og:description" content="Lihat posisi GPS, tanggal, dan data kamera di dalam JPG, lalu simpan salinan tanpa data itu. Gambarnya tidak dikompres ulang dan tidak ada yang diunggah.">
+<meta property="og:url" content="https://bumustudios.github.io/tools/remove-photo-location/id/">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/tools/assets/tools.css?v=c3fa1e2f">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "@id": "https://bumustudios.github.io/tools/remove-photo-location/id/#tool",
+   "name": "Hapus lokasi dari foto",
+   "description": "Lihat posisi GPS, tanggal, dan data kamera di dalam JPG, lalu simpan salinan tanpa data itu. Gambarnya tidak dikompres ulang dan tidak ada yang diunggah.",
+   "url": "https://bumustudios.github.io/tools/remove-photo-location/id/",
+   "applicationCategory": "MultimediaApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "Requires JavaScript",
+   "inLanguage": "id",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "featureList": [
+    "Menampilkan posisi GPS, tanggal, dan data kamera dari JPG",
+    "Salinan tanpa data EXIF, XMP, dan IPTC",
+    "Data gambar tidak berubah",
+    "Jalan di browser, tanpa unggah"
+   ],
+   "dateModified": "2027-01-01",
+   "publisher": {
+    "@type": "Organization",
+    "name": "BumuStudios",
+    "url": "https://bumustudios.github.io/",
+    "email": "bumustudios@gmail.com"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "BumuStudios",
+     "item": "https://bumustudios.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Alat",
+     "item": "https://bumustudios.github.io/tools/id/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Hapus lokasi dari foto",
+     "item": "https://bumustudios.github.io/tools/remove-photo-location/id/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://bumustudios.github.io/tools/remove-photo-location/id/#faq",
+   "inLanguage": "id",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Apakah kualitas foto turun?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tidak. Data gambar yang terkompres disalin byte demi byte. Hanya blok data di sekitarnya yang ditinggalkan."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Katanya tidak ada lokasi, padahal saya tahu ada.",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Android bisa menghapus lokasi sendiri saat browser meminta foto. Foto asli di galeri mungkin masih memilikinya, dan beberapa cara berbagi ikut mengirimkannya. Banyak aplikasi juga menghapusnya saat mengirim atau menyimpan foto."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Apakah orang lain bisa melihat tempat foto diambil?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Kalau file masih menyimpan posisi GPS, siapa pun yang menerima file itu bisa membacanya dengan program biasa. Banyak media sosial menghapusnya saat menerbitkan foto, tetapi foto yang dikirim sebagai file atau lewat email biasanya masih membawanya."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Bisakah ini dimatikan di kamera?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Bisa. Kebanyakan aplikasi kamera punya pengaturan tag lokasi, dan kamu juga bisa mencabut izin lokasi dari aplikasi kamera. Ini berlaku untuk foto baru, bukan foto lama."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Apakah foto saya diunggah untuk membaca lokasinya?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tidak. Browser membaca file di perangkatmu sendiri. Posisinya hanya ditampilkan sebagai angka, dan tidak ada layanan peta yang dihubungi."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<nav class="top" aria-label="Bahasa">
+<a class="brand" href="/">BumuStudios</a>
+<ul class="langs">
+<li><a href="/tools/remove-photo-location/" hreflang="en" lang="en">English</a></li>
+<li><a href="/tools/remove-photo-location/es/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/tools/remove-photo-location/hi/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/tools/remove-photo-location/id/" hreflang="id" lang="id" aria-current="page">Bahasa Indonesia</a></li>
+<li><a href="/tools/remove-photo-location/pt/" hreflang="pt" lang="pt">Português</a></li>
+<li><a href="/tools/remove-photo-location/tr/" hreflang="tr" lang="tr">Türkçe</a></li>
+</ul>
+</nav>
+<main id="main">
+<ol class="crumbs"><li><a href="/">BumuStudios</a></li><li><a href="/tools/id/">Alat</a></li></ol>
+<h1>Hapus lokasi dan data kamera dari foto</h1>
+<p class="lede">JPG bisa membawa tempat foto diambil, waktunya, dan kameranya. Pilih foto untuk melihat isinya. Salinan bersih langsung dibuat, dan gambarnya tetap persis sama.</p>
+<div id="tool" data-tool="clean">
+<noscript><p><b>Alat ini memerlukan JavaScript. Aktifkan untuk halaman ini.</b></p></noscript>
+<form id="form" novalidate>
+<label id="zone"><input type="file" id="files" multiple accept="image/*,.heic,.heif" aria-describedby="safe"><b>Pilih foto</b><span>atau seret ke sini: JPG</span></label>
+<p id="chosen"></p>
+<button class="main" id="go" type="submit" disabled>Buat salinan bersih</button>
+</form>
+<p class="safe" id="safe">Fotomu tetap di perangkat ini. Tidak ada yang diunggah.</p>
+<p id="status" role="status" aria-live="polite"></p>
+<ul id="out"></ul>
+<button type="button" id="all" hidden>Simpan semua sebagai ZIP</button>
+</div>
+
+<section aria-labelledby="how"><h2 id="how">Cara menghapus lokasi dari foto</h2>
+<ol class="steps">
+<li>Ketuk <b>Pilih foto</b> dan pilih satu atau beberapa foto JPG.</li>
+<li>Baca yang ditemukan: posisi, tanggal, kamera, dan blok data lain.</li>
+<li>Ketuk <b>Simpan</b> dan bagikan salinan itu. Foto aslimu tetap seperti semula, lengkap dengan datanya.</li>
+</ol></section>
+<section aria-labelledby="limits"><h2 id="limits">Perlu diketahui</h2>
+<ul class="plain">
+<li>Bekerja dengan JPG, format umum foto ponsel. PNG, WebP, dan HEIC tidak diproses di sini.</li>
+<li>Semuanya dihapus, bukan hanya lokasi: juga tanggal, kamera, perangkat lunak, nama, dan gambar pratinjau kecil. Profil warna dan arah putar gambar tetap ada, jadi tampilannya sama.</li>
+<li>Data setelah akhir gambar juga hilang, misalnya klip video dari foto bergerak. Kecerahan HDR tambahan yang tersimpan di sana ikut hilang.</li>
+<li>Yang terlihat di gambar tetap ada: papan nama jalan atau nomor rumah juga menunjukkan tempatnya.</li>
+<li>Tanggal dan waktu file adalah milik salinan baru, bukan saat foto diambil.</li>
+</ul></section>
+<section aria-labelledby="faq"><h2 id="faq">Pertanyaan</h2>
+<div class="faq">
+<div><h3>Apakah kualitas foto turun?</h3><p>Tidak. Data gambar yang terkompres disalin byte demi byte. Hanya blok data di sekitarnya yang ditinggalkan.</p></div>
+<div><h3>Katanya tidak ada lokasi, padahal saya tahu ada.</h3><p>Android bisa menghapus lokasi sendiri saat browser meminta foto. Foto asli di galeri mungkin masih memilikinya, dan beberapa cara berbagi ikut mengirimkannya. Banyak aplikasi juga menghapusnya saat mengirim atau menyimpan foto.</p></div>
+<div><h3>Apakah orang lain bisa melihat tempat foto diambil?</h3><p>Kalau file masih menyimpan posisi GPS, siapa pun yang menerima file itu bisa membacanya dengan program biasa. Banyak media sosial menghapusnya saat menerbitkan foto, tetapi foto yang dikirim sebagai file atau lewat email biasanya masih membawanya.</p></div>
+<div><h3>Bisakah ini dimatikan di kamera?</h3><p>Bisa. Kebanyakan aplikasi kamera punya pengaturan tag lokasi, dan kamu juga bisa mencabut izin lokasi dari aplikasi kamera. Ini berlaku untuk foto baru, bukan foto lama.</p></div>
+<div><h3>Apakah foto saya diunggah untuk membaca lokasinya?</h3><p>Tidak. Browser membaca file di perangkatmu sendiri. Posisinya hanya ditampilkan sebagai angka, dan tidak ada layanan peta yang dihubungi.</p></div>
+</div></section>
+<section aria-labelledby="more"><h2 id="more">Alat lain</h2>
+<ul class="cards">
+<li><a href="/tools/compress-image-to-kb/id/"><b>Kompres foto ke KB</b><span>Kompres foto jadi 20 KB, 50 KB, 100 KB, 200 KB, atau angka yang kamu ketik.</span></a></li>
+<li><a href="/tools/resize-image/id/"><b>Ubah ukuran foto</b><span>Ubah ukuran foto dalam KB, piksel, persen, cm, atau inci.</span></a></li>
+</ul></section>
+<aside class="app"><img src="/batchphoto/assets/icon-192.png" width="48" height="48" alt=""><p>Punya ratusan foto? <a href="https://play.google.com/store/apps/details?id=com.bumustudios.batchphoto&amp;hl=id&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=tool-remove-photo-location&amp;utm_content=id&amp;referrer=utm_source%3Dbumustudios_site%26utm_medium%3Dweb%26utm_campaign%3Dtool-remove-photo-location%26utm_content%3Did">Batch Photo untuk Android</a> mengubah ukuran, mengompres, dan mengganti nama satu folder sekaligus, menampilkan dulu setiap nama dan ukuran baru, dan bisa membatalkan hasilnya. Gratis hingga 50 foto sekali proses, dengan iklan. Aplikasinya berbahasa Inggris dan Turki.</p></aside>
+</main>
+<footer>
+<p class="links"><a href="/tools/id/">Semua alat</a><a href="/">Aplikasi BumuStudios</a><a href="mailto:bumustudios@gmail.com">Kontak: bumustudios@gmail.com</a></p>
+<p>© 2027 BumuStudios · Diperbarui <time datetime="2027-01-01">2027-01-01</time></p>
+<p>Google Play adalah merek dagang Google LLC.</p>
+</footer>
+<script type="application/json" id="tool-text">{"chosen": "{n} foto · {size}", "nofile": "Pilih foto dulu.", "badkb": "Ketik batas antara 2 dan 50000 KB.", "badsize": "Ketik lebar, tinggi, atau batas dalam KB.", "baddpi": "Ketik DPI antara 10 dan 2400.", "working": "Memproses foto {i} dari {n}…", "done1": "Selesai: 1 foto siap.", "done": "Selesai: {n} foto siap.", "failed": "Tidak bisa: {n}. Alasannya ada di samping setiap foto.", "px": "px", "save": "Simpan", "open": "Buka {name} di tab baru", "same": "Sudah di bawah batas, jadi file tidak diubah.", "alpha": "Bagian transparan sekarang putih, karena JPG tidak punya transparansi.", "up": "Diperbesar: piksel foto lebih sedikit dari ukuran ini.", "gps": "Foto ini menyimpan tempat foto diambil.", "nogps": "Tidak ada lokasi di file ini.", "android": "Android mungkin sudah menghapusnya sebelum memberikan foto ke browser. Foto asli di galeri mungkin masih memilikinya.", "removed": "Ditemukan di foto asli dan tidak ikut di salinan:", "nothing": "Data kamera juga tidak ditemukan.", "m_place": "Lokasi", "m_alt": "Ketinggian", "m_taken": "Tanggal", "m_camera": "Kamera", "m_lens": "Lensa", "m_serial": "Nomor seri", "m_software": "Perangkat lunak", "m_owner": "Nama", "m_other": "Juga", "comment": "komentar", "thumb": "gambar pratinjau", "maker": "catatan pabrikan", "tail": "{size} setelah gambar", "e_decode": "File ini tidak bisa dibuka sebagai gambar. Mungkin rusak atau formatnya tidak dikenal browsermu.", "e_heic": "Ini foto HEIC dan tidak bisa dibuka di sini. Ekspor sebagai JPG di aplikasi foto, lalu coba lagi.", "e_avif": "Ini gambar AVIF dan browsermu tidak bisa membukanya. Simpan sebagai JPG atau PNG, lalu coba lagi.", "e_memory": "Memori perangkat tidak cukup untuk foto ini. Tutup tab lain, atau proses foto ini sendirian.", "e_read": "File tidak bisa dibaca. Pilih lagi.", "e_impossible": "Tidak bisa di bawah {limit}: pada {px} piksel pun file masih {least}. Pilih batas yang lebih besar.", "e_limit": "Pada {px} piksel file terkecil adalah {least}, melebihi {limit}. Pilih piksel lebih sedikit atau batas lebih besar.", "e_toobig": "{px} piksel terlalu besar untuk perangkat ini. Ketik ukuran yang lebih kecil.", "e_notjpeg": "Ini bukan JPG. Hanya foto JPG yang bisa dibersihkan di sini."}</script>
+<script src="/tools/assets/tools.js?v=3bac45f7"></script>
+</body>
+</html>

@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; worker-src blob:; style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
-<title>Remove the location from a photo and see what is stored in it</title>
-<meta name="description" content="See the GPS position, date and camera details stored in a JPG, and save a copy without them. The picture itself is not compressed again. Nothing is uploaded.">
+<title>Remove EXIF data and location from a photo, no upload</title>
+<meta name="description" content="EXIF viewer and remover: see the GPS location, date and camera metadata stored in a JPG and save a clean copy. No recompression, nothing is uploaded.">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://bumustudios.github.io/tools/remove-photo-location/">
 <link rel="alternate" hreflang="en" href="https://bumustudios.github.io/tools/remove-photo-location/">
@@ -18,9 +18,11 @@
 <link rel="icon" type="image/png" href="/batchphoto/assets/icon-192.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BumuStudios">
-<meta property="og:title" content="Remove the location from a photo and see what is stored in it">
-<meta property="og:description" content="See the GPS position, date and camera details stored in a JPG, and save a copy without them. The picture itself is not compressed again. Nothing is uploaded.">
+<meta property="og:title" content="Remove EXIF data and location from a photo, no upload">
+<meta property="og:description" content="EXIF viewer and remover: see the GPS location, date and camera metadata stored in a JPG and save a clean copy. No recompression, nothing is uploaded.">
 <meta property="og:url" content="https://bumustudios.github.io/tools/remove-photo-location/">
+<meta property="og:image" content="https://bumustudios.github.io/tools/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="/tools/assets/tools.css?v=c3fa1e2f">
@@ -32,7 +34,7 @@
    "@type": "WebApplication",
    "@id": "https://bumustudios.github.io/tools/remove-photo-location/#tool",
    "name": "Remove photo location",
-   "description": "See the GPS position, date and camera details stored in a JPG, and save a copy without them. The picture itself is not compressed again. Nothing is uploaded.",
+   "description": "EXIF viewer and remover: see the GPS location, date and camera metadata stored in a JPG and save a clean copy. No recompression, nothing is uploaded.",
    "url": "https://bumustudios.github.io/tools/remove-photo-location/",
    "applicationCategory": "MultimediaApplication",
    "operatingSystem": "Any",
@@ -146,8 +148,8 @@
 </nav>
 <main id="main">
 <ol class="crumbs"><li><a href="/">BumuStudios</a></li><li><a href="/tools/">Tools</a></li></ol>
-<h1>Remove the location and camera details from a photo</h1>
-<p class="lede">A JPG can carry the place where it was taken, the time and the camera. Pick a photo to see what is in it. The clean copy is made at once, and the picture itself stays exactly the same.</p>
+<h1>Remove the location and EXIF data from a photo</h1>
+<p class="lede">A JPG can carry metadata (EXIF): the place where it was taken, the time and the camera. Pick a photo to see what is in it. The clean copy is made at once, and the picture itself stays exactly the same.</p>
 <div id="tool" data-tool="clean">
 <noscript><p><b>This tool needs JavaScript. Please switch it on for this page.</b></p></noscript>
 <form id="form" novalidate>
@@ -170,8 +172,8 @@
 <section aria-labelledby="limits"><h2 id="limits">Good to know</h2>
 <ul class="plain">
 <li>Works with JPG, the usual format of phone photos. PNG, WebP and HEIC are not handled here.</li>
-<li>Everything is removed, not only the location: the date taken, camera, software, names and the small preview image too. The colour profile and the turn of the picture stay, so it looks the same.</li>
-<li>Data after the end of the picture goes as well, such as the video clip of a motion photo. Extra HDR brightness stored there is lost with it.</li>
+<li>Everything is removed, not only the location: the date taken, camera, software, names and the small preview image too. The colour profile and the rotation stay, so it looks the same.</li>
+<li>Anything stored after the picture is removed too, such as the video clip of a motion photo. Extra HDR brightness stored there is lost with it.</li>
 <li>What can be seen in the picture stays: a street sign or a house number also tells where it is.</li>
 <li>The date and time in the file system belong to the new copy, not to the moment of the photo.</li>
 </ul></section>

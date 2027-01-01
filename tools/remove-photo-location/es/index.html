@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; worker-src blob:; style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
-<title>Quitar la ubicación de una foto y ver qué datos lleva</title>
+<title>Quitar los datos EXIF y la ubicación de una foto, sin subirla</title>
 <meta name="description" content="Mira la posición GPS, la fecha y los datos de la cámara de un JPG y guarda una copia sin ellos. La imagen no se vuelve a comprimir y no se sube nada.">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://bumustudios.github.io/tools/remove-photo-location/es/">
@@ -18,9 +18,11 @@
 <link rel="icon" type="image/png" href="/batchphoto/assets/icon-192.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BumuStudios">
-<meta property="og:title" content="Quitar la ubicación de una foto y ver qué datos lleva">
+<meta property="og:title" content="Quitar los datos EXIF y la ubicación de una foto, sin subirla">
 <meta property="og:description" content="Mira la posición GPS, la fecha y los datos de la cámara de un JPG y guarda una copia sin ellos. La imagen no se vuelve a comprimir y no se sube nada.">
 <meta property="og:url" content="https://bumustudios.github.io/tools/remove-photo-location/es/">
+<meta property="og:image" content="https://bumustudios.github.io/tools/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:locale" content="es_ES">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="/tools/assets/tools.css?v=c3fa1e2f">
@@ -146,8 +148,8 @@
 </nav>
 <main id="main">
 <ol class="crumbs"><li><a href="/">BumuStudios</a></li><li><a href="/tools/es/">Herramientas</a></li></ol>
-<h1>Quitar la ubicación y los datos de la cámara de una foto</h1>
-<p class="lede">Un JPG puede llevar dentro el lugar donde se hizo, la hora y la cámara. Elige una foto para ver qué contiene. La copia limpia se crea al momento y la imagen queda exactamente igual.</p>
+<h1>Quitar la ubicación y los datos EXIF de una foto</h1>
+<p class="lede">Un JPG puede llevar metadatos (EXIF): el lugar donde se hizo, la hora y la cámara. Elige una foto para ver qué contiene. La copia limpia se crea al momento y la imagen queda exactamente igual.</p>
 <div id="tool" data-tool="clean">
 <noscript><p><b>Esta herramienta necesita JavaScript. Actívalo para esta página.</b></p></noscript>
 <form id="form" novalidate>

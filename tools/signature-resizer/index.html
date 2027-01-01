@@ -17,6 +17,8 @@
 <meta property="og:title" content="Signature resizer: exact pixels, KB range, white paper">
 <meta property="og:description" content="Signature resizer for online forms: open a photo of your signature, get white paper, a close crop, exact pixels or cm and the KB you need. Nothing is uploaded.">
 <meta property="og:url" content="https://bumustudios.github.io/tools/signature-resizer/">
+<meta property="og:image" content="https://bumustudios.github.io/tools/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="/tools/assets/signature/signature.css?v=95292f1c">
@@ -177,7 +179,7 @@
 <label><span>Largest, KB</span><input type="text" inputmode="decimal" id="max" value="20" autocomplete="off"></label>
 <label><span>Smallest, KB (optional)</span><input type="text" inputmode="decimal" id="min" autocomplete="off"></label>
 </div>
-<p class="note">If the picture is smaller than the smallest size, filler that nobody sees is added to the file.</p></fieldset>
+<p class="note">If the picture is smaller than the smallest size, invisible padding is added to the file.</p></fieldset>
 </form>
 <p id="status" role="status" aria-live="polite"></p>
 <div id="result" hidden>
@@ -206,7 +208,7 @@
 <li>Plain white paper works well. Lines, squares, printed text under the signature or a pattern stay in the picture when they are dark enough. A higher cleaning strength removes faint lines, but it can also take away thin pen strokes.</li>
 <li>Pencil and very pale ink may come out broken. Lower the strength, or sign again with a dark pen.</li>
 <li>In a very small picture a pen line is thinner than one pixel. The tool makes the ink denser there so that it can still be read, but fine loops may run together.</li>
-<li>A small picture often stays below a smallest size such as 10 KB even at full quality. Then the tool adds filler to the file: a comment block that the JPG format allows and that no viewer shows. It does not improve the picture. A site that looks at more than the file size may treat such a file differently.</li>
+<li>A small picture often stays below a smallest size such as 10 KB even at full quality. Then the tool adds padding to the file: a comment block that the JPG format allows and that no viewer shows. It does not improve the picture. A site that looks at more than the file size may treat such a file differently.</li>
 <li>The page only changes a picture. Whether a photo of a signature is accepted is decided by the place that asks for it.</li>
 </ul></section>
 <section aria-labelledby="faq"><h2 id="faq">Questions</h2>
@@ -224,14 +226,14 @@
 <li><a href="/tools/compress-image-to-kb/"><b>Compress image to KB</b><span>Photo compressor to 20 KB, 50 KB, 100 KB, 200 KB or your own number.</span></a></li>
 <li><a href="/tools/compress-pdf-to-kb/"><b>Compress PDF to KB</b><span>Reduce a PDF to 100 KB, 200 KB, 500 KB, 1 MB or your own number.</span></a></li>
 </ul></section>
-<aside class="app"><img src="/batchphoto/assets/icon-192.png" width="48" height="48" alt=""><p>Hundreds of photos to do? <a href="https://play.google.com/store/apps/details?id=com.bumustudios.batchphoto&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=tool-signature-resizer&amp;utm_content=en&amp;referrer=utm_source%3Dbumustudios_site%26utm_medium%3Dweb%26utm_campaign%3Dtool-signature-resizer%26utm_content%3Den">Batch Photo for Android</a> resizes, compresses and renames a whole folder at once, shows every new name and size first, and can undo a batch. It is free for up to 50 photos per batch, with ads.</p></aside>
+<aside class="app"><img src="/formleaf/assets/icon-192.png" width="48" height="48" alt=""><p>Signing a PDF form instead? <a href="https://play.google.com/store/apps/details?id=com.bumustudios.formleaf&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=tool-signature-resizer&amp;utm_content=en&amp;referrer=utm_source%3Dbumustudios_site%26utm_medium%3Dweb%26utm_campaign%3Dtool-signature-resizer%26utm_content%3Den">FormLeaf for Android</a> fills in PDF forms and puts your signature on them, on your phone, with nothing uploaded. Free with ads.</p></aside>
 </main>
 <footer>
 <p class="links"><a href="/tools/">All tools</a><a href="/">BumuStudios apps</a><a href="mailto:bumustudios@gmail.com">Contact: bumustudios@gmail.com</a></p>
 <p>© 2027 BumuStudios · Updated <time datetime="2027-01-01">2027-01-01</time></p>
 <p>Google Play is a trademark of Google LLC.</p>
 </footer>
-<script type="application/json" id="tool-text">{"working": "Working…", "ready": "Ready: {px} pixels, {size}.", "px": "px", "png": "Save PNG", "pngnote": "The PNG has a transparent background. The KB numbers apply to the JPG only.", "pngoff": "For a PNG with a transparent background, choose Make it white.", "padded": "{size} of filler was added to reach your smallest size. The picture itself is not changed by it.", "up": "Enlarged: the signature in the photo has fewer pixels than this size. A closer photo gives a sharper result.", "cut": "Part of the signature is cut off, because its shape differs from this size. White border keeps all of it.", "lowq": "The quality had to go down a lot for this largest size.", "dpi": "{dpi} DPI is written into the file.", "badsize": "Type a width or a height of at least 8 pixels.", "baddpi": "Type a DPI between 10 and 2400.", "badkb": "Type the size as a number in KB, for example 20.", "badwindow": "The smallest size has to be clearly below the largest one.", "e_noink": "No signature was found here. Use a darker pen or a closer photo, move the crop box, or lower the cleaning strength.", "e_tiny": "This picture is too small to work with.", "e_decode": "This file could not be opened as a picture. It may be damaged or in a format your browser does not know.", "e_heic": "This is a HEIC photo, and it cannot be opened here. Export it as JPG in your photo app and try again.", "e_avif": "This is an AVIF picture, and your browser cannot open it. Save it as JPG or PNG and try again.", "e_memory": "Your device ran out of memory for this photo. Close other tabs, or do it alone.", "e_read": "The file could not be read. Pick it again.", "e_limit": "At {px} pixels the smallest file is {least}, which is over {limit}. Choose fewer pixels or a larger limit.", "e_toobig": "{px} pixels is too large for this device. Type a smaller size."}</script>
+<script type="application/json" id="tool-text">{"working": "Working…", "ready": "Ready: {px} pixels, {size}.", "px": "px", "png": "Save PNG", "pngnote": "The PNG has a transparent background. The KB numbers apply to the JPG only.", "pngoff": "For a PNG with a transparent background, choose Make it white.", "padded": "{size} of padding was added to reach your smallest size. The picture itself is not changed by it.", "up": "Enlarged: the signature in the photo has fewer pixels than this size. A closer photo gives a sharper result.", "cut": "Part of the signature is cut off, because its shape differs from this size. White border keeps all of it.", "lowq": "The quality had to go down a lot for this largest size.", "dpi": "{dpi} DPI is written into the file.", "badsize": "Type a width or a height of at least 8 pixels.", "baddpi": "Type a DPI between 10 and 2400.", "badkb": "Type the size as a number in KB, for example 20.", "badwindow": "The smallest size has to be clearly below the largest one.", "e_noink": "No signature was found here. Use a darker pen or a closer photo, move the crop box, or lower the cleaning strength.", "e_tiny": "This picture is too small to work with.", "e_decode": "This file could not be opened as a picture. It may be damaged or in a format your browser does not know.", "e_heic": "This is a HEIC photo, and it cannot be opened here. Export it as JPG in your photo app and try again.", "e_avif": "This is an AVIF picture, and your browser cannot open it. Save it as JPG or PNG and try again.", "e_memory": "Your device ran out of memory for this photo. Close other tabs, or do it alone.", "e_read": "The file could not be read. Pick it again.", "e_limit": "At {px} pixels the smallest file is {least}, which is over {limit}. Choose fewer pixels or a larger limit.", "e_toobig": "{px} pixels is too large for this device. Type a smaller size."}</script>
 <script src="/tools/assets/signature/signature.js?v=880438e7"></script>
 </body>
 </html>

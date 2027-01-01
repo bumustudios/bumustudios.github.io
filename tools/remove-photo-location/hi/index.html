@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; worker-src blob:; style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
-<title>फ़ोटो से लोकेशन हटाएँ और देखें उसमें क्या दर्ज है</title>
+<title>फ़ोटो से EXIF डेटा और लोकेशन हटाएँ, बिना अपलोड</title>
 <meta name="description" content="JPG में दर्ज GPS जगह, तारीख और कैमरे की जानकारी देखें और उसके बिना कॉपी सेव करें। तस्वीर दोबारा कंप्रेस नहीं होती और कुछ अपलोड नहीं होता।">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://bumustudios.github.io/tools/remove-photo-location/hi/">
@@ -18,9 +18,11 @@
 <link rel="icon" type="image/png" href="/batchphoto/assets/icon-192.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BumuStudios">
-<meta property="og:title" content="फ़ोटो से लोकेशन हटाएँ और देखें उसमें क्या दर्ज है">
+<meta property="og:title" content="फ़ोटो से EXIF डेटा और लोकेशन हटाएँ, बिना अपलोड">
 <meta property="og:description" content="JPG में दर्ज GPS जगह, तारीख और कैमरे की जानकारी देखें और उसके बिना कॉपी सेव करें। तस्वीर दोबारा कंप्रेस नहीं होती और कुछ अपलोड नहीं होता।">
 <meta property="og:url" content="https://bumustudios.github.io/tools/remove-photo-location/hi/">
+<meta property="og:image" content="https://bumustudios.github.io/tools/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:locale" content="hi_IN">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="/tools/assets/tools.css?v=c3fa1e2f">
@@ -146,8 +148,8 @@
 </nav>
 <main id="main">
 <ol class="crumbs"><li><a href="/">BumuStudios</a></li><li><a href="/tools/hi/">टूल</a></li></ol>
-<h1>फ़ोटो से लोकेशन और कैमरे की जानकारी हटाएँ</h1>
-<p class="lede">JPG में यह दर्ज हो सकता है कि फ़ोटो कहाँ, कब और किस कैमरे से ली गई। फ़ोटो चुनें और देखें उसमें क्या है। साफ़ कॉपी तुरंत बन जाती है और तस्वीर बिल्कुल वैसी ही रहती है।</p>
+<h1>फ़ोटो से लोकेशन और EXIF डेटा हटाएँ</h1>
+<p class="lede">JPG के मेटाडेटा (EXIF) में यह दर्ज हो सकता है कि फ़ोटो कहाँ, कब और किस कैमरे से ली गई। फ़ोटो चुनें और देखें उसमें क्या है। साफ़ कॉपी तुरंत बन जाती है और तस्वीर बिल्कुल वैसी ही रहती है।</p>
 <div id="tool" data-tool="clean">
 <noscript><p><b>इस टूल के लिए JavaScript चाहिए। कृपया इस पेज के लिए उसे चालू करें।</b></p></noscript>
 <form id="form" novalidate>

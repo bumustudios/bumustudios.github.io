@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; worker-src blob:; style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
-<title>Fotoğraftan konum bilgisini sil, içinde ne olduğunu gör</title>
+<title>Fotoğraftan EXIF verisini ve konumu sil, yükleme yok</title>
 <meta name="description" content="JPG içindeki GPS konumunu, tarihi ve kamera bilgilerini gör, onlar olmadan bir kopya kaydet. Resim yeniden sıkıştırılmaz. Hiçbir şey yüklenmez.">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://bumustudios.github.io/tools/remove-photo-location/tr/">
@@ -18,9 +18,11 @@
 <link rel="icon" type="image/png" href="/batchphoto/assets/icon-192.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BumuStudios">
-<meta property="og:title" content="Fotoğraftan konum bilgisini sil, içinde ne olduğunu gör">
+<meta property="og:title" content="Fotoğraftan EXIF verisini ve konumu sil, yükleme yok">
 <meta property="og:description" content="JPG içindeki GPS konumunu, tarihi ve kamera bilgilerini gör, onlar olmadan bir kopya kaydet. Resim yeniden sıkıştırılmaz. Hiçbir şey yüklenmez.">
 <meta property="og:url" content="https://bumustudios.github.io/tools/remove-photo-location/tr/">
+<meta property="og:image" content="https://bumustudios.github.io/tools/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:locale" content="tr_TR">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="/tools/assets/tools.css?v=c3fa1e2f">
@@ -146,8 +148,8 @@
 </nav>
 <main id="main">
 <ol class="crumbs"><li><a href="/">BumuStudios</a></li><li><a href="/tools/tr/">Araçlar</a></li></ol>
-<h1>Fotoğraftan konumu ve kamera bilgilerini sil</h1>
-<p class="lede">Bir JPG, çekildiği yeri, saati ve kamerayı içinde taşıyabilir. Bir fotoğraf seç ve içinde ne olduğunu gör. Temiz kopya hemen hazırlanır, resmin kendisi aynen kalır.</p>
+<h1>Fotoğraftan konumu ve EXIF verisini sil</h1>
+<p class="lede">Bir JPG, içinde meta veri (EXIF) taşıyabilir: çekildiği yer, saat ve kamera. Bir fotoğraf seç ve içinde ne olduğunu gör. Temiz kopya hemen hazırlanır, resmin kendisi aynen kalır.</p>
 <div id="tool" data-tool="clean">
 <noscript><p><b>Bu araç için JavaScript gerekir. Lütfen bu sayfada açık olsun.</b></p></noscript>
 <form id="form" novalidate>

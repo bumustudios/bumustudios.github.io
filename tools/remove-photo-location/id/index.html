@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; worker-src blob:; style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
-<title>Hapus lokasi dari foto dan lihat data yang tersimpan</title>
+<title>Hapus data EXIF dan lokasi dari foto, tanpa unggah</title>
 <meta name="description" content="Lihat posisi GPS, tanggal, dan data kamera di dalam JPG, lalu simpan salinan tanpa data itu. Gambarnya tidak dikompres ulang dan tidak ada yang diunggah.">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://bumustudios.github.io/tools/remove-photo-location/id/">
@@ -18,9 +18,11 @@
 <link rel="icon" type="image/png" href="/batchphoto/assets/icon-192.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BumuStudios">
-<meta property="og:title" content="Hapus lokasi dari foto dan lihat data yang tersimpan">
+<meta property="og:title" content="Hapus data EXIF dan lokasi dari foto, tanpa unggah">
 <meta property="og:description" content="Lihat posisi GPS, tanggal, dan data kamera di dalam JPG, lalu simpan salinan tanpa data itu. Gambarnya tidak dikompres ulang dan tidak ada yang diunggah.">
 <meta property="og:url" content="https://bumustudios.github.io/tools/remove-photo-location/id/">
+<meta property="og:image" content="https://bumustudios.github.io/tools/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:locale" content="id_ID">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="/tools/assets/tools.css?v=c3fa1e2f">
@@ -146,8 +148,8 @@
 </nav>
 <main id="main">
 <ol class="crumbs"><li><a href="/">BumuStudios</a></li><li><a href="/tools/id/">Alat</a></li></ol>
-<h1>Hapus lokasi dan data kamera dari foto</h1>
-<p class="lede">JPG bisa membawa tempat foto diambil, waktunya, dan kameranya. Pilih foto untuk melihat isinya. Salinan bersih langsung dibuat, dan gambarnya tetap persis sama.</p>
+<h1>Hapus lokasi dan data EXIF dari foto</h1>
+<p class="lede">JPG bisa membawa metadata (EXIF): tempat foto diambil, waktunya, dan kameranya. Pilih foto untuk melihat isinya. Salinan bersih langsung dibuat, dan gambarnya tetap persis sama.</p>
 <div id="tool" data-tool="clean">
 <noscript><p><b>Alat ini memerlukan JavaScript. Aktifkan untuk halaman ini.</b></p></noscript>
 <form id="form" novalidate>

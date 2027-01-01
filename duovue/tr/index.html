@@ -48,7 +48,7 @@ h2{font-size:clamp(22px,4.6vw,28px);line-height:1.25;letter-spacing:-.01em;margi
 ol.steps{counter-reset:s;list-style:none;margin:0 0 20px;padding:0}
 ol.steps li{counter-increment:s;position:relative;padding-inline-start:44px;margin-bottom:14px}
 ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:700;display:grid;place-items:center;font-size:15px}
-.shots{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0 0}
+.shots{display:grid;max-width:none;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0 0}
 .shots img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:var(--surface)}
 .faq{border-top:1px solid var(--line)}
 .faq div{border-bottom:1px solid var(--line);padding:4px 0 6px}
@@ -64,9 +64,10 @@ footer .links{display:flex;flex-wrap:wrap;gap:4px 18px}
 
 .shots{display:flex;gap:12px;overflow-x:auto;padding:4px 0 12px;margin:0;list-style:none}.shots li{flex:0 0 auto}.shots img{display:block;height:420px;width:auto;border-radius:14px;border:1px solid var(--line)}
 code,td{overflow-wrap:anywhere}
+.shots{display:grid;max-width:none;grid-template-columns:repeat(4,1fr);gap:14px;margin:8px 0 28px}.shots img{width:100%;height:auto;border-radius:18px;display:block}@media(max-width:640px){.shots{grid-template-columns:repeat(2,1fr)}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Duovue", "alternateName": "Çift Kamera Ön Arka: Duovue", "operatingSystem": "Android 7.0 and later", "applicationCategory": "PhotographyApplication", "inLanguage": ["en", "tr", "es", "pt", "ar"], "description": "Duovue bir Android çift kamera uygulamasıdır: ön ve arka kameranızla aynı anda fotoğraf çekin ve video kaydedin; resim içinde resim ya da bölünmüş ekran. İki kamerayı aynı anda çalıştıramayan telefonlarda art arda iki çekim alır. İnternet izni yok, reklam yok, hesap yok, filigran yok.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "installUrl": "https://play.google.com/store/apps/details?id=com.bumustudios.dualcam", "url": "https://bumustudios.github.io/duovue/tr/", "image": "https://bumustudios.github.io/duovue/assets/icon-512.png", "publisher": {"@type": "Organization", "name": "BumuStudios", "url": "https://bumustudios.github.io/"}, "featureList": ["Destekleyen telefonlarda ön ve arka kamerayı aynı anda kaydetme", "Resim içinde resim ve bölünmüş ekran yerleşimleri", "Diğer telefonlar için iki çekimli fotoğraf ve video yedeği", "Yükleme yok, hesap yok", "Filigran yok"]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Android'de ön ve arka kamerayla aynı anda nasıl kayıt yapılır?", "acceptedAnswer": {"@type": "Answer", "text": "Duovue'yu açın, resim içinde resim gibi bir yerleşim seçin, Video'ya geçin ve deklanşöre dokunun. İki kamera tek videoya kaydeder. Bunun için iki kamerayı aynı anda destekleyen bir telefon gerekir."}}, {"@type": "Question", "name": "Hangi telefonlar iki kameranın aynı anda kaydını destekler?", "acceptedAnswer": {"@type": "Answer", "text": "Bu, uygulamaya değil telefon üreticisine ve işlemciye bağlıdır. Canlı kayıt için Android 11 veya üzeri ve üreticisi iki kameranın birlikte kullanılmasına izin veren bir telefon gerekir. Pek çok telefon buna izin vermez; Android sürümünün yeni olması tek başına yetmez. Duovue açıldığında telefonunuzu dener ve canlı çift kaydın çalışıp çalışmadığını gösterir. Çalışmıyorsa sıralı bir mod alırsınız: iki çekimli fotoğraf ya da art arda iki klip."}}, {"@type": "Question", "name": "Telefonum neden iki kamerayı kullanamadığını söylüyor?", "acceptedAnswer": {"@type": "Answer", "text": "Telefon üreticisi kamera yazılımında çift kamera özelliğini etkinleştirmemiştir; bu yüzden hiçbir uygulama o telefonda iki kamerayı canlı kullanamaz. Duovue, siyah ekran yerine iki çekimli fotoğraf ve iki çekimli video modlarını sunar."}}, {"@type": "Question", "name": "Filigran var mı?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Fotoğraflar ve videolar Pro olsun ya da olmasın filigransız kaydedilir."}}, {"@type": "Question", "name": "Fotoğraflarım ve videolarım yükleniyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Duovue'nun internet izni yoktur, hiçbir şey gönderemez. Görüntü, video ve ses telefonunuzda işlenir ve galerinize kaydedilir."}}, {"@type": "Question", "name": "Sesli kayıt yapabilir miyim?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Duovue mikrofon sesini videoya kaydeder ve videoyu ilk kaydettiğinizde mikrofon izni ister."}}, {"@type": "Question", "name": "Duovue'da reklam var mı? Pro ne kadar?", "acceptedAnswer": {"@type": "Answer", "text": "2.0 sürümünden beri hiç reklam yok. Canlı çift fotoğraf ve video, tüm yerleşimler ve kamera temelleri ücretsizdir. Duovue Pro, Google Play üzerinden tek seferlik bir satın almadır (Türkiye'de 149,99 TL), abonelik yoktur."}}, {"@type": "Question", "name": "Çevrimdışı çalışır mı?", "acceptedAnswer": {"@type": "Answer", "text": "Evet, tamamen. Duovue'nun internet izni yoktur. Yalnızca Google Play uygulaması güncellemeler ve Pro satın alımı için bağlantı ister."}}, {"@type": "Question", "name": "Hangi telefonlarda çalışır? iPhone sürümü var mı?", "acceptedAnswer": {"@type": "Answer", "text": "Telefonlarda Android 7.0 ve üzeri. Duovue yalnızca Android uygulamasıdır; iPhone ya da web sürümü yoktur."}}, {"@type": "Question", "name": "Başka çift kamera uygulamalarıyla ya da telefon üreticileriyle bağlantılı mı?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Duovue, BumuStudios'un bağımsız bir uygulamasıdır. Telefon üreticilerinin adları sahiplerinin ticari markalarıdır."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Android'de ön ve arka kamerayla aynı anda nasıl kayıt yapılır?", "acceptedAnswer": {"@type": "Answer", "text": "Duovue'yu açın, resim içinde resim gibi bir yerleşim seçin, Video'ya geçin ve deklanşöre dokunun. İki kamera tek videoya kaydeder. Bunun için iki kamerayı aynı anda destekleyen bir telefon gerekir."}}, {"@type": "Question", "name": "Hangi telefonlar iki kameranın aynı anda kaydını destekler?", "acceptedAnswer": {"@type": "Answer", "text": "Bu, uygulamaya değil telefon üreticisine ve işlemciye bağlıdır. Canlı kayıt için Android 11 veya üzeri ve üreticisi iki kameranın birlikte kullanılmasına izin veren bir telefon gerekir. Pek çok telefon buna izin vermez; Android sürümünün yeni olması tek başına yetmez. Duovue açıldığında telefonunuzu dener ve canlı çift kaydın çalışıp çalışmadığını gösterir. Çalışmıyorsa tek dokunuş önce sahneyi, sonra sizi çeker ve birleştirir."}}, {"@type": "Question", "name": "Telefonum neden iki kamerayı kullanamadığını söylüyor?", "acceptedAnswer": {"@type": "Answer", "text": "Telefon üreticisi kamera yazılımında çift kamera özelliğini etkinleştirmemiştir; bu yüzden hiçbir uygulama o telefonda iki kamerayı canlı kullanamaz. Duovue siyah ekran göstermek yerine sahneyi ve sizi art arda çeker ve birleştirir."}}, {"@type": "Question", "name": "Filigran var mı?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Fotoğraflar ve videolar Pro olsun ya da olmasın filigransız kaydedilir."}}, {"@type": "Question", "name": "Fotoğraflarım ve videolarım yükleniyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Duovue'nun internet izni yoktur, hiçbir şey gönderemez. Görüntü, video ve ses telefonunuzda işlenir ve galerinize kaydedilir."}}, {"@type": "Question", "name": "Sesli kayıt yapabilir miyim?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Duovue mikrofon sesini videoya kaydeder ve videoyu ilk kaydettiğinizde mikrofon izni ister."}}, {"@type": "Question", "name": "Duovue'da reklam var mı? Pro ne kadar?", "acceptedAnswer": {"@type": "Answer", "text": "2.0 sürümünden beri hiç reklam yok. Canlı çift fotoğraf ve video, tüm yerleşimler ve kamera temelleri ücretsizdir. Duovue Pro, Google Play üzerinden tek seferlik bir satın almadır (Türkiye'de 149,99 TL), abonelik yoktur."}}, {"@type": "Question", "name": "Çevrimdışı çalışır mı?", "acceptedAnswer": {"@type": "Answer", "text": "Evet, tamamen. Duovue'nun internet izni yoktur. Yalnızca Google Play uygulaması güncellemeler ve Pro satın alımı için bağlantı ister."}}, {"@type": "Question", "name": "Hangi telefonlarda çalışır? iPhone sürümü var mı?", "acceptedAnswer": {"@type": "Answer", "text": "Telefonlarda Android 7.0 ve üzeri. Duovue yalnızca Android uygulamasıdır; iPhone ya da web sürümü yoktur."}}, {"@type": "Question", "name": "Başka çift kamera uygulamalarıyla ya da telefon üreticileriyle bağlantılı mı?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Duovue, BumuStudios'un bağımsız bir uygulamasıdır. Telefon üreticilerinin adları sahiplerinin ticari markalarıdır."}}]}</script>
 </head>
 <body>
 <nav class="top" aria-label="Language">
@@ -79,11 +80,13 @@ code,td{overflow-wrap:anywhere}
 <section class="hero">
 <div>
 <h1>Android için Çift Kamera Ön Arka: iki kamerayı birlikte kaydedin</h1>
-<p class="lede">Duovue, telefonunuzun ön ve arka kamerasıyla aynı anda çeken bir Android kamera uygulamasıdır. Resim içinde resim, alt alta bölme ya da yan yana yerleşimini seçin; ortamı ve kendi tepkinizi tek dosyada fotoğraf olarak çekin ya da video olarak kaydedin. İki kameranın canlı kaydı, iki kamerayı aynı anda kullanmayı destekleyen bir telefon ister; pek çok telefon desteklemez. Duovue açıldığında telefonunuzu denetler. Diğer telefonlar için iki çekimi art arda alan bir mod vardır. Her şey telefonda işlenir, hesap gerekmez ve filigran yoktur.</p>
+<p class="lede">Duovue, telefonunuzun ön ve arka kamerasıyla aynı anda çeken bir Android kamera uygulamasıdır. Resim içinde resim, alt alta bölme ya da yan yana yerleşimini seçin; ortamı ve kendi tepkinizi tek dosyada fotoğraf olarak çekin ya da video olarak kaydedin. İki kameranın canlı kaydı, iki kamerayı aynı anda kullanmayı destekleyen bir telefon ister; pek çok telefon desteklemez. Duovue açıldığında telefonunuzu denetler. Diğer telefonlarda tek dokunuş önce sahneyi, sonra sizi çeker ve ikisini tek fotoğrafta ya da videoda birleştirir. Her şey telefonda işlenir, hesap gerekmez ve filigran yoktur.</p>
 <a class="badge" href="https://play.google.com/store/apps/details?id=com.bumustudios.dualcam&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=landing&amp;utm_content=tr"><img src="/assets/play-badge/badge-tr.png" width="646" height="250" alt="Google Play&#x27;den edinin"></a>
 <p class="note">Android 7.0 ve üzeri için Google Play'de ücretsiz. Reklam yok. Duovue Pro isteğe bağlı, tek seferlik bir satın almadır; abonelik yoktur.</p>
 </div>
 </section>
+
+<div class="shots"><img src="/duovue/assets/tr-3-1.webp" width="540" height="960" loading="lazy" alt="Gece pazarında erişte yiyen biri, küçük pencerede aşçı"><img src="/duovue/assets/tr-3-2.webp" width="540" height="960" loading="lazy" alt="Kamera ekranında iki adım: önce sahne, sonra siz"><img src="/duovue/assets/tr-3-4.webp" width="540" height="960" loading="lazy" alt="Kaydedilmiş bir köpek fotoğrafı ve beş görünüm seçeneği"><img src="/duovue/assets/tr-3-6.webp" width="540" height="960" loading="lazy" alt="Fotoğraflarla dolu bir ay takvimi"></div>
 
 <section aria-labelledby="facts">
 <h2 id="facts">Neler sunuyor</h2>
@@ -91,13 +94,15 @@ code,td{overflow-wrap:anywhere}
 <li><b>Tek karede iki kamera</b><span>Resim içinde resim (yuvarlak ya da yuvarlatılmış kare), alt alta bölme, yan yana bölme ya da tek kamera. Küçük görüntüyü sürükleyip boyutlandırın ya da dokunarak iki kamerayı değiştirin.</span></li>
 <li><b>Fotoğraf ve video</b><span>Çift fotoğraf çekin ya da sesli çift video kaydedin. Kayıt ekranında duraklatma düğmesi, zamanlayıcı ve kalan depolama süresi bulunur.</span></li>
 <li><b>Telefonunuzun neyi yapabildiğini söyler</b><span>Duovue çekimden önce telefonu denetler ve canlı çift kaydın mümkün olup olmadığını ya da hangi yedek modu alacağınızı açıkça söyler. Siyah önizleme yok.</span></li>
-<li><b>Diğer telefonlar için yedek mod</b><span>Telefon iki kamerayı aynı anda açamıyorsa iki çekimli fotoğraf (önce arka, sonra ön) çekin ya da klipleri art arda kaydedin.</span></li>
+<li><b>Diğer telefonlarda tek dokunuş</b><span>Telefon iki kamerayı aynı anda açamıyorsa tek dokunuş önce sahneyi çeker, kısa bir geri sayım olur ve ön kamera sizi çeker. Videoda ilk çekim oynarken ön kamera sizi kaydeder, ikisi tek video olur.</span></li>
+<li><b>Görünümü sonradan değiştirin</b><span>Sonuç ekranında pencere, daire, üst üste ve yan yana arasında geçebilir ya da iki tarafın yerini değiştirebilirsiniz. 2 fotoğrafı birleştir, aynı şeyi elinizdeki fotoğraflarla yapar.</span></li>
+<li><b>Her güne bir fotoğraf</b><span>Galeride bir takvim, telefonunuzda hazırlanan kısa bir ay filmi, bir yıl ya da bir ay önceki fotoğrafı gösteren ana ekran aracı ve siz açana kadar kapalı duran günlük hatırlatma vardır.</span></li>
 <li><b>Galerinize kaydedilir</b><span>Dosyalar galerinizde Duovue klasörüne sıradan fotoğraf ve video olarak gider. Hiçbir şey yüklenmez.</span></li>
 <li><b>İnternet izni yok</b><span>Duovue internete bağlanamaz; bu yüzden yükleme yapamaz, sizi izleyemez, reklam gösteremez. Hesap yok, analiz yok, çökme raporlama hizmeti yok, filigran yok. Google Play Veri güvenliği: veri toplanmıyor, veri paylaşılmıyor.</span></li>
 <li><b>Duovue Pro, tek seferlik</b><span>Ayrı kamera dosyaları, Stüdyo (çekimden sonra düzen değiştirme ve kırpma), Tepki modu, teleprompter, çift hızlandırılmış çekim, Pro ses, gizlilik örtüleri ve kalite ayarları. Google Play üzerinden tek satın alma, abonelik yok; ilk 3 Pro kayıt ücretsiz.</span></li>
 <li><b>Açık kaynak</b><span>GPL-3.0. APK kaynak koduna göre doğrulanabilir; F-Droid sürümünde hiçbir Google kütüphanesi yoktur.</span></li>
 <li><b>Tasarım gereği özel</b><span>Kamera ve mikrofon yalnızca telefonda kullanılır. Uygulama konum izni istemez.</span></li>
-<li><b>Diliniz</b><span>İngilizce, Türkçe, İspanyolca, Portekizce ve Arapça. Telefonunuzun dilini izler.</span></li>
+<li><b>Diliniz</b><span>İngilizce, Türkçe, İspanyolca, Portekizce, Arapça, Birmanca, Tayca, Vietnamca, Filipince ve Endonezce. Telefonunuzun dilini izler.</span></li>
 </ul>
 </section>
 
@@ -105,8 +110,8 @@ code,td{overflow-wrap:anywhere}
 <h2 id="how">İki kamerayla nasıl kayıt yapılır</h2>
 <ol class="steps">
 <li>Duovue'yu açın ve kameraya izin verin. Videoyu ilk kaydettiğinizde mikrofona izin verin.</li>
-<li>Deklanşörün üstündeki şeritten bir yerleşim seçin. Küçük görüntüyü istediğiniz yere sürükleyin, sıkıştırarak boyutlandırın, iki kez dokunarak iki kamerayı değiştirin.</li>
-<li>Fotoğraf için deklanşöre dokunun ya da Video'ya geçip kayıt için dokunun. Dosyanız galerinizde ve Duovue kitaplığında görünür.</li>
+<li>Deklanşörün üstündeki Düzen düğmesine dokunup birini seçin. İki kamerayı birlikte çalıştıran telefonlarda küçük görüntüyü istediğiniz yere sürükleyin, sıkıştırarak boyutlandırın, iki kez dokunarak iki kamerayı değiştirin.</li>
+<li>Fotoğraf için deklanşöre dokunun ya da Video'ya geçip kayıt için dokunun. Dosyanız galerinizde ve Duovue'da görünür.</li>
 </ol>
 </section>
 
@@ -115,7 +120,7 @@ code,td{overflow-wrap:anywhere}
 <h3>İyi çalışır</h3>
 <ul>
 <li>İki kamerayı aynı anda destekleyen telefonlarda ön ve arkadan birlikte fotoğraf ve video.</li>
-<li>Desteklemeyen telefonlarda sıralı iki çekimli fotoğraf ve iki çekimli video.</li>
+<li>Desteklemeyen telefonlarda önce sahne, sonra siz olmak üzere iki çekim ve bunların tek fotoğrafta ya da videoda birleşmesi. İlk video çekimi en çok 60 saniye sürebilir.</li>
 <li>Kayıt sırasında değiştirilebilen yerleşimler, 9:16 ve 16:9, ön kamera için ayna, zamanlayıcı, fener, yakınlaştırma, dokunarak odak ve odak kilidi.</li>
 </ul>
 <h3>Sınırlar</h3>
@@ -145,6 +150,8 @@ code,td{overflow-wrap:anywhere}
 <tr><td>Kamera</td><td>Önizleme, fotoğraf ve video</td></tr>
 <tr><td>Mikrofon (isteğe bağlı)</td><td>Videoda ses. Vermezseniz video sessiz kaydedilir</td></tr>
 <tr><td>Ses ayarlarını değiştirme</td><td>Bluetooth kulaklık mikrofonunu kullanmak. İnternet erişimi sağlamaz</td></tr>
+<tr><td>Bildirimler (isteğe bağlı)</td><td>Yalnızca günlük hatırlatma için. Siz açtığınızda sorulur, daha önce sorulmaz</td></tr>
+<tr><td>Açılışta çalışma</td><td>Açıksa günlük hatırlatmayı telefon yeniden başlayınca tekrar kurmak</td></tr>
 <tr><td>Depolama, yalnız Android 9 ve öncesi</td><td>Pictures ve Movies klasörlerine kaydetmek</td></tr>
 <tr><td>Google Play faturalandırma (yalnız Google Play sürümü)</td><td>Telefondaki Google Play uygulamasına Pro'nun alınıp alınmadığını sormak</td></tr>
 <tr><td>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</td><td>Bir Android destek kütüphanesi ekler; başka uygulamalar uygulamanın iç alıcılarını çağıramasın diye. Ağ izni değildir</td></tr>
@@ -161,8 +168,8 @@ code,td{overflow-wrap:anywhere}
 <li><b>Telemetri yok, hiçbir sunucuya bağlantı yok.</b> Uygulamanın internet izni yok; Android ağ bağlantısı açmasına izin vermez. VERIFY.md, tam bir kullanım boyunca uygulamanın sıfır soket ve sıfır bayt kullandığını, tekrar etme komutlarıyla gösterir.</li>
 <li><b>İnternet izni yok.</b> Telefonda: Ayarlar, Uygulamalar, Duovue, İzinler. Bilgisayarda: APK üzerinde <code>aapt2 dump permissions</code>.</li>
 <li><b>Fotoğraf ve videolar telefonda kalır.</b> Pictures/Duovue ve Movies/Duovue klasörlerine kaydedilir; siz paylaşmadıkça telefondan çıkmaz.</li>
-<li><b>APK kaynakla aynıdır.</b> <code>tools/verify-apk.sh v2.0.0 Duovue-2.0.0-fdroid.apk fdroid</code> etiketli kaynağı derler ve imza dışındaki her şeyi karşılaştırır. Google Play sürümü Google tarafından yeniden imzalanır ve bölünür; nasıl karşılaştırılacağı VERIFY.md'de.</li>
-<li><b>Telefonunuzda çift kamera.</b> Canlı çift çekim telefon üreticisine bağlıdır. Ayarlar, "Telefonum destekliyor mu?" telefonunuzun ne bildirdiğini gösterir. 2.0.0 itibarıyla hiçbir telefon modelini gerçek cihazda kendimiz doğrulamadık; çekim hattı emülatörde test edildi. Doğrulanan modeller VERIFY.md'de listelenecek.</li>
+<li><b>APK kaynakla aynıdır.</b> <code>tools/verify-apk.sh v3.0.0 Duovue-3.0.0-fdroid.apk fdroid</code> etiketli kaynağı derler ve imza dışındaki her şeyi karşılaştırır. Google Play sürümü Google tarafından yeniden imzalanır ve bölünür; nasıl karşılaştırılacağı VERIFY.md'de.</li>
+<li><b>Telefonunuzda çift kamera.</b> Canlı çift çekim telefon üreticisine bağlıdır. Ayarlar, "Telefonum destekliyor mu?" telefonunuzun ne bildirdiğini gösterir. 3.0.0 itibarıyla hiçbir telefon modelini gerçek cihazda kendimiz doğrulamadık; çekim hattı emülatörde test edildi. Doğrulanan modeller VERIFY.md'de listelenecek.</li>
 </ol>
 </section>
 
@@ -170,8 +177,8 @@ code,td{overflow-wrap:anywhere}
 <h2 id="faq">Sık sorulan sorular</h2>
 <div class="faq">
 <div><h3>Android'de ön ve arka kamerayla aynı anda nasıl kayıt yapılır?</h3><p>Duovue'yu açın, resim içinde resim gibi bir yerleşim seçin, Video'ya geçin ve deklanşöre dokunun. İki kamera tek videoya kaydeder. Bunun için iki kamerayı aynı anda destekleyen bir telefon gerekir.</p></div>
-<div><h3>Hangi telefonlar iki kameranın aynı anda kaydını destekler?</h3><p>Bu, uygulamaya değil telefon üreticisine ve işlemciye bağlıdır. Canlı kayıt için Android 11 veya üzeri ve üreticisi iki kameranın birlikte kullanılmasına izin veren bir telefon gerekir. Pek çok telefon buna izin vermez; Android sürümünün yeni olması tek başına yetmez. Duovue açıldığında telefonunuzu dener ve canlı çift kaydın çalışıp çalışmadığını gösterir. Çalışmıyorsa sıralı bir mod alırsınız: iki çekimli fotoğraf ya da art arda iki klip.</p></div>
-<div><h3>Telefonum neden iki kamerayı kullanamadığını söylüyor?</h3><p>Telefon üreticisi kamera yazılımında çift kamera özelliğini etkinleştirmemiştir; bu yüzden hiçbir uygulama o telefonda iki kamerayı canlı kullanamaz. Duovue, siyah ekran yerine iki çekimli fotoğraf ve iki çekimli video modlarını sunar.</p></div>
+<div><h3>Hangi telefonlar iki kameranın aynı anda kaydını destekler?</h3><p>Bu, uygulamaya değil telefon üreticisine ve işlemciye bağlıdır. Canlı kayıt için Android 11 veya üzeri ve üreticisi iki kameranın birlikte kullanılmasına izin veren bir telefon gerekir. Pek çok telefon buna izin vermez; Android sürümünün yeni olması tek başına yetmez. Duovue açıldığında telefonunuzu dener ve canlı çift kaydın çalışıp çalışmadığını gösterir. Çalışmıyorsa tek dokunuş önce sahneyi, sonra sizi çeker ve birleştirir.</p></div>
+<div><h3>Telefonum neden iki kamerayı kullanamadığını söylüyor?</h3><p>Telefon üreticisi kamera yazılımında çift kamera özelliğini etkinleştirmemiştir; bu yüzden hiçbir uygulama o telefonda iki kamerayı canlı kullanamaz. Duovue siyah ekran göstermek yerine sahneyi ve sizi art arda çeker ve birleştirir.</p></div>
 <div><h3>Filigran var mı?</h3><p>Hayır. Fotoğraflar ve videolar Pro olsun ya da olmasın filigransız kaydedilir.</p></div>
 <div><h3>Fotoğraflarım ve videolarım yükleniyor mu?</h3><p>Hayır. Duovue'nun internet izni yoktur, hiçbir şey gönderemez. Görüntü, video ve ses telefonunuzda işlenir ve galerinize kaydedilir.</p></div>
 <div><h3>Sesli kayıt yapabilir miyim?</h3><p>Evet. Duovue mikrofon sesini videoya kaydeder ve videoyu ilk kaydettiğinizde mikrofon izni ister.</p></div>
@@ -189,7 +196,7 @@ code,td{overflow-wrap:anywhere}
 </main>
 <footer>
 <p class="links"><a href="/duovue/privacy/tr/">Gizlilik politikası</a><a href="/">BumuStudios uygulamaları</a><a href="mailto:bumustudios@gmail.com">İletişim: bumustudios@gmail.com</a></p>
-<p>© 2026 BumuStudios · <time datetime="2026-11-23">2026-11-23</time></p>
+<p>© 2026-2027 BumuStudios · <time datetime="2027-01-01">2027-01-01</time></p>
 <p>Google Play ve Google Play logosu Google LLC'nin ticari markalarıdır. Diğer ürün adları sahiplerinin ticari markalarıdır; Duovue onlarla bağlantılı değildir.</p>
 </footer>
 </body>

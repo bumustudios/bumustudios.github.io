@@ -48,7 +48,7 @@ h2{font-size:clamp(22px,4.6vw,28px);line-height:1.25;letter-spacing:-.01em;margi
 ol.steps{counter-reset:s;list-style:none;margin:0 0 20px;padding:0}
 ol.steps li{counter-increment:s;position:relative;padding-inline-start:44px;margin-bottom:14px}
 ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:700;display:grid;place-items:center;font-size:15px}
-.shots{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0 0}
+.shots{display:grid;max-width:none;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0 0}
 .shots img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:var(--surface)}
 .faq{border-top:1px solid var(--line)}
 .faq div{border-bottom:1px solid var(--line);padding:4px 0 6px}
@@ -64,9 +64,10 @@ footer .links{display:flex;flex-wrap:wrap;gap:4px 18px}
 
 .shots{display:flex;gap:12px;overflow-x:auto;padding:4px 0 12px;margin:0;list-style:none}.shots li{flex:0 0 auto}.shots img{display:block;height:420px;width:auto;border-radius:14px;border:1px solid var(--line)}
 code,td{overflow-wrap:anywhere}
+.shots{display:grid;max-width:none;grid-template-columns:repeat(4,1fr);gap:14px;margin:8px 0 28px}.shots img{width:100%;height:auto;border-radius:18px;display:block}@media(max-width:640px){.shots{grid-template-columns:repeat(2,1fr)}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Duovue", "alternateName": "Dual Camera Front Back: Duovue", "operatingSystem": "Android 7.0 and later", "applicationCategory": "PhotographyApplication", "inLanguage": ["en", "tr", "es", "pt", "ar"], "description": "Duovue is a dual camera app for Android: record photos and videos with the front and back camera at the same time, in picture in picture or split screen. On phones that cannot run both cameras at once it takes two shots in a row. No internet permission, no ads, no account, no watermark.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "installUrl": "https://play.google.com/store/apps/details?id=com.bumustudios.dualcam", "url": "https://bumustudios.github.io/duovue/", "image": "https://bumustudios.github.io/duovue/assets/icon-512.png", "publisher": {"@type": "Organization", "name": "BumuStudios", "url": "https://bumustudios.github.io/"}, "featureList": ["Record the front and back camera at the same time on phones that support it", "Picture in picture and split screen layouts", "Two-shot photo and two-take video fallback for other phones", "No upload, no account", "No watermark"]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I record with the front and back camera at the same time on Android?", "acceptedAnswer": {"@type": "Answer", "text": "Open Duovue, choose a layout such as picture in picture, switch to Video and tap the shutter. Both cameras record into one video. This needs a phone that supports two cameras at once."}}, {"@type": "Question", "name": "Which phones support recording both cameras at once?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the phone maker and the chip, not on the app. Live recording needs Android 11 or newer and a phone whose maker lets apps use both cameras together. Many phones do not, and a new Android version alone does not mean yes. Duovue tests your phone when you open it and shows whether live dual recording works. If it does not, you get a sequential mode: a two-shot photo or two clips one after the other."}}, {"@type": "Question", "name": "Why does my phone show a message that it cannot use both cameras?", "acceptedAnswer": {"@type": "Answer", "text": "The phone maker has not enabled the dual-camera feature in its camera software, so no app can use both cameras live on that phone. Duovue then offers the two-shot photo and two-take video modes instead of a black screen."}}, {"@type": "Question", "name": "Is there a watermark?", "acceptedAnswer": {"@type": "Answer", "text": "No. Photos and videos are saved without a watermark, with or without Pro."}}, {"@type": "Question", "name": "Are my photos and videos uploaded?", "acceptedAnswer": {"@type": "Answer", "text": "No. Duovue has no internet permission, so it cannot send anything. Pictures, video and sound are processed on your phone and saved to your gallery."}}, {"@type": "Question", "name": "Can I record with sound?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Duovue records the microphone sound into the video and asks for microphone permission when you first record video."}}, {"@type": "Question", "name": "Does Duovue have ads? What does Pro cost?", "acceptedAnswer": {"@type": "Answer", "text": "No ads at all since version 2.0. Live dual photo and video, all layouts and the camera basics cost nothing. Duovue Pro is a one-time purchase through Google Play (USD 5.99, lower in many countries), with no subscription."}}, {"@type": "Question", "name": "Does it work offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, completely. Duovue has no internet permission. Only the Google Play app needs a connection, for updates and for the Pro purchase."}}, {"@type": "Question", "name": "Which phones does it run on? Is there an iPhone version?", "acceptedAnswer": {"@type": "Answer", "text": "Android 7.0 or newer, on phones. Duovue is an Android app only; there is no iPhone or web version."}}, {"@type": "Question", "name": "Is it affiliated with other dual camera apps or with phone makers?", "acceptedAnswer": {"@type": "Answer", "text": "No. Duovue is an independent app by BumuStudios. Names of phone makers are trademarks of their owners."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I record with the front and back camera at the same time on Android?", "acceptedAnswer": {"@type": "Answer", "text": "Open Duovue, choose a layout such as picture in picture, switch to Video and tap the shutter. Both cameras record into one video. This needs a phone that supports two cameras at once."}}, {"@type": "Question", "name": "Which phones support recording both cameras at once?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the phone maker and the chip, not on the app. Live recording needs Android 11 or newer and a phone whose maker lets apps use both cameras together. Many phones do not, and a new Android version alone does not mean yes. Duovue tests your phone when you open it and shows whether live dual recording works. If it does not, one tap takes the scene and then you, and joins them."}}, {"@type": "Question", "name": "Why does my phone show a message that it cannot use both cameras?", "acceptedAnswer": {"@type": "Answer", "text": "The phone maker has not enabled the dual-camera feature in its camera software, so no app can use both cameras live on that phone. Duovue then takes the scene and you one after the other and joins them, instead of showing a black screen."}}, {"@type": "Question", "name": "Is there a watermark?", "acceptedAnswer": {"@type": "Answer", "text": "No. Photos and videos are saved without a watermark, with or without Pro."}}, {"@type": "Question", "name": "Are my photos and videos uploaded?", "acceptedAnswer": {"@type": "Answer", "text": "No. Duovue has no internet permission, so it cannot send anything. Pictures, video and sound are processed on your phone and saved to your gallery."}}, {"@type": "Question", "name": "Can I record with sound?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Duovue records the microphone sound into the video and asks for microphone permission when you first record video."}}, {"@type": "Question", "name": "Does Duovue have ads? What does Pro cost?", "acceptedAnswer": {"@type": "Answer", "text": "No ads at all since version 2.0. Live dual photo and video, all layouts and the camera basics cost nothing. Duovue Pro is a one-time purchase through Google Play (USD 5.99, lower in many countries), with no subscription."}}, {"@type": "Question", "name": "Does it work offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, completely. Duovue has no internet permission. Only the Google Play app needs a connection, for updates and for the Pro purchase."}}, {"@type": "Question", "name": "Which phones does it run on? Is there an iPhone version?", "acceptedAnswer": {"@type": "Answer", "text": "Android 7.0 or newer, on phones. Duovue is an Android app only; there is no iPhone or web version."}}, {"@type": "Question", "name": "Is it affiliated with other dual camera apps or with phone makers?", "acceptedAnswer": {"@type": "Answer", "text": "No. Duovue is an independent app by BumuStudios. Names of phone makers are trademarks of their owners."}}]}</script>
 </head>
 <body>
 <nav class="top" aria-label="Language">
@@ -79,11 +80,13 @@ code,td{overflow-wrap:anywhere}
 <section class="hero">
 <div>
 <h1>Dual Camera Front Back for Android: record both cameras together</h1>
-<p class="lede">Duovue is an Android camera app that shoots with the front and the back camera of your phone at the same time. Choose picture in picture, a top and bottom split or side by side, and take a photo or record a video of the whole scene and your own reaction in one file. Live recording of both cameras needs a phone that supports using two cameras at once, and many phones do not; Duovue checks yours when it opens. Other phones get a mode that takes the two shots one after the other. Everything is processed on the phone, there is no account and there is no watermark.</p>
+<p class="lede">Duovue is an Android camera app that shoots with the front and the back camera of your phone at the same time. Choose picture in picture, a top and bottom split or side by side, and take a photo or record a video of the whole scene and your own reaction in one file. Live recording of both cameras needs a phone that supports using two cameras at once, and many phones do not; Duovue checks yours when it opens. On other phones one tap takes the scene first and then you, and joins the two into one picture or video. Everything is processed on the phone, there is no account and there is no watermark.</p>
 <a class="badge" href="https://play.google.com/store/apps/details?id=com.bumustudios.dualcam&amp;utm_source=bumustudios_site&amp;utm_medium=web&amp;utm_campaign=landing&amp;utm_content=en"><img src="/assets/play-badge/badge-en.png" width="646" height="250" alt="Get it on Google Play"></a>
 <p class="note">Free on Google Play for Android 7.0 or newer. No ads. Duovue Pro is an optional one-time purchase, with no subscription.</p>
 </div>
 </section>
+
+<div class="shots"><img src="/duovue/assets/en-3-1.webp" width="540" height="960" loading="lazy" alt="A person eating noodles at a night market, with the cook in a small window"><img src="/duovue/assets/en-3-2.webp" width="540" height="960" loading="lazy" alt="Two steps on the camera screen: first the scene, then you"><img src="/duovue/assets/en-3-4.webp" width="540" height="960" loading="lazy" alt="A saved picture of a dog with the choice of five looks"><img src="/duovue/assets/en-3-6.webp" width="540" height="960" loading="lazy" alt="The calendar of a month filled with pictures"></div>
 
 <section aria-labelledby="facts">
 <h2 id="facts">What you get</h2>
@@ -91,12 +94,14 @@ code,td{overflow-wrap:anywhere}
 <li><b>Both cameras in one frame</b><span>Picture in picture (round or rounded square), split top and bottom, split left and right, or one camera only. Drag and resize the small picture, or tap to swap the two.</span></li>
 <li><b>Photo and video</b><span>Take a dual photo or record a dual video with sound. A pause button, a timer and the free storage time are on the recording screen.</span></li>
 <li><b>Tells you what your phone can do</b><span>Duovue checks the phone before you shoot and says clearly whether live dual recording is available or which fallback you get. No black preview.</span></li>
-<li><b>Fallback for other phones</b><span>If the phone cannot open both cameras at once, take a two-shot photo (back, then front) or record clips one after the other.</span></li>
+<li><b>One tap on other phones</b><span>If the phone cannot open both cameras at once, one tap takes the scene, a short count follows and the front camera takes you. For video, the first take plays while the front camera films you, and the two become one video.</span></li>
+<li><b>Change the look afterwards</b><span>On the result screen you can still switch between window, circle, stacked and side by side, or swap the two sides. Join 2 photos does the same with pictures you already have.</span></li>
+<li><b>A picture for every day</b><span>The gallery has a calendar, a short film of the month made on your phone, a home screen widget with the picture of a year or a month ago, and a daily reminder that is off until you turn it on.</span></li>
 <li><b>Saved to your gallery</b><span>Files go to a Duovue folder in your gallery as ordinary photos and videos. Nothing is uploaded.</span></li>
 <li><b>No internet permission</b><span>Duovue cannot connect to the internet, so it cannot upload, track or show ads. No account, no analytics, no crash reporting service, no watermark. Google Play Data safety: no data collected, no data shared.</span></li>
 <li><b>Duovue Pro, one-time</b><span>Separate camera files, Studio (re-layout and trim after shooting), Reaction mode, teleprompter, dual timelapse, Pro sound, privacy covers and quality controls. One purchase through Google Play, no subscription; the first 3 Pro saves cost nothing.</span></li>
 <li><b>Open source</b><span>GPL-3.0. The APK can be checked against the source, and the F-Droid build has no Google libraries at all.</span></li>
-<li><b>Your language</b><span>English, Turkish, Spanish, Portuguese and Arabic. It follows your phone language.</span></li>
+<li><b>Your language</b><span>English, Turkish, Spanish, Portuguese, Arabic, Burmese, Thai, Vietnamese, Filipino and Indonesian. It follows your phone language.</span></li>
 </ul>
 </section>
 
@@ -104,8 +109,8 @@ code,td{overflow-wrap:anywhere}
 <h2 id="how">How to record with both cameras</h2>
 <ol class="steps">
 <li>Open Duovue and allow the camera. Allow the microphone when you first record video.</li>
-<li>Pick a layout in the strip above the shutter. Drag the small picture where you want it, pinch to resize it, double tap it to swap the two cameras.</li>
-<li>Tap the shutter for a photo, or switch to Video and tap it to record. Your file appears in your gallery and in the Duovue library.</li>
+<li>Tap Layout above the shutter and pick one. On phones that run both cameras together, drag the small picture where you want it, pinch to resize it, double tap it to swap the two cameras.</li>
+<li>Tap the shutter for a photo, or switch to Video and tap it to record. Your file appears in your gallery and in Duovue.</li>
 </ol>
 </section>
 
@@ -114,7 +119,7 @@ code,td{overflow-wrap:anywhere}
 <h3>Works well</h3>
 <ul>
 <li>Photo and video from front and back together on phones that support two cameras at once.</li>
-<li>A two-shot dual photo and video with one camera at a time, switching while you record, on phones that do not.</li>
+<li>A photo or video in two takes, the scene and then you, joined into one, on phones that do not. The first video take can be up to 60 seconds long.</li>
 <li>Layouts (switchable while recording), 9:16 and 16:9, mirror for the front camera, timer, torch, zoom, tap to focus and focus lock.</li>
 </ul>
 <h3>Limits</h3>
@@ -144,6 +149,8 @@ code,td{overflow-wrap:anywhere}
 <tr><td>Camera</td><td>Preview, photos and videos</td></tr>
 <tr><td>Microphone (optional)</td><td>Sound in videos. If you deny it, videos are saved without sound</td></tr>
 <tr><td>Change audio settings</td><td>Use a Bluetooth headset microphone. It gives no internet access</td></tr>
+<tr><td>Notifications (optional)</td><td>Only for the daily reminder. Asked when you turn it on, never before</td></tr>
+<tr><td>Run at startup</td><td>Set the daily reminder again after the phone restarts, if it is on</td></tr>
 <tr><td>Storage, Android 9 and older only</td><td>Save into the Pictures and Movies folders</td></tr>
 <tr><td>Google Play billing (Google Play version only)</td><td>Ask the Google Play app on the phone whether Pro was bought</td></tr>
 <tr><td>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</td><td>Added by an Android support library so other apps cannot call the app's internal receivers. Not a network permission</td></tr>
@@ -160,8 +167,8 @@ code,td{overflow-wrap:anywhere}
 <li><b>No telemetry and no connections to any server.</b> The app has no internet permission, so Android does not let it open a network connection. VERIFY.md shows zero sockets and zero bytes for the app during a full session, with the commands to repeat it.</li>
 <li><b>No internet permission.</b> On the phone: Settings, Apps, Duovue, Permissions. On a computer: <code>aapt2 dump permissions</code> on the APK.</li>
 <li><b>Photos and videos stay on the phone.</b> They are saved to Pictures/Duovue and Movies/Duovue and leave the phone only when you share them yourself.</li>
-<li><b>The APK matches the source.</b> <code>tools/verify-apk.sh v2.0.0 Duovue-2.0.0-fdroid.apk fdroid</code> builds the tagged source and compares everything except the signature. The Google Play version is re-signed and split by Google; VERIFY.md explains how to compare it.</li>
-<li><b>Dual camera on your phone.</b> Live dual capture depends on the phone maker. Settings, "Does my phone support it?" shows what your phone reports. As of 2.0.0 we have not yet confirmed any phone model on real hardware ourselves; the capture pipeline is tested on the emulator. Confirmed models will be listed in VERIFY.md.</li>
+<li><b>The APK matches the source.</b> <code>tools/verify-apk.sh v3.0.0 Duovue-3.0.0-fdroid.apk fdroid</code> builds the tagged source and compares everything except the signature. The Google Play version is re-signed and split by Google; VERIFY.md explains how to compare it.</li>
+<li><b>Dual camera on your phone.</b> Live dual capture depends on the phone maker. Settings, "Does my phone support it?" shows what your phone reports. As of 3.0.0 we have not yet confirmed any phone model on real hardware ourselves; the capture pipeline is tested on the emulator. Confirmed models will be listed in VERIFY.md.</li>
 </ol>
 </section>
 
@@ -169,8 +176,8 @@ code,td{overflow-wrap:anywhere}
 <h2 id="faq">Questions people ask</h2>
 <div class="faq">
 <div><h3>How do I record with the front and back camera at the same time on Android?</h3><p>Open Duovue, choose a layout such as picture in picture, switch to Video and tap the shutter. Both cameras record into one video. This needs a phone that supports two cameras at once.</p></div>
-<div><h3>Which phones support recording both cameras at once?</h3><p>It depends on the phone maker and the chip, not on the app. Live recording needs Android 11 or newer and a phone whose maker lets apps use both cameras together. Many phones do not, and a new Android version alone does not mean yes. Duovue tests your phone when you open it and shows whether live dual recording works. If it does not, you get a sequential mode: a two-shot photo or two clips one after the other.</p></div>
-<div><h3>Why does my phone show a message that it cannot use both cameras?</h3><p>The phone maker has not enabled the dual-camera feature in its camera software, so no app can use both cameras live on that phone. Duovue then offers the two-shot photo and two-take video modes instead of a black screen.</p></div>
+<div><h3>Which phones support recording both cameras at once?</h3><p>It depends on the phone maker and the chip, not on the app. Live recording needs Android 11 or newer and a phone whose maker lets apps use both cameras together. Many phones do not, and a new Android version alone does not mean yes. Duovue tests your phone when you open it and shows whether live dual recording works. If it does not, one tap takes the scene and then you, and joins them.</p></div>
+<div><h3>Why does my phone show a message that it cannot use both cameras?</h3><p>The phone maker has not enabled the dual-camera feature in its camera software, so no app can use both cameras live on that phone. Duovue then takes the scene and you one after the other and joins them, instead of showing a black screen.</p></div>
 <div><h3>Is there a watermark?</h3><p>No. Photos and videos are saved without a watermark, with or without Pro.</p></div>
 <div><h3>Are my photos and videos uploaded?</h3><p>No. Duovue has no internet permission, so it cannot send anything. Pictures, video and sound are processed on your phone and saved to your gallery.</p></div>
 <div><h3>Can I record with sound?</h3><p>Yes. Duovue records the microphone sound into the video and asks for microphone permission when you first record video.</p></div>
@@ -197,7 +204,7 @@ code,td{overflow-wrap:anywhere}
 </main>
 <footer>
 <p class="links"><a href="/duovue/privacy/">Privacy policy</a><a href="/">BumuStudios apps</a><a href="mailto:bumustudios@gmail.com">Contact: bumustudios@gmail.com</a></p>
-<p>© 2026 BumuStudios · <time datetime="2026-11-23">2026-11-23</time></p>
+<p>© 2026-2027 BumuStudios · <time datetime="2027-01-01">2027-01-01</time></p>
 <p>Google Play and the Google Play logo are trademarks of Google LLC. Other product names are trademarks of their owners; Duovue is not affiliated with them.</p>
 </footer>
 </body>

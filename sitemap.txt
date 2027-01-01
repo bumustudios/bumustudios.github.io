@@ -237,8 +237,12 @@ https://bumustudios.github.io/imagetopdf/privacy/
 https://bumustudios.github.io/imagetopdf/privacy/tr/
 https://bumustudios.github.io/imagetopdf/pt/
 https://bumustudios.github.io/imagetopdf/tr/
+https://bumustudios.github.io/knightfist/
+https://bumustudios.github.io/knightfist/es/
 https://bumustudios.github.io/knightfist/privacy/
 https://bumustudios.github.io/knightfist/privacy/tr/
+https://bumustudios.github.io/knightfist/pt/
+https://bumustudios.github.io/knightfist/tr/
 https://bumustudios.github.io/lanternlit/privacy/
 https://bumustudios.github.io/lanternlit/privacy/tr/
 https://bumustudios.github.io/linguasnap/privacy/

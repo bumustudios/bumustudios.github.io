@@ -107,6 +107,8 @@ https://bumustudios.github.io/colorpour/privacy/
 https://bumustudios.github.io/colorpour/privacy/tr/
 https://bumustudios.github.io/colorpour/pt/
 https://bumustudios.github.io/colorpour/tr/
+https://bumustudios.github.io/cotaline/privacy/
+https://bumustudios.github.io/cotaline/privacy/tr/
 https://bumustudios.github.io/docleaf/
 https://bumustudios.github.io/docleaf/ar/
 https://bumustudios.github.io/docleaf/es/
@@ -243,10 +245,14 @@ https://bumustudios.github.io/knightfist/privacy/
 https://bumustudios.github.io/knightfist/privacy/tr/
 https://bumustudios.github.io/knightfist/pt/
 https://bumustudios.github.io/knightfist/tr/
+https://bumustudios.github.io/lagglass/privacy/
+https://bumustudios.github.io/lagglass/privacy/tr/
 https://bumustudios.github.io/lanternlit/privacy/
 https://bumustudios.github.io/lanternlit/privacy/tr/
 https://bumustudios.github.io/linguasnap/privacy/
 https://bumustudios.github.io/linguasnap/privacy/tr/
+https://bumustudios.github.io/littlehang/privacy/
+https://bumustudios.github.io/littlehang/privacy/tr/
 https://bumustudios.github.io/oakleaf/privacy/
 https://bumustudios.github.io/oakleaf/privacy/tr/
 https://bumustudios.github.io/ourbaby/
@@ -412,6 +418,10 @@ https://bumustudios.github.io/qrpocket/privacy/
 https://bumustudios.github.io/qrpocket/privacy/tr/
 https://bumustudios.github.io/recipes/privacy/
 https://bumustudios.github.io/recipes/privacy/tr/
+https://bumustudios.github.io/rendela/privacy/
+https://bumustudios.github.io/rendela/privacy/tr/
+https://bumustudios.github.io/samevue/privacy/
+https://bumustudios.github.io/samevue/privacy/tr/
 https://bumustudios.github.io/sealleaf/
 https://bumustudios.github.io/sealleaf/guides/
 https://bumustudios.github.io/sealleaf/guides/how-strong-is-a-pdf-password/
